@@ -146,10 +146,28 @@ def retire_previous_outputs(folder, record):
     if record["variant"] == "joiners":
         patterns = ["joiner_*.scad", "joiner_*.stl", "joiners*.scad", "joiners*.stl",
                     "joiners*.png", "assembly-step-*.jpg", "assembly.html", "assembly.pdf", "presentation.jpg"]
+    if record["variant"] == "plywood-joint":
+        patterns = ["plywood_joint.scad", "plywood_joint.stl", "plywood_joint.jpg"]
     if record["part_role"] == "cabinet":
-        patterns = ["frame_drill.dxf", "host_assembled.*", "host_front.*", "host_back.*",
-                    "m3_socket.*", "m3_nut.*", "retainer.*", "*_outline.scad",
-                    "edge_across.dxf", "edge_upright.dxf", "edge_upright.scad", "edge_upright.stl", "tee4.dxf"]
+        patterns = [
+            "plywood_joint.scad",
+            "plywood_joint.stl",
+            "edge_across.scad",
+            "edge_across.stl",
+            "frame_drill.dxf",
+            "host_assembled.*",
+            "host_front.*",
+            "host_back.*",
+            "m3_socket.*",
+            "m3_nut.*",
+            "retainer.*",
+            "*_outline.scad",
+            "edge_across.dxf",
+            "edge_upright.dxf",
+            "edge_upright.scad",
+            "edge_upright.stl",
+            "tee4.dxf",
+        ]
     for pattern in patterns:
         for path in folder.glob(pattern):
             if path.is_file():

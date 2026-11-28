@@ -8,10 +8,14 @@ tie_t=3.0;
 hole_x=89.3;
 low_y=99.65;
 stations=[22, 58.5, 104.5, 150.5, 187.0];
-retainer_y=[22.6, 227.65, 449.95, 655.0];
+retainer_y=[227.65, 449.95];
+cap_retainer_x=[-302.7, -98.9, 98.9, 302.7];
 $fn=64;
 
 module cap_bores() {
+  for (back=[0,1], x=cap_retainer_x)
+    translate([x,t/2,back*depth]) rotate([0,back?180:0,0])
+      translate([0,0,-.01]) cylinder(d=2.5,h=16.01);
   for (side=[-1,1], i=[0:4])
     translate([side*(inside_w/2+t/2),0,stations[i]]) rotate([-90,0,0])
       if (i%2==0) translate([0,0,-.01]) cylinder(d=6.1,h=8.01);

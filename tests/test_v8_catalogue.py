@@ -71,7 +71,8 @@ class V8CatalogueTests(unittest.TestCase):
         self.assertEqual(plywood["compatible_frames"], accessory["compatible_frames"])
 
     def test_joiners_use_the_four_outer_beam_screws(self):
-        from v8_beam_joints import dimensions, pattern
+        from v8_beam_joints import dimensions, pattern, cap_pattern
+
         for size in self.parts["joiners"]["compatible_frames"]:
             p = cad.frame_parameters(**self.parts[size])
             hx, upper, lower, inset = dimensions(p)
@@ -79,13 +80,13 @@ class V8CatalogueTests(unittest.TestCase):
             for x in (-hx,hx):
                 for y in (upper,lower):
                     self.assertIn((x,y),mounts)
-            holes,_,wood = pattern("plywood_joint",inset)
+            _, (holes, _, wood) = cap_pattern(p, population.CABINET_DESIGN, "bottom", corner=True)
             self.assertAlmostEqual(hx+wood[0],p["frame"]["width_total"]/2+6)
             self.assertEqual(holes,[[0,0]])
             pitch = round(p["frame"]["height_total"] - lower + upper, 5)
             paired, outline, pilot = pattern("plywood_double", inset, pitch)
             self.assertEqual(paired, [[0,0],[0,pitch]])
-            self.assertEqual(pilot, [wood[0],pitch/2])
+            self.assertEqual(pilot, [inset + 6, pitch / 2])
             self.assertAlmostEqual(hx+outline[2], p["frame"]["width_total"]/2+12)
             self.assertEqual(p["screw"]["length"],20)
 

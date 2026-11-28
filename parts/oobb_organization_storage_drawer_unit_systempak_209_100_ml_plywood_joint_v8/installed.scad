@@ -3,8 +3,9 @@ color("teal") import("detail_face.stl");
 color("darkslategray") import("detail_rail.stl");
 color("silver") import("detail_hardware.stl");
 color("orange") import("detail_bracket.stl");
-color("burlywood") difference() {translate([9.6,-14,0]) cube([12,28,27]); translate([15.6,0.0,-.05]) cylinder(d=2.5,h=16.05,$fn=64);}
-color("silver") translate([15.6,0.0,-3.0]) wood_screw(16);
+color("burlywood") translate([9.600000000000001,-14,0]) cube([12,42.5,27]);
+color("wheat") difference() { translate([-14,28.5,0]) cube([35.6,12,27]); translate([15.600000000000001,34.5,-.05]) cylinder(d=2.5,h=16.05,$fn=64); }
+color("silver") translate([15.600000000000001,34.5,-3.0]) wood_screw(16);
 }
 
 module cap_panel() {

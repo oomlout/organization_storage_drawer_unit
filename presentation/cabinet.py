@@ -54,7 +54,9 @@ def render(folder, host_folder, p, record, parts, units, params):
                     for ix in range(1, cols + 1):
                         block = col if side == "F" else nx - 1 - col
                         local.append(dict(slots[side, block * cols + ix, row * rows + iy], x=ix, y=iy))
-            view = stocked.frame_pots(source, scratch, p, p, structure, labels=(local, art), joined_above=row>0)[1][0]
+            view = stocked.frame_pots(
+                source, scratch, p, p, structure, labels=(local, art), joined_above=True
+            )[1][0]
             complete.extend((path, role, (pose(x, y) @ matrix).tolist()) for path, role, matrix in view)
             offset = pose(x + (col - (nx - 1) / 2) * 20, y + (row - (ny - 1) / 2) * 20, 0)
             exploded.extend((path, role, (offset @ matrix).tolist()) for path, role, matrix in structure)

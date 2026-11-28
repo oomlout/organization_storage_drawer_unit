@@ -273,6 +273,9 @@ def floor_stop(thing,**p):
 # Cabinet shop axes match the face CAD: X across, Y down, Z front to rear.
 CABINET_CUTS = """
 module cap_bores() {
+  for (back=[0,1], x=cap_retainer_x)
+    translate([x,t/2,back*depth]) rotate([0,back?180:0,0])
+      translate([0,0,-.01]) cylinder(d=2.5,h=16.01);
   for (side=[-1,1], i=[0:4])
     translate([side*(inside_w/2+t/2),0,stations[i]]) rotate([-90,0,0])
       if (i%2==0) translate([0,0,-.01]) cylinder(d=6.1,h=8.01);

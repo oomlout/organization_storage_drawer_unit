@@ -52,10 +52,41 @@ def pattern(kind, inset, pitch=0, plywood=12):
     return holes, [-0.9, -end, right, height + end], wood
 
 
+def cap_pattern(p, cfg, end, corner=False, left=False):
+    """One beam at a cabinet corner, or the two beams straddling a horizontal cap seam."""
+    _, upper, lower, inset = dimensions(p)
+    half = p["frame"]["height_total"] / 2
+    top = end == "top"
+    distance = round(half + upper + cfg["top_gap_mm"] if top else half - lower, 5)
+    t = cfg["plywood_mm"]
+    sign = -1 if top else 1
+    outer = sign * (distance + t)
+    holes = [[0, 0]] if corner else [[0, 0], [2 * inset, 0]]
+    x_edge = inset + cfg["side_gap_mm"] + t if corner else 2 * inset + 0.9
+    pilot_x = x_edge - t / 2 if corner else inset
+    bounds = [-0.9, min(outer, -3.9), x_edge, max(outer, 3.9)]
+    wood = [pilot_x, sign * (distance + t / 2)]
+    shape = holes, bounds, wood
+    name = f"plywood_{'corner' if corner else 'seam'}_{end}_{distance:g}".replace(".", "p")
+    if corner:
+        name += "_left" if left else "_right"
+        if left:
+            shape = reflect_corner(shape)
+    return name, shape
+
+
+def reflect_corner(shape):
+    holes, (xmin, ymin, xmax, ymax), (x, y) = shape
+    return holes, [-xmax, ymin, -xmin, ymax], [-x, y]
+
+
 def face_slots(shape, profiles):
     """Access to the spare faceplate bores, including when a plate is turned end-for-end."""
-    holes, bounds, _ = shape
+    holes, bounds, wood = shape
+    if wood and wood[0] < 0:
+        return [[-x, a, b, r] for x, a, b, r in face_slots(reflect_corner(shape), profiles)]
     height = max(y for _, y in holes)
+    cap_end = bool(wood and wood[1] and not height)
     centres = {}
     for p in profiles:
         hx, upper, lower, _ = dimensions(p)
@@ -77,7 +108,8 @@ def face_slots(shape, profiles):
         for x in sorted({x for x, _ in holes}):
             bore_x = round(x + (face_x - hx) * (1 if x == 0 else -1), 5)
             ys = [bottom, height + top] if height else [bottom, top]
-            for y in ys + [height - y for y in ys]:
+            ys = [top if wood[1] < 0 else bottom] if cap_end else ys + [height - y for y in ys]
+            for y in ys:
                 if bounds[1] - radius <= y <= bounds[3] + radius:
                     centres.setdefault((bore_x, radius), set()).add(round(y, 5))
     slots = []
@@ -91,6 +123,8 @@ def face_slots(shape, profiles):
 
 
 def expression(shape, profiles):
+    if shape[2] and shape[2][0] < 0:
+        return "mirror([1,0,0]) " + expression(reflect_corner(shape), profiles)
     args = [*shape, face_slots(shape, profiles)]
     return "beam_joint(" + ",".join(json.dumps(v) for v in args) + ");"
 
@@ -141,8 +175,17 @@ def verify(path, shape, p, hf):
         ymax - ymin
     ):
         raise ValueError(f"Insufficient full-thickness plate area in {path.name}: {plate_area:.2f} mm2")
-    if wood and abs(joint.bounding_box()[3] - xmax) > 0.001:
-        raise ValueError(f"{path.name} misses the plywood outer edge")
+    bbox = joint.bounding_box()
+    meets_side = wood and len({x for x, _ in holes}) == 1
+    if meets_side:
+        error = bbox[0] - xmin if wood[0] < 0 else bbox[3] - xmax
+        if abs(error) > 0.001:
+            raise ValueError(f"{path.name} misses the side edge")
+    meets_cap = wood and wood[1] and len({y for _, y in holes}) == 1
+    if meets_cap:
+        error = bbox[1] - ymin if wood[1] < 0 else bbox[4] - ymax
+        if abs(error) > 0.001:
+            raise ValueError(f"{path.name} misses the cap edge")
     if wood:
         probe = m3d.Manifold.cylinder(t, 1.99, 1.99, 64).translate((*wood, 0))
         if (joint ^ probe).volume() > 0.001:
@@ -151,7 +194,7 @@ def verify(path, shape, p, hf):
         single_printed_body=True,
         plate_mm=t,
         plate_section_mm2=round(plate_area, 2),
-        outer_edge_from_beam_mm=xmax if wood else None,
+        outer_edge_from_beam_mm=max(abs(xmin), abs(xmax)) if meets_side else None,
         original_m3_seats_and_guides=len(holes),
         wood_clearance_mm=4 if wood else None,
     )
@@ -173,9 +216,7 @@ def build(folder, record, frames, export):
         _, upper, lower, inset = dimensions(params)
         for gap in ([0, cfg["runner_mm"]] if name == cfg["host"] else [0]):
             pitch = round(params["frame"]["height_total"] - lower + upper + gap, 5)
-            for kind in (
-                ["plywood_joint", "plywood_double"] if ply else ["edge_across", "edge_upright", "tee4"]
-            ):
+            for kind in (["plywood_double"] if ply else ["edge_across", "edge_upright", "tee4"]):
                 shape = pattern(kind, inset, pitch, cfg["plywood_mm"])
                 stem = kind
                 if kind in ("tee4", "edge_upright", "plywood_double"):
@@ -185,12 +226,33 @@ def build(folder, record, frames, export):
                 shapes[stem] = shape
                 label = name + (f" with {gap:g} mm tier gap" if gap else " flush")
                 use.setdefault(stem, []).append(label)
+        if ply:
+            for end in ("top", "bottom"):
+                for corner, left in ((False, False), (True, False), (True, True)):
+                    stem, shape = cap_pattern(params, cfg, end, corner, left)
+                    shapes[stem] = shape
+                    use.setdefault(stem, []).append(
+                        f"{name} {end} "
+                        + (
+                            ("left" if left else "right") + " corner, viewed from outside"
+                            if corner
+                            else "seam"
+                        )
+                    )
+    # Each cap pattern serves a specific end and beam setback. Only cut access bores
+    # for the faces it can actually meet; upright plates still turn end-for-end.
+    profiles = {
+        stem: (
+            [hosts[key] for key in dict.fromkeys(v.split()[0] for v in use[stem])]
+            if stem.startswith(("plywood_corner_", "plywood_seam_"))
+            else list(hosts.values())
+        )
+        for stem in shapes
+    }
     report = {}
     for stem, shape in shapes.items():
         source = folder / (stem + ".scad")
-        source.write_text(
-            "include <beam_joint_geometry.scad>\n" + expression(shape, hosts.values()) + "\n"
-        )
+        source.write_text("include <beam_joint_geometry.scad>\n" + expression(shape, profiles[stem]) + "\n")
         if export:
             openscad(source, source.with_suffix(".stl"), "--export-format=binstl")
             report[stem] = verify(source.with_suffix(".stl"), shape, p, hf)
@@ -209,14 +271,14 @@ def build(folder, record, frames, export):
             compatible_frames=list(hosts),
             parts=shapes,
             applications=use,
-            face_bore_clearances={k: face_slots(v, hosts.values()) for k, v in shapes.items()},
+            face_bore_clearances={k: face_slots(v, profiles[k]) for k, v in shapes.items()},
             flange_mm=JOINT_PLATE_MM,
             beam_screw="M3 x 20 countersunk",
         ),
     )
     intro = (
-        "Use the single-contact plate at an outside corner. Use the two-contact plate where two stacked frames meet the same plywood side. Both 3 mm plates finish flush with the outside edge of the plywood. "
-        "The 3.5 × 16 mm countersunk wood screw is centred 6 mm from either plywood face."
+        "Fit a two-beam seam plate at each junction along the top and bottom. Each handed corner plate catches one beam and covers the meeting edges of the side and cap. Its single wood screw enters the cap at the centre of the plywood corner. Select left or right while facing the cabinet. Use an upright two-beam plate at each tier seam on a side. "
+        "The 3.5 × 16 mm countersunk wood screw is centred 6 mm from the outer plywood face."
         if ply
         else "The solid 3 mm plates join adjacent modules using the M3 × 20 countersunk screws and captive nuts already in their outer corner beams. Fit a plate at each shared junction on both faces. The reliefs keep the spare faceplate holes accessible."
     )
@@ -251,7 +313,13 @@ def build(folder, record, frames, export):
         from presentation.joint_studio import render_joints
         _,top,bottom,_ = dimensions(p)
         ref_pitch = f"{p['frame']['height_total']+top-bottom:g}".replace(".","p")
-        render_joints(folder,shapes,JOINT_PLATE_MM,ref_pitch)
+        examples = {}
+        if ply:
+            for prefix, corner in [("", True), ("seam_", False)]:
+                key, _ = cap_pattern(p, cfg, "bottom", corner)
+                examples[prefix] = key
+            examples["double_"] = "plywood_double_" + ref_pitch
+        render_joints(folder, shapes, JOINT_PLATE_MM, ref_pitch, examples)
         lines += [
             "",
             "![Joint fitted to the screw beam](installed.png)",
@@ -267,7 +335,7 @@ def build(folder, record, frames, export):
     if ply:
         lines += [
             "",
-            "On a 2×7 immediately below a two-contact plate, centre the first two fixed labels 9.65 mm and 20.85 mm below its upper beam axis. Keep each label centred on the faceplate margin.",
+            "On a 2×7 immediately below a plywood top or tier joint, centre the first two fixed labels 9.65 mm and 20.85 mm below its upper beam axis. Keep each label centred on the faceplate margin.",
         ]
     if ply and export:
         lines += [
@@ -275,6 +343,10 @@ def build(folder, record, frames, export):
             "![Two frames attached to the plywood side](double_installed.png)",
             "",
             "[Two-contact installed CAD](double_installed.scad)",
+            "",
+            "![Two frames attached to a horizontal plywood cap](seam_installed.png)",
+            "",
+            "[Horizontal seam installed CAD](seam_installed.scad)",
         ]
     (folder / "README.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     (folder / "printing.txt").write_text(

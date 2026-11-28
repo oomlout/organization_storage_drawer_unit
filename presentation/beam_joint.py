@@ -17,9 +17,12 @@ def save(mesh, path):
 
 def render_installation(folder, holes, wood, a_faces, a_rails, hardware, joint, t, prefix):
     # Small section of each actual face and beam, plus the seated fixings.
-    x1 = max(v[0] for v in holes + ([wood] if wood else []))
-    y1 = max(v[1] for v in holes)
-    crop = m3d.Manifold.cube((x1 + 30, y1 + 28, 30)).translate((-15, -14, -3))
+    xmin, ymin, _, xmax, ymax, _ = joint.bounding_box()
+    x0 = min(-15, xmin - 2)
+    y0 = min(-14, ymin - 2)
+    x1 = max(max(x for x, _ in holes) + 15, xmax + 2)
+    y1 = max(max(y for _, y in holes) + 14, ymax + 2)
+    crop = m3d.Manifold.cube((x1 - x0, y1 - y0, 30)).translate((x0, y0, -3))
     lines = ["rotate([-90,0,0]) {"]
     for tag, objs, color in [
         ("face", a_faces, "teal"),
@@ -33,7 +36,7 @@ def render_installation(folder, holes, wood, a_faces, a_rails, hardware, joint, 
     if wood:
         from .joint_studio import plywood_geometry
         for role,body in plywood_geometry(holes,wood,t):
-            color = "burlywood" if role=="ply_side" else "silver"
+            color = "wheat" if role == "ply_cap" else ("burlywood" if role == "ply_side" else "silver")
             lines.append(f'color("{color}") {body}')
     lines.append("}")
     if wood:
@@ -117,8 +120,16 @@ def fit_cases(folder, hosts, frames, applications, shapes, reference, scratch):
                 fits = 0
                 pot_checks = 0
                 face_checks = 0
+                is_corner = stem.startswith("plywood_corner_")
+                is_cap = is_corner or stem.startswith("plywood_seam_")
+                if is_corner and wood[0] < 0:
+                    bracket = bracket.transform(mirror(x=-1)[:3])
                 for sx in ((-1, 1) if len({v[0] for v in holes}) == 1 else (1,)):
                     for end in ((upper, lower) if len({v[1] for v in holes}) == 1 else (lower,)):
+                        if is_cap and (end == upper) != ("_top_" in stem):
+                            continue
+                        if is_corner and (sx < 0) != ((wood[0] < 0) != back):
+                            continue
                         joint = bracket.transform(mirror(x=sx)[:3])
                         a_faces = []
                         a_rails = []
@@ -130,7 +141,7 @@ def fit_cases(folder, hosts, frames, applications, shapes, reference, scratch):
                             for sweep in sweeps:
                                 worst = max(worst, abs((in_host ^ sweep).volume()))
                                 pot_checks += 1
-                            joined_above = name == "2x7" and y > 0
+                            joined_above = name == "2x7" and (y > 0 or (is_cap and end == upper))
                             margin = (q["width_total"] - q["drawer_border_edge"]) / 2
                             for row in range(p["row"]):
                                 for sign in (-1, 1):
@@ -161,16 +172,21 @@ def fit_cases(folder, hosts, frames, applications, shapes, reference, scratch):
                                 f"{stem} interferes on {name} ({back=}, {sx=}, {end=}) by {worst:.3f} mm3"
                             )
                         showcase = bool(wood) or stem.startswith("tee4")
-                        example = (bool(wood), len(holes))
+                        example = (
+                            "seam_"
+                            if stem.startswith("plywood_seam_")
+                            else ("double_" if wood and len(holes) == 2 else "")
+                        )
                         if (
                             example not in illustrated
                             and showcase
                             and name == reference
                             and not back
+                            and (not is_cap or "_bottom_" in stem)
                             and sx == 1
                         ):
                             illustrated.add(example)
-                            prefix = "double_" if wood and len(holes) == 2 else ""
+                            prefix = example
                             render_installation(
                                 folder, holes, wood, a_faces, a_rails, hardware, joint, t, prefix
                             )

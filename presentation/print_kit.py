@@ -40,6 +40,9 @@ def inventory(folder, record):
     if grouped:
         # A joining plate takes the place of one adapter at each beam screw.
         contacts = {"edge_across": 2, "edge_upright": 2, "tee4": 4, "plywood_joint": 1, "plywood_double": 2}
+        for name in data["quantities"]:
+            if name.startswith(("plywood_seam_", "plywood_corner_")):
+                contacts[name] = 2 if name.startswith("plywood_seam_") else 1
         for name, axes in contacts.items():
             bom["screw_adapter"] -= axes * data["quantities"].get(name, 0)
     if bom["screw_adapter"] < 0:
