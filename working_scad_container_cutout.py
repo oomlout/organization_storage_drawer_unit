@@ -306,3 +306,35 @@ module joint_bores(holes,wood,access) {
   }
 }
 """
+
+
+def array_laser_gaps(p, cfg, units, strips, clearance):
+    """Keep the tier seams open across each drawer and clear the ends of the flat bars."""
+    from shapely.geometry import box
+
+    q = p["frame"]
+    bottom_row = max(y for _, y in units)
+    for ux, uy in units:
+        if uy == bottom_row:
+            continue
+        seam_y = uy + q["height_total"] / 2
+        for col in range(p["column"]):
+            x = ux + (col - (p["column"] - 1) / 2) * q["pitch_x"]
+            gap = box(
+                x - q["opening_width"] / 2, seam_y, x + q["opening_width"] / 2, seam_y + cfg["runner_mm"]
+            )
+            for mat in strips:
+                bx, by = mat[:2, 3]
+                if (
+                    abs(by - seam_y) < 0.001
+                    and x - q["opening_width"] / 2 < bx < x + q["opening_width"] / 2
+                ):
+                    gap = gap.union(
+                        box(
+                            bx - clearance,
+                            by - clearance,
+                            bx + cfg["runner_width_mm"] + clearance,
+                            by + cfg["runner_mm"] + clearance,
+                        )
+                    )
+            yield gap

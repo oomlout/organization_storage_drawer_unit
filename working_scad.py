@@ -882,3 +882,18 @@ module beam_joint(holes,bounds,wood=[],access=[]) {
   }
 }
 """
+
+
+def array_laser_outline(p, cfg, side_clearance):
+    """Develop the sheet on the assembled XY datums; trim only the outside width."""
+    from shapely.geometry import box
+
+    q = p["frame"]
+    half_w = cfg["units_across"] * q["width_total"] / 2 - side_clearance
+    half_h = (cfg["units_high"] * q["height_total"] + (cfg["units_high"] - 1) * cfg["runner_mm"]) / 2
+    r = q["outer_radius"]
+    return box(-half_w + r, -half_h + r, half_w - r, half_h - r).buffer(r, quad_segs=16)
+
+
+def array_laser_solid(drawing, thickness):
+    return f'linear_extrude(height={thickness:g}) import("{drawing}", layer="CUT");\n'

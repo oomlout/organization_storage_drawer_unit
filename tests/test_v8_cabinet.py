@@ -20,6 +20,29 @@ class CabinetTest(unittest.TestCase):
                          screw_adapter=8, edge_across=8, edge_upright=8, tee4=8,
                          beam_screw=72, beam_nut=72))
 
+    def test_single_laser_sheet_fits_wrapper_and_preserves_tier_datum(self):
+        from v8_cabinet import array_grid
+        from v8_array_laser import SIDE_CLEARANCE, RUNNER_CLEARANCE
+        from working_scad import array_laser_outline
+        from working_scad_container_cutout import array_laser_gaps
+
+        host, cabinet = selected_options(CABINET)
+        cfg = cabinet["cabinet"]
+        p, case, _, _, _, _ = plan(cabinet, host)
+        centres, _, strips = array_grid(cfg, p)
+        outline = array_laser_outline(p, cfg, SIDE_CLEARANCE)
+        x0, y0, x1, y1 = outline.bounds
+        self.assertAlmostEqual(case["inside_w"] - (x1 - x0), 2 * SIDE_CLEARANCE)
+        self.assertAlmostEqual(case["inside_h"] - (y1 - y0), cfg["top_gap_mm"])
+        slots = list(array_laser_gaps(p, cfg, centres, strips, RUNNER_CLEARANCE))
+        self.assertEqual(len(slots), 12)
+        for slot in slots:
+            x0, y0, x1, y1 = slot.bounds
+            self.assertAlmostEqual(x1 - x0, p["frame"]["opening_width"])
+            self.assertAlmostEqual(y1 - y0, cfg["runner_mm"] + 2 * RUNNER_CLEARANCE)
+            self.assertTrue(outline.contains(slot))
+        self.assertEqual(len({round(slot.centroid.y, 3) for slot in slots}), 2)
+
     def test_corner_hardware_and_sheet_dimensions(self):
         host, cabinet = selected_options(CABINET)
         self.assertEqual(host["variant"], "2x7")

@@ -7,6 +7,7 @@ import shutil
 
 import numpy as np
 
+import v8_array_laser as laser
 import v8_beam_joints as joints
 import v8_cabinet as shared
 import working_scad as cad
@@ -103,6 +104,7 @@ def build(folder, record, host, export):
     hf = folder.parent / record_id(host)
     shutil.copyfile(hf / "screw_adapter.scad", folder / "array_adapter_source.scad")
     shared.component_files(folder, hf, params, defs, export, host, p)
+    laser.export_face(folder, hf, record["array"], p, export, parts)
     shared.beam_hardware(folder, p, export)
     shared.assembly_source(folder, parts, False, export)
     shared.assembly_source(folder, parts, True, export)
@@ -168,6 +170,7 @@ def write_guide(folder, record, host, p, parts, export):
             "[Assembled CAD](assembled.scad) · [Exploded CAD](exploded.scad) · [Assembly BOM](assembly.json)",
             "",
         ]
+    instructions += [laser.guide(cfg, p, export), ""]
     (folder / "README.md").write_text("\n".join(instructions), encoding="utf-8")
     (folder / "printing.txt").write_text(
         "Print working.3mf once for the full array. Per-plate quantities are in print-plates.json.\n"

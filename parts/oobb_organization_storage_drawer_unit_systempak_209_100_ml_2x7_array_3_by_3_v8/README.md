@@ -27,3 +27,9 @@ The print kit groups faceplates and screw beams on teal plates, snap beams and c
 Supply the aluminium strips, screws, nuts and pots separately.
 
 [Assembled CAD](assembled.scad) · [Exploded CAD](exploded.scad) · [Assembly BOM](assembly.json)
+
+## One-piece laser faceplate
+
+[Laser DXF](array_face_laser.dxf) · [6 mm STL](array_face_laser.stl) · [Faceplate fit report](array_face_laser_fit.json)
+
+Each face is **593 × 664.9 × 6 mm**. Cut one face from measured 6 mm sheet, or cut two for a double-sided cabinet. Use the DXF at 1:1 in millimetres and apply your machine’s kerf compensation once. The stepped drawer openings, square stops and beam receivers follow the nine-module layout. The slots across the tier seams clear the aluminium runners. Keep the same top edge up and register both sheets in the same left/right orientation when viewed from the front of the cabinet. The middle beam receivers are offset. The face has 0.2 mm fitting clearance at each plywood side. The square catches retain the pot rim near the end of a level pull. Dry-fit a pot and the sheet before fastening the surround.

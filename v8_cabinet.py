@@ -4,6 +4,7 @@ from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path
 from tempfile import TemporaryDirectory
+import v8_array_laser as laser
 import v8_beam_joints as joints
 import csv
 import json
@@ -550,6 +551,8 @@ The plywood case measures **{cw:g} mm wide × {h+2*t:g} mm high × {d:g} mm deep
 
 [Cut list](cut-list.csv) · [Drill schedule](drilling.csv) · [Cap inside face](cap_inside.dxf) · [Side top/bottom end](side_end.dxf) · [Side front/rear edge](side_front_edge.dxf) · [Cap front/rear edge](cap_front_edge.dxf)
 
+{laser.guide(cfg, p, True)}
+
 ## Screw the frames together
 
 1. Assemble nine standard 2 × 7 frames. Use their normal faceplates and preload the original beam nuts. Fit the runner strips between tiers.
@@ -613,6 +616,7 @@ def finish(folder, record, host, p, pa, defs, patterns, parts, units, export, *,
     hf = folder.parent / record_id(host)
     assembly_source(folder, parts, False, export)
     assembly_source(folder, parts, True, export)
+    laser.export_face(folder, hf, record["cabinet"], p, export, parts)
     drill_drawings(folder, pa, p, patterns)
     write_guide(folder, record, host, p, pa, parts)
     stocked_source(folder, p, units, host)
@@ -621,7 +625,7 @@ def finish(folder, record, host, p, pa, defs, patterns, parts, units, export, *,
             "# Nine-unit cabinet CAD sources\n\nOpen [assembled.scad](assembled.scad), "
             "[stocked.scad](stocked.scad) or [exploded.scad](exploded.scad). "
             "[Cut list](cut-list.csv) · [Drilling schedule](drilling.csv). "
-            "Run make-all with STL export for the checked workshop kit and illustrated guide.\n",
+            "Run make-all with STL export for the checked workshop kit and illustrated guide.\n\n" + laser.guide(record["cabinet"], p, False) + "\n",
             encoding="utf-8",
         )
         return

@@ -20,6 +20,12 @@ Seat the side panels directly against the array. Dry-fit the actual three-frame 
 
 [Cut list](cut-list.csv) · [Drill schedule](drilling.csv) · [Cap inside face](cap_inside.dxf) · [Side top/bottom end](side_end.dxf) · [Side front/rear edge](side_front_edge.dxf) · [Cap front/rear edge](cap_front_edge.dxf)
 
+## One-piece laser faceplate
+
+[Laser DXF](array_face_laser.dxf) · [6 mm STL](array_face_laser.stl) · [Faceplate fit report](array_face_laser_fit.json)
+
+Each face is **593 × 664.9 × 6 mm**. Cut one face from measured 6 mm sheet, or cut two for a double-sided cabinet. Use the DXF at 1:1 in millimetres and apply your machine’s kerf compensation once. The stepped drawer openings, square stops and beam receivers follow the nine-module layout. The slots across the tier seams clear the aluminium runners. Keep the same top edge up and register both sheets in the same left/right orientation when viewed from the front of the cabinet. The middle beam receivers are offset. The face has 0.2 mm fitting clearance at each plywood side. The square catches retain the pot rim near the end of a level pull. Dry-fit a pot and the sheet before fastening the surround.
+
 ## Screw the frames together
 
 1. Assemble nine standard 2 × 7 frames. Use their normal faceplates and preload the original beam nuts. Fit the runner strips between tiers.
