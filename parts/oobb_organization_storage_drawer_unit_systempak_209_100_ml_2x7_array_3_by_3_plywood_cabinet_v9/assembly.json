@@ -1,0 +1,62 @@
+{
+  "version": 9,
+  "frame": "oobb_organization_storage_drawer_unit_systempak_209_100_ml_2_column_7_row_v9",
+  "units": [
+    3,
+    3
+  ],
+  "pots": 252,
+  "plywood_envelope_mm": [
+    617.4,
+    689.5,
+    209.0
+  ],
+  "cap_projection_beyond_sides_mm": 0,
+  "quantities": {
+    "side": 2,
+    "cap": 2,
+    "dowel": 12,
+    "wood_30": 8,
+    "array_unit": 9,
+    "floor_strip": 24,
+    "plywood_corner_top_22p6_left": 2,
+    "wood_16": 24,
+    "beam_screw": 72,
+    "beam_nut": 72,
+    "plywood_corner_top_22p6_right": 2,
+    "plywood_double": 8,
+    "plywood_seam_top_22p6": 4,
+    "tee4": 8,
+    "plywood_corner_bottom_10p5_left": 2,
+    "plywood_corner_bottom_10p5_right": 2,
+    "plywood_seam_bottom_10p5": 4
+  },
+  "parameters": {
+    "t": 12,
+    "inside_w": 593.4000000000001,
+    "inside_h": 665.5000000000001,
+    "cap_w": 617.4000000000001,
+    "depth": 209.0,
+    "face_t": 3.0,
+    "tie_t": 3.0,
+    "hole_x": 89.3,
+    "low_y": 99.65,
+    "stations": [
+      22,
+      58.5,
+      104.5,
+      150.5,
+      187.0
+    ],
+    "retainer_y": [
+      227.65,
+      449.95
+    ],
+    "cap_retainer_x": [
+      -302.7,
+      -98.9,
+      98.9,
+      302.7
+    ]
+  }
+}

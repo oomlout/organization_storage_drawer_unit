@@ -1,0 +1,214 @@
+array:
+    host: 2x7
+    runner_mm: 2
+    runner_width_mm: 15
+    units_across: 3
+    units_high: 3
+bip_39_2_word_array:
+- bag
+- pave
+bip_39_2_word_no_space: bagpave
+bip_39_2_word_space: bag pave
+bip_39_2_word_underscore: bag_pave
+bip_39_3_word_array:
+- bag
+- pave
+- expect
+bip_39_3_word_no_space: bagpaveexpect
+bip_39_3_word_space: bag pave expect
+bip_39_3_word_underscore: bag_pave_expect
+bip_39_full_array:
+- bag
+- pave
+- expect
+- swamp
+- crane
+- urge
+- hungry
+- uncle
+- absorb
+- foam
+- injury
+- acquire
+bip_39_full_no_space: bagpaveexpectswampcraneurgehungryuncleabsorbfoaminjuryacquire
+bip_39_full_space: bag pave expect swamp crane urge hungry uncle absorb foam injury
+    acquire
+bip_39_full_underscore: bag_pave_expect_swamp_crane_urge_hungry_uncle_absorb_foam_injury_acquire
+directory: parts/oobb_organization_storage_drawer_unit_systempak_209_100_ml_2x7_array_3_by_3_v9
+id: oobb_organization_storage_drawer_unit_systempak_209_100_ml_2x7_array_3_by_3_v9
+id_no_class: oobb_organization_storage_drawer_unit_systempak_209_100_ml_2x7_array_3_by_3_v9
+id_no_size: oobb_organization_storage_drawer_unit_systempak_209_100_ml_2x7_array_3_by_3_v9
+id_no_type: oobb_organization_storage_drawer_unit_systempak_209_100_ml_2x7_array_3_by_3_v9
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_organization_storage_drawer_unit_systempak_209_100_ml_2x7_array_3_by_3_v9
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_organization_storage_drawer_unit_systempak_209_100_ml_2x7_array_3_by_3_v9
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_organization_storage_drawer_unit_systempak_209_100_ml_2x7_array_3_by_3_v9
+md5: 119431416d9325dedbd76400cb41d081
+md5_10: 119431416d
+md5_10_upper: 119431416D
+md5_5: '11943'
+md5_5_upper: '11943'
+md5_6: '119431'
+md5_6_alpha: ooxd
+md5_6_alpha_upper: OOXD
+md5_6_upper: '119431'
+name: Oobb Organization Storage Drawer Unit Systempak 209 100 Ml 2X7 Array 3 By 3
+    V9
+name_no_class: Oobb Organization Storage Drawer Unit Systempak 209 100 Ml 2X7 Array
+    3 By 3 V9
+name_no_size: Oobb Organization Storage Drawer Unit Systempak 209 100 Ml 2X7 Array
+    3 By 3 V9
+name_no_type: Oobb Organization Storage Drawer Unit Systempak 209 100 Ml 2X7 Array
+    3 By 3 V9
+oobb_details:
+    array:
+        host: 2x7
+        runner_mm: 2
+        runner_width_mm: 15
+        units_across: 3
+        units_high: 3
+    part_role: array
+    product_name: Three by three drawer array
+    style: ai_version_9
+    taxonomy_1: oobb
+    taxonomy_2: organization
+    taxonomy_3: storage
+    taxonomy_4: drawer_unit
+    taxonomy_5: systempak_209_100_ml
+    taxonomy_6: 2x7_array
+    taxonomy_7: 3_by_3
+    taxonomy_8: v9
+    variant: array-3x3
+    version: 9
+oomp_key: oomp_oobb_organization_storage_drawer_unit_systempak_209_100_ml_2x7_array_3_by_3_v9
+part_role: array
+product_name: Three by three drawer array
+style: ai_version_9
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: organization
+taxonomy_2_capital: Organization
+taxonomy_2_first_letter: o
+taxonomy_2_first_letter_upper: O
+taxonomy_2_length_1: o
+taxonomy_2_length_2: or
+taxonomy_2_length_3: org
+taxonomy_2_length_4: orga
+taxonomy_2_length_5: organ
+taxonomy_2_upper: ORGANIZATION
+taxonomy_2_upper_length_1: O
+taxonomy_2_upper_length_2: OR
+taxonomy_2_upper_length_3: ORG
+taxonomy_2_upper_length_4: ORGA
+taxonomy_2_upper_length_5: ORGAN
+taxonomy_3: storage
+taxonomy_3_capital: Storage
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: st
+taxonomy_3_length_3: sto
+taxonomy_3_length_4: stor
+taxonomy_3_length_5: stora
+taxonomy_3_upper: STORAGE
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: ST
+taxonomy_3_upper_length_3: STO
+taxonomy_3_upper_length_4: STOR
+taxonomy_3_upper_length_5: STORA
+taxonomy_4: drawer_unit
+taxonomy_4_capital: Drawer Unit
+taxonomy_4_first_letter: d
+taxonomy_4_first_letter_upper: D
+taxonomy_4_length_1: d
+taxonomy_4_length_2: dr
+taxonomy_4_length_3: dra
+taxonomy_4_length_4: draw
+taxonomy_4_length_5: drawe
+taxonomy_4_upper: DRAWER_UNIT
+taxonomy_4_upper_length_1: D
+taxonomy_4_upper_length_2: DR
+taxonomy_4_upper_length_3: DRA
+taxonomy_4_upper_length_4: DRAW
+taxonomy_4_upper_length_5: DRAWE
+taxonomy_5: systempak_209_100_ml
+taxonomy_5_capital: Systempak 209.100 Ml
+taxonomy_5_first_letter: s
+taxonomy_5_first_letter_upper: S
+taxonomy_5_length_1: s
+taxonomy_5_length_2: sy
+taxonomy_5_length_3: sys
+taxonomy_5_length_4: syst
+taxonomy_5_length_5: syste
+taxonomy_5_upper: SYSTEMPAK_209_100_ML
+taxonomy_5_upper_length_1: S
+taxonomy_5_upper_length_2: SY
+taxonomy_5_upper_length_3: SYS
+taxonomy_5_upper_length_4: SYST
+taxonomy_5_upper_length_5: SYSTE
+taxonomy_6: 2x7_array
+taxonomy_6_capital: 2X7 Array
+taxonomy_6_first_letter: '2'
+taxonomy_6_first_letter_upper: '2'
+taxonomy_6_length_1: '2'
+taxonomy_6_length_2: 2x
+taxonomy_6_length_3: 2x7
+taxonomy_6_length_4: 2x7_
+taxonomy_6_length_5: 2x7_a
+taxonomy_6_upper: 2X7_ARRAY
+taxonomy_6_upper_length_1: '2'
+taxonomy_6_upper_length_2: 2X
+taxonomy_6_upper_length_3: 2X7
+taxonomy_6_upper_length_4: 2X7_
+taxonomy_6_upper_length_5: 2X7_A
+taxonomy_7: 3_by_3
+taxonomy_7_capital: 3 By 3
+taxonomy_7_first_letter: '3'
+taxonomy_7_first_letter_upper: '3'
+taxonomy_7_length_1: '3'
+taxonomy_7_length_2: '3_'
+taxonomy_7_length_3: 3_b
+taxonomy_7_length_4: 3_by
+taxonomy_7_length_5: 3_by_
+taxonomy_7_upper: 3_BY_3
+taxonomy_7_upper_length_1: '3'
+taxonomy_7_upper_length_2: '3_'
+taxonomy_7_upper_length_3: 3_B
+taxonomy_7_upper_length_4: 3_BY
+taxonomy_7_upper_length_5: 3_BY_
+taxonomy_8: v9
+taxonomy_8_capital: V9
+taxonomy_8_first_letter: v
+taxonomy_8_first_letter_upper: V
+taxonomy_8_length_1: v
+taxonomy_8_length_2: v9
+taxonomy_8_length_3: v9
+taxonomy_8_length_4: v9
+taxonomy_8_length_5: v9
+taxonomy_8_upper: V9
+taxonomy_8_upper_length_1: V
+taxonomy_8_upper_length_2: V9
+taxonomy_8_upper_length_3: V9
+taxonomy_8_upper_length_4: V9
+taxonomy_8_upper_length_5: V9
+taxonomy_9: ''
+variant: array-3x3
+version: 9

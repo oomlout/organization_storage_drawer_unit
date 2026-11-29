@@ -4,9 +4,9 @@ import oobb
 
 
 def cut(pos, thing, **kwargs):
-    """Complete V8 removals, independent of every frozen connector profile."""
+    """Complete V9 removals, independent of every frozen connector profile."""
     p=kwargs
-    component=p['v8_component']
+    component=p['v9_component']
     if component=='sample_window':
         x0,y0,x1,y1=p['sample_bounds']
         for x,y,w,h in [(-500,-500,x0+500,1000),(x1,-500,500,1000),
@@ -56,16 +56,6 @@ def cut(pos, thing, **kwargs):
         oobb.append_full(thing,type='negative',shape='oobb_hole',m='',
             mode='true',radius_name='m3',depth=oobb.gv('nut_depth_m3','true')+.2,
             pos=[0,0,-.1])
-        return
-    if component=='clip_reinforcement':
-        depth=p['laser_face_test']['reinforcement_thickness']
-        oobb.append_full(thing,**dict(p,type='negative',shape='cube',m='',
-            size=[p['receiver_hole_width'],p['receiver_hole_height'],depth+.2],
-            pos=[p.get('reinforcement_hole_offset_x',0)-p['receiver_hole_width']/2,-p['receiver_hole_height']/2,-.1]))
-        for relief in p['reinforcement_reliefs']:
-            oobb.append_full(thing,**dict(p,type='negative',shape='cylinder',m='',
-                radius=relief['radius'],h=depth+.2,
-                pos=[relief['x'],relief['y'],-.1]))
         return
     if component=='frame_face':
         q=p['frame']

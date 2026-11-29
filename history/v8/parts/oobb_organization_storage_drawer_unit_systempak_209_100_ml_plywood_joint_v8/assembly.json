@@ -1,0 +1,551 @@
+{
+  "compatible_frames": [
+    "1x1",
+    "2x2",
+    "2x7"
+  ],
+  "parts": {
+    "plywood_double_41p5": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          41.5
+        ]
+      ],
+      [
+        -0.9,
+        -3.9,
+        21.6,
+        45.4
+      ],
+      [
+        15.6,
+        20.75
+      ]
+    ],
+    "plywood_seam_top_13p6": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          19.2,
+          0
+        ]
+      ],
+      [
+        -0.9,
+        -25.6,
+        20.099999999999998,
+        3.9
+      ],
+      [
+        9.6,
+        -19.6
+      ]
+    ],
+    "plywood_corner_top_13p6_right": [
+      [
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        -0.9,
+        -25.6,
+        21.6,
+        3.9
+      ],
+      [
+        15.600000000000001,
+        -19.6
+      ]
+    ],
+    "plywood_corner_top_13p6_left": [
+      [
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        -21.6,
+        -25.6,
+        0.9,
+        3.9
+      ],
+      [
+        -15.600000000000001,
+        -19.6
+      ]
+    ],
+    "plywood_seam_bottom_28p5": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          19.2,
+          0
+        ]
+      ],
+      [
+        -0.9,
+        -3.9,
+        20.099999999999998,
+        40.5
+      ],
+      [
+        9.6,
+        34.5
+      ]
+    ],
+    "plywood_corner_bottom_28p5_right": [
+      [
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        -0.9,
+        -3.9,
+        21.6,
+        40.5
+      ],
+      [
+        15.600000000000001,
+        34.5
+      ]
+    ],
+    "plywood_corner_bottom_28p5_left": [
+      [
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        -21.6,
+        -3.9,
+        0.9,
+        40.5
+      ],
+      [
+        -15.600000000000001,
+        34.5
+      ]
+    ],
+    "plywood_double_32p5": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          32.5
+        ]
+      ],
+      [
+        -0.9,
+        -3.9,
+        21.6,
+        36.4
+      ],
+      [
+        15.6,
+        16.25
+      ]
+    ],
+    "plywood_double_34p5": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          34.5
+        ]
+      ],
+      [
+        -0.9,
+        -3.9,
+        21.6,
+        38.4
+      ],
+      [
+        15.6,
+        17.25
+      ]
+    ],
+    "plywood_seam_top_22p6": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          19.2,
+          0
+        ]
+      ],
+      [
+        -0.9,
+        -34.6,
+        20.099999999999998,
+        3.9
+      ],
+      [
+        9.6,
+        -28.6
+      ]
+    ],
+    "plywood_corner_top_22p6_right": [
+      [
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        -0.9,
+        -34.6,
+        21.6,
+        3.9
+      ],
+      [
+        15.600000000000001,
+        -28.6
+      ]
+    ],
+    "plywood_corner_top_22p6_left": [
+      [
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        -21.6,
+        -34.6,
+        0.9,
+        3.9
+      ],
+      [
+        -15.600000000000001,
+        -28.6
+      ]
+    ],
+    "plywood_seam_bottom_10p5": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          19.2,
+          0
+        ]
+      ],
+      [
+        -0.9,
+        -3.9,
+        20.099999999999998,
+        22.5
+      ],
+      [
+        9.6,
+        16.5
+      ]
+    ],
+    "plywood_corner_bottom_10p5_right": [
+      [
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        -0.9,
+        -3.9,
+        21.6,
+        22.5
+      ],
+      [
+        15.600000000000001,
+        16.5
+      ]
+    ],
+    "plywood_corner_bottom_10p5_left": [
+      [
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        -21.6,
+        -3.9,
+        0.9,
+        22.5
+      ],
+      [
+        -15.600000000000001,
+        16.5
+      ]
+    ]
+  },
+  "applications": {
+    "plywood_double_41p5": [
+      "1x1 flush",
+      "2x2 flush"
+    ],
+    "plywood_seam_top_13p6": [
+      "1x1 top seam",
+      "2x2 top seam"
+    ],
+    "plywood_corner_top_13p6_right": [
+      "1x1 top right corner, viewed from outside",
+      "2x2 top right corner, viewed from outside"
+    ],
+    "plywood_corner_top_13p6_left": [
+      "1x1 top left corner, viewed from outside",
+      "2x2 top left corner, viewed from outside"
+    ],
+    "plywood_seam_bottom_28p5": [
+      "1x1 bottom seam",
+      "2x2 bottom seam"
+    ],
+    "plywood_corner_bottom_28p5_right": [
+      "1x1 bottom right corner, viewed from outside",
+      "2x2 bottom right corner, viewed from outside"
+    ],
+    "plywood_corner_bottom_28p5_left": [
+      "1x1 bottom left corner, viewed from outside",
+      "2x2 bottom left corner, viewed from outside"
+    ],
+    "plywood_double_32p5": [
+      "2x7 flush"
+    ],
+    "plywood_double_34p5": [
+      "2x7 with 2 mm tier gap"
+    ],
+    "plywood_seam_top_22p6": [
+      "2x7 top seam"
+    ],
+    "plywood_corner_top_22p6_right": [
+      "2x7 top right corner, viewed from outside"
+    ],
+    "plywood_corner_top_22p6_left": [
+      "2x7 top left corner, viewed from outside"
+    ],
+    "plywood_seam_bottom_10p5": [
+      "2x7 bottom seam"
+    ],
+    "plywood_corner_bottom_10p5_right": [
+      "2x7 bottom right corner, viewed from outside"
+    ],
+    "plywood_corner_bottom_10p5_left": [
+      "2x7 bottom left corner, viewed from outside"
+    ]
+  },
+  "face_bore_clearances": {
+    "plywood_double_41p5": [
+      [
+        4.6,
+        8.0,
+        8.0,
+        2.05
+      ],
+      [
+        4.6,
+        18.0,
+        18.0,
+        2.05
+      ],
+      [
+        4.6,
+        23.5,
+        23.5,
+        2.05
+      ],
+      [
+        4.6,
+        33.5,
+        33.5,
+        2.05
+      ]
+    ],
+    "plywood_seam_top_13p6": [
+      [
+        4.6,
+        -8.0,
+        -8.0,
+        2.05
+      ],
+      [
+        14.6,
+        -8.0,
+        -8.0,
+        2.05
+      ]
+    ],
+    "plywood_corner_top_13p6_right": [
+      [
+        4.6,
+        -8.0,
+        -8.0,
+        2.05
+      ]
+    ],
+    "plywood_corner_top_13p6_left": [
+      [
+        -4.6,
+        -8.0,
+        -8.0,
+        2.05
+      ]
+    ],
+    "plywood_seam_bottom_28p5": [
+      [
+        4.6,
+        23.5,
+        23.5,
+        2.05
+      ],
+      [
+        14.6,
+        23.5,
+        23.5,
+        2.05
+      ]
+    ],
+    "plywood_corner_bottom_28p5_right": [
+      [
+        4.6,
+        23.5,
+        23.5,
+        2.05
+      ]
+    ],
+    "plywood_corner_bottom_28p5_left": [
+      [
+        -4.6,
+        23.5,
+        23.5,
+        2.05
+      ]
+    ],
+    "plywood_double_32p5": [
+      [
+        4.6,
+        5.5,
+        5.5,
+        2.05
+      ],
+      [
+        4.6,
+        15.5,
+        17.0,
+        2.05
+      ],
+      [
+        4.6,
+        27.0,
+        27.0,
+        2.05
+      ]
+    ],
+    "plywood_double_34p5": [
+      [
+        4.6,
+        5.5,
+        5.5,
+        2.05
+      ],
+      [
+        4.6,
+        17.0,
+        17.5,
+        2.05
+      ],
+      [
+        4.6,
+        29.0,
+        29.0,
+        2.05
+      ]
+    ],
+    "plywood_seam_top_22p6": [
+      [
+        4.6,
+        -17.0,
+        -17.0,
+        2.05
+      ],
+      [
+        14.6,
+        -17.0,
+        -17.0,
+        2.05
+      ]
+    ],
+    "plywood_corner_top_22p6_right": [
+      [
+        4.6,
+        -17.0,
+        -17.0,
+        2.05
+      ]
+    ],
+    "plywood_corner_top_22p6_left": [
+      [
+        -4.6,
+        -17.0,
+        -17.0,
+        2.05
+      ]
+    ],
+    "plywood_seam_bottom_10p5": [
+      [
+        4.6,
+        5.5,
+        5.5,
+        2.05
+      ],
+      [
+        14.6,
+        5.5,
+        5.5,
+        2.05
+      ]
+    ],
+    "plywood_corner_bottom_10p5_right": [
+      [
+        4.6,
+        5.5,
+        5.5,
+        2.05
+      ]
+    ],
+    "plywood_corner_bottom_10p5_left": [
+      [
+        -4.6,
+        5.5,
+        5.5,
+        2.05
+      ]
+    ]
+  },
+  "flange_mm": 3.0,
+  "beam_screw": "M3 x 20 countersunk"
+}

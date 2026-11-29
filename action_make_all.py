@@ -1,4 +1,4 @@
-"""Build V8 source records, CAD, print kits, fit reports and illustrated assembly guides."""
+"""Build V9 source records, CAD, print kits, fit reports and illustrated assembly guides."""
 import argparse
 from working import run
 from working_oomp_populate import get_current_options

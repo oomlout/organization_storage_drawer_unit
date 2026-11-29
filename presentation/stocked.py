@@ -28,7 +28,7 @@ def edge_label_y(p, row, joined_above=False):
 
 def frame_pots(folder, scratch, p, record, frame, *, labels=None, joined_above=False):
     from .scenes import item, pose
-    from v8_manufacturing import write_solid
+    from v9_manufacturing import write_solid
     import working_scad as cad
 
     model = model_folder(record["container"])

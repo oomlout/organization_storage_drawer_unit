@@ -98,7 +98,7 @@ def render_joints(folder, shapes, thickness, reference_pitch, examples):
 
 
 def installation_views(folder, shapes, thickness, examples, scratch):
-    from v8_manufacturing import openscad
+    from v9_manufacturing import openscad
     import working_scad as cad
 
     views = []

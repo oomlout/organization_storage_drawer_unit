@@ -1,0 +1,19 @@
+V9 Systempak 209 / 2x7 per face / 28 pots total
+Print front.stl and back.stl once each, outside face down. Keep the handed faces in their supplied orientations.
+Print each of these batches ONCE, in the supplied orientation:
+  snap_beams_01.stl  (9 x snap_beam)
+  snap_beams_02.stl  (8 x snap_beam)
+  screw_beams.stl  (4 x screw_beam)
+  front_plugs_square_01.stl  (15 x front_plug_square)
+  front_plugs_square_02.stl  (15 x front_plug_square)
+  front_plugs_square_03.stl  (4 x front_plug_square)
+  screw_adapters.stl  (8 x screw_adapter)
+Individual component STLs are spares. 3dpr is a quantity overview; assembled is a reference.
+Fit M3 nuts through the side openings in the screw beams before closing the frame.
+Seat beams on the inside face. Fit the friction caps and screw adapters from outside.
+Use 8 M3 nuts and 8 M3 x 20 countersunk screws for the beam mounts.
+Fit square caps to any snap mounts. The four outer screw beams accept the joining brackets.
+The enclosure supplies the bottom floor. Install identical pots from both faces.
+Laser alternative: cut front_laser_2d.dxf twice from measured 3 mm sheet. Keep receiver X positions aligned.
+Laser catches have square edges. Test sample_71.stl and a front cap in receiver_3_0.stl or a receiver_laser.dxf offcut before making a full frame.
+Use the beam-mounted joining brackets from the separate oobb_organization_storage_drawer_unit_systempak_209_100_ml_joiners_v9 part.

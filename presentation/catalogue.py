@@ -134,7 +134,7 @@ def write_part(folder, record, meta, steps, items):
         f'{record["column"]} × {record["row"]} openings on each face. The two banks hold '
         f'{record["drawer_count"]} {record["drawer_capacity_ml"]} ml {record["tray_name"]} pots in total.'
         if frame
-        else "Join two V8 frames along an edge, or join four at a corner. The standard and loose-clearance fronts share the same matching extruded backer for each shape."
+        else "Join two V9 frames along an edge, or join four at a corner. The standard and loose-clearance fronts share the same matching extruded backer for each shape."
     )
     lines = [
         f"# {name}",
@@ -159,9 +159,10 @@ def write_part(folder, record, meta, steps, items):
             f'The kit uses a {meta["inside_span_mm"]:g} mm inside rail span. The enclosure supplies the bottom floor.',
             "",
             "Print each handed face and each listed batch once. Individual component files are spares. "
-            "For a laser build, cut the 6 mm face pattern twice, or cut one complete 3 mm reinforced trial pattern per face.",
+            "For a laser build, cut two copies of the 3 mm face pattern.",
             "",
-            "[6 mm laser face](front_laser_2d.dxf) · [3 mm reinforced trial](front_3mm_test_2d.dxf)",
+            "[3 mm laser face](front_laser_2d.dxf) · [Test clip](sample_71.stl) · "
+            "[Printed test receiver](receiver_3_0.stl) · [Laser test receiver](receiver_laser.dxf)",
         ]
         lines += ["", "**Print one of each file**", "",
                   "[Front face](front.stl), [rear face](back.stl), " +
@@ -189,7 +190,7 @@ def write_part(folder, record, meta, steps, items):
                 "[Slot assignments](label-map.json) · [Reference model fit](pot-fit.json)",
             ]
         if "compatible_joiner_part" in meta:
-            lines += ["", f"[Joining brackets](../{meta['compatible_joiner_part']}/README.md) and [frame-to-plywood joint](../{meta['compatible_joiner_part'].replace('_joiners_v8','_plywood_joint_v8')}/README.md)"]
+            lines += ["", f"[Joining brackets](../{meta['compatible_joiner_part']}/README.md) and [frame-to-plywood joint](../{meta['compatible_joiner_part'].replace('_joiners_v9','_plywood_joint_v9')}/README.md)"]
     else:
         hosts = [o for o in get_current_options() if o["variant"] in record["compatible_frames"]]
         lines += [
@@ -259,7 +260,7 @@ def write_index(root, records):
         f'{hero["column"]*hero["row"]} pots per face, {hero["drawer_count"]} in total. '
         f'The removable {hero["tray_name"]} pots slide in from either side.',
         "",
-        f'This build uses two handed faces, {hero["snap_beam_count"]} snap beams and {hero["screw_beam_count"]} screw beams. '
+        f'This build uses two 3 mm handed faces, {hero["snap_beam_count"]} snap beams and {hero["screw_beam_count"]} screw beams. '
         "For a fastener cabinet, one bank can hold screws and the opposite bank their matching nuts.",
         "",
         manual_links(hero, base(hero) + "/"),

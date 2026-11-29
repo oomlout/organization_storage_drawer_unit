@@ -1,0 +1,111 @@
+{
+  "mesh_views": 14,
+  "beam_mount_combinations": 8,
+  "both_faces_checked": true,
+  "module_depth": {
+    "beam_seat_span_mm": 203.0,
+    "face_to_face_mm": 209.0,
+    "including_fittings_mm": 213.8
+  },
+  "clip_fit": {
+    "panel_mm": 3.0,
+    "receiver_width_mm": 5.2,
+    "shoulder_gap_mm": 0.101,
+    "hook_overlap_per_side_mm": 1.2,
+    "clip_tip_to_cap_roof_mm": 0.2,
+    "both_caps_checked": true
+  },
+  "screw_guides": {
+    "front_gap_mm": 0.1,
+    "rear_gap_mm": 0.1
+  },
+  "drawer_count": 2,
+  "laser_cuts": [
+    {
+      "file": "front_laser_2d.dxf",
+      "closed_contours": 10,
+      "units": "mm",
+      "layer": "CUT",
+      "area_mm2": 5146.843367595999,
+      "profile_difference_mm2": 0.01198778828141028,
+      "maximum_contour_difference_mm": 6.474583873471283e-05
+    },
+    {
+      "file": "receiver_laser.dxf",
+      "closed_contours": 2,
+      "units": "mm",
+      "layer": "CUT",
+      "area_mm2": 869.2906405000003,
+      "profile_difference_mm2": 0.002740340123313872,
+      "maximum_contour_difference_mm": 6.31261866609994e-05
+    }
+  ],
+  "stop_profiles": [
+    {
+      "face": "front",
+      "kind": "top_catch",
+      "column": 0,
+      "row": null,
+      "profile_mm": [
+        4.889999999999999,
+        6.289999999999999,
+        7.6899999999999995
+      ]
+    },
+    {
+      "face": "front",
+      "kind": "top_catch",
+      "column": 0,
+      "row": null,
+      "profile_mm": [
+        4.889999999999999,
+        6.289999999999999,
+        7.6899999999999995
+      ]
+    },
+    {
+      "face": "back",
+      "kind": "top_catch",
+      "column": 0,
+      "row": null,
+      "profile_mm": [
+        4.889999999999999,
+        6.289999999999999,
+        7.6899999999999995
+      ]
+    },
+    {
+      "face": "back",
+      "kind": "top_catch",
+      "column": 0,
+      "row": null,
+      "profile_mm": [
+        4.889999999999999,
+        6.289999999999999,
+        7.6899999999999995
+      ]
+    },
+    {
+      "face": "front_laser",
+      "kind": "top_catch",
+      "column": 0,
+      "row": null,
+      "profile_mm": [
+        7.789999999999999,
+        7.789999999999999,
+        7.789999999999999
+      ]
+    },
+    {
+      "face": "front_laser",
+      "kind": "top_catch",
+      "column": 0,
+      "row": null,
+      "profile_mm": [
+        7.789999999999999,
+        7.789999999999999,
+        7.789999999999999
+      ]
+    }
+  ]
+}

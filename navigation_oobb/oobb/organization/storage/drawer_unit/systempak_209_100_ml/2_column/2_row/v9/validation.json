@@ -1,0 +1,309 @@
+{
+  "mesh_views": 16,
+  "beam_mount_combinations": 18,
+  "both_faces_checked": true,
+  "module_depth": {
+    "beam_seat_span_mm": 203.0,
+    "face_to_face_mm": 209.0,
+    "including_fittings_mm": 218.2
+  },
+  "clip_fit": {
+    "panel_mm": 3.0,
+    "receiver_width_mm": 5.2,
+    "shoulder_gap_mm": 0.101,
+    "hook_overlap_per_side_mm": 1.2,
+    "clip_tip_to_cap_roof_mm": 0.2,
+    "both_caps_checked": true
+  },
+  "screw_guides": {
+    "front_gap_mm": 0.1,
+    "rear_gap_mm": 0.1
+  },
+  "drawer_count": 8,
+  "laser_cuts": [
+    {
+      "file": "front_laser_2d.dxf",
+      "closed_contours": 18,
+      "units": "mm",
+      "layer": "CUT",
+      "area_mm2": 10926.970473525911,
+      "profile_difference_mm2": 0.02538825777312293,
+      "maximum_contour_difference_mm": 6.749581717567098e-05
+    },
+    {
+      "file": "receiver_laser.dxf",
+      "closed_contours": 2,
+      "units": "mm",
+      "layer": "CUT",
+      "area_mm2": 869.2906405000003,
+      "profile_difference_mm2": 0.002740340123313872,
+      "maximum_contour_difference_mm": 6.31261866609994e-05
+    }
+  ],
+  "stop_profiles": [
+    {
+      "face": "front",
+      "kind": "top_catch",
+      "column": 0,
+      "row": null,
+      "profile_mm": [
+        4.890000381469726,
+        6.290000381469724,
+        7.690000381469723
+      ]
+    },
+    {
+      "face": "front",
+      "kind": "floor",
+      "column": 0,
+      "row": 0,
+      "profile_mm": [
+        5.89000009536743,
+        7.29000009536743,
+        8.69000009536743
+      ]
+    },
+    {
+      "face": "front",
+      "kind": "top_catch",
+      "column": 0,
+      "row": null,
+      "profile_mm": [
+        4.890000381469726,
+        6.290000381469724,
+        7.690000381469723
+      ]
+    },
+    {
+      "face": "front",
+      "kind": "floor",
+      "column": 0,
+      "row": 0,
+      "profile_mm": [
+        5.89000009536743,
+        7.29000009536743,
+        8.69000009536743
+      ]
+    },
+    {
+      "face": "front",
+      "kind": "top_catch",
+      "column": 1,
+      "row": null,
+      "profile_mm": [
+        4.890000381469726,
+        6.290000381469724,
+        7.690000381469723
+      ]
+    },
+    {
+      "face": "front",
+      "kind": "floor",
+      "column": 1,
+      "row": 0,
+      "profile_mm": [
+        5.89000009536743,
+        7.29000009536743,
+        8.69000009536743
+      ]
+    },
+    {
+      "face": "front",
+      "kind": "top_catch",
+      "column": 1,
+      "row": null,
+      "profile_mm": [
+        4.890000381469726,
+        6.290000381469724,
+        7.690000381469723
+      ]
+    },
+    {
+      "face": "front",
+      "kind": "floor",
+      "column": 1,
+      "row": 0,
+      "profile_mm": [
+        5.89000009536743,
+        7.29000009536743,
+        8.69000009536743
+      ]
+    },
+    {
+      "face": "back",
+      "kind": "top_catch",
+      "column": 0,
+      "row": null,
+      "profile_mm": [
+        4.890000381469726,
+        6.290000381469724,
+        7.690000381469723
+      ]
+    },
+    {
+      "face": "back",
+      "kind": "floor",
+      "column": 0,
+      "row": 0,
+      "profile_mm": [
+        5.89000009536743,
+        7.29000009536743,
+        8.69000009536743
+      ]
+    },
+    {
+      "face": "back",
+      "kind": "top_catch",
+      "column": 0,
+      "row": null,
+      "profile_mm": [
+        4.890000381469726,
+        6.290000381469724,
+        7.690000381469723
+      ]
+    },
+    {
+      "face": "back",
+      "kind": "floor",
+      "column": 0,
+      "row": 0,
+      "profile_mm": [
+        5.89000009536743,
+        7.29000009536743,
+        8.69000009536743
+      ]
+    },
+    {
+      "face": "back",
+      "kind": "top_catch",
+      "column": 1,
+      "row": null,
+      "profile_mm": [
+        4.890000381469726,
+        6.290000381469724,
+        7.690000381469723
+      ]
+    },
+    {
+      "face": "back",
+      "kind": "floor",
+      "column": 1,
+      "row": 0,
+      "profile_mm": [
+        5.89000009536743,
+        7.29000009536743,
+        8.69000009536743
+      ]
+    },
+    {
+      "face": "back",
+      "kind": "top_catch",
+      "column": 1,
+      "row": null,
+      "profile_mm": [
+        4.890000381469726,
+        6.290000381469724,
+        7.690000381469723
+      ]
+    },
+    {
+      "face": "back",
+      "kind": "floor",
+      "column": 1,
+      "row": 0,
+      "profile_mm": [
+        5.89000009536743,
+        7.29000009536743,
+        8.69000009536743
+      ]
+    },
+    {
+      "face": "front_laser",
+      "kind": "top_catch",
+      "column": 0,
+      "row": null,
+      "profile_mm": [
+        7.790000381469724,
+        7.790000381469724,
+        7.790000381469724
+      ]
+    },
+    {
+      "face": "front_laser",
+      "kind": "floor",
+      "column": 0,
+      "row": 0,
+      "profile_mm": [
+        8.79000009536743,
+        8.79000009536743,
+        8.79000009536743
+      ]
+    },
+    {
+      "face": "front_laser",
+      "kind": "top_catch",
+      "column": 0,
+      "row": null,
+      "profile_mm": [
+        7.790000381469724,
+        7.790000381469724,
+        7.790000381469724
+      ]
+    },
+    {
+      "face": "front_laser",
+      "kind": "floor",
+      "column": 0,
+      "row": 0,
+      "profile_mm": [
+        8.79000009536743,
+        8.79000009536743,
+        8.79000009536743
+      ]
+    },
+    {
+      "face": "front_laser",
+      "kind": "top_catch",
+      "column": 1,
+      "row": null,
+      "profile_mm": [
+        7.790000381469724,
+        7.790000381469724,
+        7.790000381469724
+      ]
+    },
+    {
+      "face": "front_laser",
+      "kind": "floor",
+      "column": 1,
+      "row": 0,
+      "profile_mm": [
+        8.79000009536743,
+        8.79000009536743,
+        8.79000009536743
+      ]
+    },
+    {
+      "face": "front_laser",
+      "kind": "top_catch",
+      "column": 1,
+      "row": null,
+      "profile_mm": [
+        7.790000381469724,
+        7.790000381469724,
+        7.790000381469724
+      ]
+    },
+    {
+      "face": "front_laser",
+      "kind": "floor",
+      "column": 1,
+      "row": 0,
+      "profile_mm": [
+        8.79000009536743,
+        8.79000009536743,
+        8.79000009536743
+      ]
+    }
+  ]
+}

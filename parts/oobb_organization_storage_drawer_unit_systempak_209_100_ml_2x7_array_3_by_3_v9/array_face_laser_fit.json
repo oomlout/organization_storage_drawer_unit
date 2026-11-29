@@ -1,0 +1,20 @@
+{
+  "size_mm": [
+    593.0,
+    664.9,
+    3.0
+  ],
+  "connected_sheets": 1,
+  "drawer_openings": 126,
+  "beam_receivers": 189,
+  "corner_holes": 36,
+  "tier_slots": 12,
+  "runner_ends_checked": 24,
+  "rail_edge_clearance_mm": 0.2,
+  "trim_per_side_mm": 0.2,
+  "tier_gap_mm": 2,
+  "closed_cut_paths": 364,
+  "max_stl_dxf_error_mm": 0.000633,
+  "front_hardware_intersection_mm3": 1e-06,
+  "rear_hardware_intersection_mm3": 1e-06
+}

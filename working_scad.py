@@ -1,25 +1,25 @@
 import copy
 import oobb
 
-# Current side-printed V8 beams: allow the bin to project through each face.
+# Current side-printed V9 beams: allow the bin to project through each face.
 # Override with beam_depth_reduction_per_end in the SCAD-stage inputs (0 restores
 # full depth). This reduces the span, never the retaining pins or screw guides.
-V8_BEAM_DEPTH_REDUCTION_PER_END = 7.5
+V9_BEAM_DEPTH_REDUCTION_PER_END = 7.5
 
 
 def component_parameters(**kwargs):
-    """Resolve and check the common V8 beam, receiver and latch dimensions."""
+    """Resolve and check the common V9 beam, receiver and latch dimensions."""
     import math
     p = copy.deepcopy(kwargs)
     for key in ['panel_thickness','receiver_hole_width','receiver_hole_height',
                 'neck_width','tongue_height','grip_width','grip_length',
                 'hook_projection','hook_land','lead_angle']:
         if not isinstance(p[key], (int,float)) or not math.isfinite(p[key]) or p[key] <= 0:
-            raise ValueError('Invalid V8 dimension: '+key)
+            raise ValueError('Invalid V9 dimension: '+key)
     if not 20 <= p['lead_angle'] <= 45:
-        raise ValueError('V8 lead angle must be 20–45 degrees')
+        raise ValueError('V9 lead angle must be 20–45 degrees')
     if p['receiver_hole_height'] <= p['tongue_height'] or p['receiver_hole_width'] <= p['neck_width']:
-        raise ValueError('V8 rigid tongue needs positive clearance')
+        raise ValueError('V9 rigid tongue needs positive clearance')
     p['outer'] = p['neck_width']/2
     p['hook_ramp'] = p['hook_projection']/math.tan(math.radians(p['lead_angle']))
     p['side_clearance'] = (p['receiver_hole_width']-p['neck_width'])/2
@@ -59,14 +59,14 @@ def component_parameters(**kwargs):
         t['strain_proxy'] = 1.5*strength_thickness*p['deflection']/t['spring_length']**2
         t['stiffness_proxy'] = t['arm_thickness']**3/t['spring_length']**3
         if t['root_radius'] < .59 or t['axial_clearance'] < .05:
-            raise ValueError('V8 needs open spring slots and positive end clearance')
+            raise ValueError('V9 needs open spring slots and positive end clearance')
         if p.get('permanent_snap_test'):
             t['closed_arm_gap']=2*(p['outer']-t['tip_thickness']-p['deflection'])
             t['closed_hook_width']=2*(t['tip_thickness']+p['hook_projection'])
             if abs(t['closed_arm_gap'])>1e-6 or abs(t['closed_hook_width']-p['receiver_hole_width'])>1e-6:
                 raise ValueError('Permanent hooks must require full arm contact and still pass the hole')
         elif p['outer']-t['arm_thickness']-p['deflection'] <= p['pilot_half_width']+.1:
-            raise ValueError('V8 compressed arm would hit the rigid pilot')
+            raise ValueError('V9 compressed arm would hit the rigid pilot')
     if p.get('finger_count',5)==4:
         p['outer_strip_width']=p['grip_width']/2-p['outer']-p['outer_release_width']
         if p['outer_strip_width']<1.5:
@@ -102,7 +102,7 @@ def component_parameters(**kwargs):
     s['bore_radius'] = oobb.gv('hole_radius_m3','3dpr')
     s['projection_after_nut'] = s['length']-s['flange_size'][2]-p['panel_thickness']-s['nut_near']-s['nut_depth']
     if s['projection_after_nut'] < 1 or s['guide_depth'] >= p['panel_thickness']:
-        raise ValueError('V8 screw must pass the nut and the adapter must seat on its flange')
+        raise ValueError('V9 screw must pass the nut and the adapter must seat on its flange')
     if 'beam_receiver_depth' in s:
         if (not all(isinstance(s[k],(int,float)) and math.isfinite(s[k]) and s[k]>0
                     for k in ['beam_receiver_depth','guide_depth','mating_clearance','beam_guide_width','beam_guide_height']) or
@@ -118,7 +118,7 @@ def component_parameters(**kwargs):
 
 
 def draw_component(thing, **kwargs):
-    """Solid envelopes here; every removal lives in the V8 container cutout."""
+    """Solid envelopes here; every removal lives in the V9 container cutout."""
     import working_scad_container_cutout as cuts
     p = component_parameters(**kwargs)
     view = p.get('connector_view','clips')
@@ -129,41 +129,41 @@ def draw_component(thing, **kwargs):
             pos=[origin[i]+shift[i] for i in range(3)],objects=sub['components']))
 
     def clip(t, shift=(0,0,0)):
-        sub = oobb.get_default_thing(type='v8_short_clip')
+        sub = oobb.get_default_thing(type='v9_short_clip')
         oobb.append_full(sub, **dict(p,type='positive',shape='cube',m='',
             size=[p['grip_width'],p['grip_length']+t['tip_y'],p['tongue_height']],
             pos=[-p['grip_width']/2,-p['grip_length'],0]))
         cuts.cut([0,0,0],sub,**dict(p,
-            v8_component=('drop_loop' if t.get('technique')=='drop_loop' else 'clip'),trial=t))
+            v9_component=('drop_loop' if t.get('technique')=='drop_loop' else 'clip'),trial=t))
         if p.get('front_plug_test'):
-            body=oobb.get_default_thing(type='v8_upper_supported_clip')
+            body=oobb.get_default_thing(type='v9_upper_supported_clip')
             body['components'].append(dict(type='rotation',typetype='positive',rot=[0,0,0],pos=[0,0,0],objects=sub['components']))
             for side in [-1,1]:
                 x=p['outer']+p['outer_release_width']+.05 if side==1 else -p['grip_width']/2
                 oobb.append_full(body,**dict(p,type='positive',shape='cube',m='',
                     size=[p['outer_strip_width']-.05,p['grip_length'],p['upper_support_height']-p['tongue_height']+.05],
                     pos=[x,-p['grip_length'],p['tongue_height']-.05]))
-            grip=oobb.get_default_thing(type='v8_tall_rear_grip')
+            grip=oobb.get_default_thing(type='v9_tall_rear_grip')
             oobb.append_full(grip,**dict(p,type='positive',shape='cube',m='',
                 size=[p['grip_width'],p['grip_length']+p['spring_root_y']-.5,p['upper_support_height']-p['tongue_height']+.05],
                 pos=[-p['grip_width']/2,-p['grip_length'],p['tongue_height']-.05]))
-            cuts.cut([0,0,0],grip,**dict(p,v8_component='front_upper_support',trial=t))
+            cuts.cut([0,0,0],grip,**dict(p,v9_component='front_upper_support',trial=t))
             body['components'].append(dict(type='rotation',typetype='positive',rot=[0,0,0],pos=[0,0,0],objects=grip['components']))
             sub=body
         place(sub,shift)
 
     def front_cap(shift=(0,0,0)):
-        s=p['front_plug'];body=oobb.get_default_thing(type='v8_front_cover_cup')
+        s=p['front_plug'];body=oobb.get_default_thing(type='v9_front_cover_cup')
         oobb.append_full(body,**dict(p,type='positive',shape='rounded_rectangle',m='',
             size=[s['cover_width'],s['cover_height'],s['cup_depth']],radius=s['cover_radius'],
             pos=[0,s.get('cover_offset_y',0),0]))
-        cuts.cut([0,0,0],body,**dict(p,v8_component='front_cap_cup'))
-        stem=oobb.get_default_thing(type='v8_spreader_stem')
+        cuts.cut([0,0,0],body,**dict(p,v9_component='front_cap_cup'))
+        stem=oobb.get_default_thing(type='v9_spreader_stem')
         oobb.append_full(stem,**dict(p,type='positive',shape='cube',m='',
             size=[s.get('detent_width',s['stem_width'])+.2,s['stem_height'],s['stem_depth']-s['cover_thickness']+.05],
             pos=[-(s.get('detent_width',s['stem_width'])+.2)/2,-s['stem_height']/2,s['cover_thickness']-.05]))
-        cuts.cut([0,0,0],stem,**dict(p,v8_component='front_cap_stem'))
-        combined=oobb.get_default_thing(type='v8_front_cover_and_stem')
+        cuts.cut([0,0,0],stem,**dict(p,v9_component='front_cap_stem'))
+        combined=oobb.get_default_thing(type='v9_front_cover_and_stem')
         for part in [body,stem]:
             combined['components'].append(dict(type='rotation',typetype='positive',rot=[0,0,0],pos=[0,0,0],objects=part['components']))
         place(combined,shift)
@@ -176,38 +176,38 @@ def draw_component(thing, **kwargs):
         count = 1
     elif view.startswith('receiver'):
         thick = p.get('receiver_print_thickness',p['panel_thickness'])
-        sub = oobb.get_default_thing(type='v8_receiver_card')
+        sub = oobb.get_default_thing(type='v9_receiver_card')
         oobb.append_full(sub,**dict(p,type='positive',shape='rounded_rectangle',m='',
             size=[*p['receiver_size'],thick],radius=2,pos=[0,0,0]))
         cuts.cut([0,0,0],sub,**dict(p,
-            v8_component='receiver',receiver_print_thickness=thick))
+            v9_component='receiver',receiver_print_thickness=thick))
         place(sub)
         count = 1
     elif view in ['screw_beam','screw_adapter','screw_test']:
         s=p['screw']
         if view != 'screw_adapter':
-            sub=oobb.get_default_thing(type='v8_screw_beam_end')
+            sub=oobb.get_default_thing(type='v9_screw_beam_end')
             oobb.append_full(sub,**dict(p,type='positive',shape='cube',m='',
                 size=[p['grip_width'],p['grip_length'],s['end_height']],
                 pos=[-p['grip_width']/2,-p['grip_length'],s['axis_height']-s['end_height']/2]))
-            cuts.cut([0,0,0],sub,**dict(p,v8_component='screw_beam'))
+            cuts.cut([0,0,0],sub,**dict(p,v9_component='screw_beam'))
             # Beam long side on the bed; axial bore and side-loading nut match V6.
             place(sub,[0,0,s['end_height']/2-s['axis_height']])
         if view != 'screw_beam':
-            sub=oobb.get_default_thing(type='v8_external_adapter')
+            sub=oobb.get_default_thing(type='v9_external_adapter')
             depth=s.get('adapter_engagement',s['guide_depth'])
             oobb.append_full(sub,**dict(p,type='positive',shape='rounded_rectangle',m='',
                 size=s['flange_size'],radius=.75,pos=[s.get('flange_offset_x',0),0,0]))
             oobb.append_full(sub,**dict(p,type='positive',shape='cube',m='',
                 size=[s['guide_width'],s['guide_height'],depth+.05],
                 pos=[-s['guide_width']/2,-s['guide_height']/2,s['flange_size'][2]-.05]))
-            cuts.cut([0,0,0],sub,**dict(p,v8_component='screw_adapter'))
+            cuts.cut([0,0,0],sub,**dict(p,v9_component='screw_adapter'))
             place(sub,[20,0,0] if view=='screw_test' else [0,0,0])
         count = 2 if view=='screw_test' else 1
     else:
-        raise ValueError('Unknown V8 view '+view)
-    thing['ai_design']=dict(style='ai_version_8',part_role='connector_test',view=view,
-        expected_bodies=count,experimental=True,material='PETG / 6 mm MDF',
+        raise ValueError('Unknown V9 view '+view)
+    thing['ai_design']=dict(style='ai_version_9',part_role='connector_test',view=view,
+        expected_bodies=count,experimental=True,material='PETG / 3 mm MDF',
         physical_fit='Awaiting numbered sample feedback')
 
 def plan_face(p):
@@ -245,13 +245,14 @@ def frame_parameters(**kwargs):
     q=plan_face(p)
     import math
     reduction=p.get('beam_depth_reduction_per_end',
-        V8_BEAM_DEPTH_REDUCTION_PER_END if p.get('beam_revision')=='side_printed_runner' else 0)
+        V9_BEAM_DEPTH_REDUCTION_PER_END if p.get('beam_revision')=='side_printed_runner' else 0)
     if (isinstance(reduction,bool) or not isinstance(reduction,(int,float)) or
         not math.isfinite(reduction) or reduction<0):
         raise ValueError('beam_depth_reduction_per_end must be finite and nonnegative')
     p['beam_depth_reduction_per_end']=reduction
     q['bank_depth']-=reduction
     q['assembled_depth']=2*q['bank_depth']+q['middle_stop_thickness']
+    # Seat the beams against both inside faces while keeping the outside depth fixed.
     q['rail_length']=q['assembled_depth']-2*q['plate_thickness']
     q['middle_stop_z']=q['rail_length']/2
     # Preserve a solid centre and both complete end mechanisms.
@@ -320,7 +321,7 @@ def frame_parameters(**kwargs):
             raise ValueError('Side runner needs a common bed plane, joined ends and retained nut walls')
         p['beam_windows']=[]
     if p.get('corner_fixing'):
-        configure_v8_joiners(p)
+        configure_v9_joiners(p)
     p['bom']=dict(front=1,back=1,snap_beam=p['snap_beam_count'],screw_beam=p['screw_beam_count'],
                   front_plug=2*p['snap_beam_count'],screw_adapter=2*p['screw_beam_count'],
                   M3_countersunk_screw_20_mm=2*p['screw_beam_count'],M3_nut=2*p['screw_beam_count'])
@@ -346,49 +347,10 @@ def frame_parameters(**kwargs):
             name=plural if quantity<=capacity else f'{plural}_{index:02d}'
             p['print_batches'][name]=dict(component=single,count=count,pitch=pitch)
             remaining-=count;index+=1
-    if p.get('laser_face_test'):
-        t=p['laser_face_test'];side=t['reinforcement_side'];half=side/2
-        if (min(t.values())<=0 or abs(t['face_thickness']+t['reinforcement_thickness']-p['panel_thickness'])>1e-6 or
-            side>q['thickness_wall']+2*q['inset_lip'] or
-            side-max(p['receiver_hole_width'],p['receiver_hole_height'])<4):
-            raise ValueError('Laser reinforcement needs a 6 mm stack, retained hole walls and an upright-sized square')
-        radius=oobb.gv('hole_radius_'+q['corner_hole_size'],'3dpr')+t['corner_relief_clearance']
-        p['reinforcement_pads']=[];p['reinforcement_types']={'clip_reinforcement':[]}
-        p['reinforcement_hole_offsets']={'clip_reinforcement':0.0}
-        for mount in p['frame_mounts']:
-            pad_x=mount.get('divider_x',mount['x'])
-            hole_offset=mount['x']-pad_x
-            if side/2-abs(hole_offset)-p['receiver_hole_width']/2<1.5:
-                raise ValueError('Offset reinforcement hole needs at least 1.5 mm of edge material')
-            reliefs=[]
-            for corner in q['corner_holes']:
-                dx=corner['x']-pad_x;dy=corner['y']-mount['hole_y']
-                if max(abs(dx)-half,0)**2+max(abs(dy)-half,0)**2<radius**2:
-                    reliefs.append(dict(x=round(dx,6),y=round(dy,6),radius=radius))
-            name=('clip_reinforcement_corner_left' if reliefs[0]['x']<0 else
-                  'clip_reinforcement_corner_right') if reliefs else (
-                  'clip_reinforcement_offset' if abs(hole_offset)>1e-6 else 'clip_reinforcement')
-            p['reinforcement_types'][name]=reliefs
-            p['reinforcement_hole_offsets'][name]=hole_offset
-            p['reinforcement_pads'].append(dict(**mount,view=name,reliefs=reliefs,
-                                                pad_x=pad_x,hole_offset_x=hole_offset))
-        # Nest the complete set of receiver pads in unused drawer openings.
-        slots=[];pitch=side+t['nesting_gap']
-        across=4 if p['row']==1 and p['column']==1 else 3
-        if across*side+(across-1)*t['nesting_gap']>q['opening_width']-2*q['inset_lip']:
-            raise ValueError('Reinforcement squares do not fit in the bin-opening waste')
-        for row in range(p['row']):
-            for col in range(p['column']):
-                cx=-q['width_total']/2+q['drawer_border_edge']+q['opening_width']/2+col*q['pitch_x']
-                cy=q['opening_origin_y']+row*q['pitch_y']+q['depth_lip']+8
-                slots.extend([(cx+(j-(across-1)/2)*pitch,cy) for j in range(across)])
-        if len(slots)<len(p['reinforcement_pads']):raise ValueError('Insufficient waste area for all reinforcement squares')
-        p['reinforcement_layout']=[dict(pad,layout_x=xy[0],layout_y=xy[1])
-                                   for pad,xy in zip(p['reinforcement_pads'],slots)]
     return p
 
 
-def v8_beam_to_frame(p, mount, kind):
+def v9_beam_to_frame(p, mount, kind):
     """Place a manufacturing beam at an existing face receiver."""
     axis=p['tongue_height']/2 if kind=='snap_beam' else p['screw']['axis_height']
     if p.get('beam_revision')=='side_printed_runner':
@@ -399,7 +361,7 @@ def v8_beam_to_frame(p, mount, kind):
             [0,-1,0,p['panel_thickness']],[0,0,0,1]]
 
 
-def v8_external_part_rotation(p,kind,rear=False):
+def v9_external_part_rotation(p,kind,rear=False):
     if kind=='snap_beam':
         turn=90 if p.get('beam_revision')=='side_printed_runner' else 0
         return [0,180,turn] if rear else [0,0,turn]
@@ -409,7 +371,7 @@ def v8_external_part_rotation(p,kind,rear=False):
 
 
 def draw_frame(thing,**kwargs):
-    """Selected V8 unit; compose unchanged short clips onto full-length beams."""
+    """Selected V9 unit; compose unchanged short clips onto full-length beams."""
     import working_scad_container_cutout as cuts
     p=frame_parameters(**kwargs);q=p['frame'];length=p['rail_length']
     view=p.get('connector_view','print_layout');origin=p.pop('pos',[0,0,0])
@@ -417,23 +379,23 @@ def draw_frame(thing,**kwargs):
         target['components'].append(dict(type='rotation',typetype='positive',rot=list(rot),
             pos=[origin[i]+shift[i] if target is thing else shift[i] for i in range(3)],objects=part['components']))
     def single(name,seated=False):
-        sub=oobb.get_default_thing(type='v8_selected_component')
-        draw_component(sub,**dict(p,connector_design='v8_through_panel',part_role='connector_test',
+        sub=oobb.get_default_thing(type='v9_selected_component')
+        draw_component(sub,**dict(p,connector_design='v9_through_panel',part_role='connector_test',
             connector_view=name,suppress_markings=True,seated_clip=seated,
             seated_visual_clearance=.001 if seated else 0))
         return sub
     def face(laser=False,web=None,back=False):
         web=p['panel_thickness'] if web is None else web
-        sub=oobb.get_default_thing(type='v8_selected_face')
+        sub=oobb.get_default_thing(type='v9_selected_face')
         oobb.append_full(sub,**dict(p,type='positive',shape='rounded_rectangle',m='',
             size=[q['width_total'],q['height_total'],web],radius=q['outer_radius'],pos=[0,0,0]))
         mounts=p['frame_mounts']
         if back and any(m.get('shared_runner') for m in mounts):
             mounts=[dict(m,x=-m['x']) for m in mounts]
-        cuts.cut([0,0,0],sub,**dict(p,v8_component='frame_face',frame_mounts=mounts))
-        body=oobb.get_default_thing(type='v8_selected_face_with_stops');place(sub,target=body)
+        cuts.cut([0,0,0],sub,**dict(p,v9_component='frame_face',frame_mounts=mounts))
+        body=oobb.get_default_thing(type='v9_selected_face_with_stops');place(sub,target=body)
         for f in q['floor_support_features']:
-            rib=oobb.get_default_thing(type='v8_selected_stop');size=copy.deepcopy(f['envelope'])
+            rib=oobb.get_default_thing(type='v9_selected_stop');size=copy.deepcopy(f['envelope'])
             if laser:size[2]=web
             oobb.append_full(rib,**dict(p,type='positive',shape='cube',m='',size=size,pos=f['pos']))
             if not laser:
@@ -441,15 +403,6 @@ def draw_frame(thing,**kwargs):
                     face_stop_profile=p.get('face_stop_profile')))
             place(rib,target=body)
         return body
-    def reinforcement(reliefs,hole_offset=0):
-        sub=oobb.get_default_thing(type='v8_laser_clip_reinforcement');t=p['laser_face_test']
-        side=t['reinforcement_side']
-        oobb.append_full(sub,**dict(p,type='positive',shape='cube',m='',
-            size=[side,side,t['reinforcement_thickness']],pos=[-side/2,-side/2,0]))
-        cuts.cut([0,0,0],sub,**dict(p,
-            v8_component='clip_reinforcement',reinforcement_reliefs=reliefs,
-            reinforcement_hole_offset_x=hole_offset))
-        return sub
     def snap(seated=False):
         return side_beam(True,seated)
     def screw():
@@ -460,19 +413,19 @@ def draw_frame(thing,**kwargs):
         r=p['side_runner'];s=p['screw']
         axis=p['tongue_height']/2 if is_snap else s['axis_height']
         roof=axis+p['beam_running_height']-p['tongue_height']/2
-        body=oobb.get_default_thing(type='v8_thin_runner')
+        body=oobb.get_default_thing(type='v9_thin_runner')
         oobb.append_full(body,type='positive',shape='cube',m='',
             size=[r['width'],length-2*r['runner_end_clearance'],r['thickness']],
             pos=[r['offset_x']-r['width']/2,-length+r['runner_end_clearance'],roof-r['thickness']])
         if is_snap:
             end=single('sample_71',seated)
-            turned=oobb.get_default_thing(type='v8_turned_snap')
+            turned=oobb.get_default_thing(type='v9_turned_snap')
             place(end,[-axis,0,axis],[0,r['clip_rotation_y'],0],target=turned)
             place(turned,target=body)
             place(end,[-axis,-length,axis],[180,-90,0],target=body)
         else:
             for rear in [False,True]:
-                end=oobb.get_default_thing(type='v8_explicit_nut_boss')
+                end=oobb.get_default_thing(type='v9_explicit_nut_boss')
                 oobb.append_full(end,type='positive',shape='cube',m='',
                     size=[r['width'],r['end_length'],s['end_height']],
                     pos=[r['bed_x'],-r['end_length'],axis-s['end_height']/2])
@@ -480,7 +433,7 @@ def draw_frame(thing,**kwargs):
                     oobb.append_full(end,type='positive',shape='cube',m='',
                         size=[s['beam_guide_width'],s['beam_engagement']+.05,s['beam_guide_height']],
                         pos=[-s['beam_guide_width']/2,-.05,axis-s['beam_guide_height']/2])
-                cuts.cut([0,0,0],end,**dict(p,v8_component='screw_beam'))
+                cuts.cut([0,0,0],end,**dict(p,v9_component='screw_beam'))
                 if rear:
                     place(end,[0,-length,2*axis],[180,0,0],target=body)
                 else:place(end,target=body)
@@ -493,14 +446,14 @@ def draw_frame(thing,**kwargs):
             pos=[r['stop_min_x'],-length/2-q['middle_stop_thickness']/2,stop_bottom])
         if p.get('corner_fixing'):
             cuts.cut([0,0,0],body,
-                **dict(p,v8_component='joiner_corner_paths',joiner_beam_axis=axis))
-        printed=oobb.get_default_thing(type='v8_side_printed_beam')
+                **dict(p,v9_component='joiner_corner_paths',joiner_beam_axis=axis))
+        printed=oobb.get_default_thing(type='v9_side_printed_beam')
         place(body,[0,0,-r['bed_x']],[0,-90,0],target=printed)
         return printed
     count=0
     if view in ['joiners','joiners_clasp_clearance','joiner_backers'] and p.get('joiners'):
         for part in p['joiners']:
-            sub=oobb.get_default_thing(type='v8_optional_joiner')
+            sub=oobb.get_default_thing(type='v9_optional_joiner')
             if view=='joiner_backers':draw_backer(sub,p,part)
             else:draw_joiner(sub,p,part,clasp_clearance=view=='joiners_clasp_clearance')
             place(sub,part['print_center'])
@@ -515,12 +468,12 @@ def draw_frame(thing,**kwargs):
             crop=oobb.get_default_thing(type='corner_fit_sample')
             place(cut,[-x,-y,0],target=crop)
             cuts.cut([0,0,0],crop,**dict(p,
-                v8_component='sample_window',sample_bounds=[-12,-12,12,12]))
+                v9_component='sample_window',sample_bounds=[-12,-12,12,12]))
             place(crop,[-hand*15,0,0])
         for is_snap in [True,False]:
             beam=snap() if is_snap else screw()
             cuts.cut([0,0,0],beam,**dict(p,
-                v8_component='sample_window',sample_bounds=[-30,-26,30,12]))
+                v9_component='sample_window',sample_bounds=[-30,-26,30,12]))
             place(beam,[-18 if is_snap else 12,45,0])
         place(single('front_plug_square'),[-38,0,0])
         place(single('screw_adapter'),[-38,15,0])
@@ -529,21 +482,11 @@ def draw_frame(thing,**kwargs):
         x,y,_=feature['pos']
         place(face(),[-x,-y,0],target=crop)
         cuts.cut([0,0,0],crop,**dict(p,
-            v8_component='sample_window',sample_bounds=[-2,-2,17,12]))
+            v9_component='sample_window',sample_bounds=[-2,-2,17,12]))
         place(crop,[32,0,0]);count=7
     elif view in ['front','back','front_laser']:
         place(face(view=='front_laser',back=view=='back'));count=1
-    elif view in p.get('reinforcement_types',{}):
-        place(reinforcement(p['reinforcement_types'][view],p['reinforcement_hole_offsets'][view]));count=1
-    elif view in ['front_3mm_test','front_3mm_test_layout','clip_reinforcements']:
-        if view!='clip_reinforcements':
-            place(face(laser=True,web=p['laser_face_test']['face_thickness']));count=1
-        for pad in p['reinforcement_layout']:
-            assembled=view=='front_3mm_test'
-            shift=[pad['pad_x'],pad['hole_y'],p['laser_face_test']['face_thickness']] if assembled else [pad['layout_x'],pad['layout_y'],0]
-            place(reinforcement(pad['reliefs'],pad['hole_offset_x']),shift);count+=1
-        if view=='front_3mm_test':count=1  # Bonded reference is one unioned solid.
-    elif view in ['snap_beam','screw_beam','front_plug','front_plug_square','screw_adapter','sample_71','receiver_6_0']:
+    elif view in ['snap_beam','screw_beam','front_plug','front_plug_square','screw_adapter','sample_71','receiver_3_0']:
         part=snap() if view=='snap_beam' else screw() if view=='screw_beam' else single(view)
         place(part);count=1
     elif view in p['print_batches']:
@@ -558,7 +501,7 @@ def draw_frame(thing,**kwargs):
             is_snap=r['kind']=='snap_beam';part=snap(seated=True) if is_snap else screw()
             offset=p['tongue_height']/2 if is_snap else p['screw']['axis_height']
             if p.get('beam_revision')=='side_printed_runner':
-                native=oobb.get_default_thing(type='v8_beam_service_orientation')
+                native=oobb.get_default_thing(type='v9_beam_service_orientation')
                 place(part,[p['side_runner']['bed_x'],0,0],[0,90,0],target=native)
                 part=native
             place(part,[r['x'],r['hole_y']+offset,p['panel_thickness']],[90,180,0]);count+=1
@@ -569,10 +512,10 @@ def draw_frame(thing,**kwargs):
                 if is_snap:
                     # Native cover prints face down; stem follows +Z into panel.
                     shift=[r['x'],r['hole_y'],q['assembled_depth']+p['front_plug']['outer_y']-p['panel_thickness']] if rear else [r['x'],r['hole_y'],p['panel_thickness']-p['front_plug']['outer_y']]
-                    place(sub,shift,v8_external_part_rotation(p,r['kind'],rear))
+                    place(sub,shift,v9_external_part_rotation(p,r['kind'],rear))
                 else:
                     shift=[r['x'],r['hole_y'],q['assembled_depth']+p['screw']['flange_size'][2]] if rear else [r['x'],r['hole_y'],-p['screw']['flange_size'][2]]
-                    place(sub,shift,v8_external_part_rotation(p,r['kind'],rear))
+                    place(sub,shift,v9_external_part_rotation(p,r['kind'],rear))
                 count+=1
     elif view=='print_layout':
         place(face(),[-(q['width_total']+10)/2,0,0])
@@ -582,13 +525,13 @@ def draw_frame(thing,**kwargs):
             sub=oobb.get_default_thing(type='batch_overview')
             draw_frame(sub,**dict(kwargs,connector_view=batch_name))
             place(sub,[0,y,0]);count+=batch['count'];y+=length+30
-    else:raise ValueError('Unknown V8 unit view '+view)
-    thing['ai_design']=dict(style='ai_version_8',part_role='frame',view=view,expected_bodies=count,
+    else:raise ValueError('Unknown V9 unit view '+view)
+    thing['ai_design']=dict(style='ai_version_9',part_role='frame',view=view,expected_bodies=count,
         bom=p['bom'],grid_per_face=[p['column'],p['row']],drawer_count=q['drawer_count'],selected_clip_sample=71,
         printable=view not in ['assembled','print_layout'],physical_fit='User selected sample 71; complete assembly requires testing')
 
 
-def configure_v8_joiners(p):
+def configure_v9_joiners(p):
     q=p['frame'];cap=p['front_plug'];j=p['corner_fixing']
     depth=cap['outer_y']-p['panel_thickness']
     edge=cap['cover_width']/2
@@ -625,12 +568,12 @@ def configure_v8_joiners(p):
             print_center=[-center if four else center,0,0]))
 
 
-def v8_joiner_reliefs(p,part,inside,clasp_clearance=False):
+def v9_joiner_reliefs(p,part,inside,clasp_clearance=False):
     """Map each nearby mount into this universal part's own print coordinates."""
     j=p['corner_fixing'];r=p['side_runner'];s=p['screw'];cap=p['front_plug']
     depth=j['backer_depth'] if inside else part['size'][2]
     half_x,half_y=[v/2 for v in part['size'][:2]]
-    layout=v8_joiner_layout(p);cuts=set();gap=j['beam_clearance']
+    layout=v9_joiner_layout(p);cuts=set();gap=j['beam_clearance']
     for placement in layout['joiners']:
         if p['joiners'][placement['part']]['name']!=part['name']:continue
         cx,cy,_=placement['centre']
@@ -685,7 +628,7 @@ def draw_joiner(thing,p,part,color='',clasp_clearance=False):
     oobb.append_full(thing,type='positive',shape='rounded_rectangle',m='',color=color,
         size=part['size'],radius=p['front_plug']['cover_radius'],pos=[0,0,0])
     cuts.cut([0,0,0],thing,
-        **dict(p,v8_component='joining_plate',joining_plate=part,reliefs=v8_joiner_reliefs(p,part,False,clasp_clearance)))
+        **dict(p,v9_component='joining_plate',joining_plate=part,reliefs=v9_joiner_reliefs(p,part,False,clasp_clearance)))
 
 
 def draw_hardware(thing,p,kind):
@@ -701,7 +644,7 @@ def draw_hardware(thing,p,kind):
             radius_name='m3',zz='bottom',clearance='',overhang=False,
             rot=[0,0,0],pos=[0,0,0])
         cuts.cut([0,0,0],thing,
-            **dict(p,v8_component='joiner_nut_reference'))
+            **dict(p,v9_component='joiner_nut_reference'))
     else:raise ValueError('Unknown joiner hardware '+kind)
 
 
@@ -712,10 +655,10 @@ def draw_backer(thing,p,part,color=''):
     oobb.append_full(thing,type='positive',shape='rounded_rectangle',m='',color=color,
         size=[*part['size'][:2],j['backer_depth']],radius=j['joining_plate_radius'],pos=[0,0,0])
     cuts.cut([0,0,0],thing,
-        **dict(p,v8_component='joiner_backer',joining_plate=part,reliefs=v8_joiner_reliefs(p,part,True)))
+        **dict(p,v9_component='joiner_backer',joining_plate=part,reliefs=v9_joiner_reliefs(p,part,True)))
 
 
-def v8_joiner_layout(p):
+def v9_joiner_layout(p):
     q=p['frame'];gap=p['corner_fixing']['joining_plate_unit_gap']
     w=q['width_total']+gap;h=q['height_total']+gap;inset=q['corner_hole_inset']+gap/2
     return dict(units=[[sx*w/2,sy*h/2,0] for sx in [-1,1] for sy in [-1,1]],
@@ -726,17 +669,17 @@ def v8_joiner_layout(p):
 
 def draw_joiners_scene(thing,p,detail=False,section=False):
     """Four actual current units; orange joiners and silver purchased hardware."""
-    scene=oobb.get_default_thing(type='v8_joiners_in_use');layout=v8_joiner_layout(p)
+    scene=oobb.get_default_thing(type='v9_joiners_in_use');layout=v9_joiner_layout(p)
     for xy in layout['units']:
         oobb.append_full(scene,type='positive',shape='import_stl',m='',
             file=p.get('assembly_reference_file','assembled.stl'),pos=xy,color=[.24,.48,.54])
     for placement in layout['joiners'][:1] if detail else layout['joiners']:
         part=p['joiners'][placement['part']];x,y,_=placement['centre'];angle=placement['angle']
-        sub=oobb.get_default_thing(type='v8_joiner_in_use')
+        sub=oobb.get_default_thing(type='v9_joiner_in_use')
         draw_joiner(sub,p,part,color=[1,.49,.12])
         scene['components'].append(dict(type='rotation',typetype='positive',
             rot=[0,0,angle],pos=[x,y,-part['size'][2]],objects=sub['components']))
-        backing=oobb.get_default_thing(type='v8_backer_in_use')
+        backing=oobb.get_default_thing(type='v9_backer_in_use')
         draw_backer(backing,p,part,color=[.79,.62,.32])
         end=p['panel_thickness']+p['corner_fixing']['backer_depth']
         scene['components'].append(dict(type='rotation',typetype='positive',
@@ -747,7 +690,7 @@ def draw_joiners_scene(thing,p,detail=False,section=False):
             for kind,z in [('screw',-part['size'][2]+j['screw_reference_recess']),('nut',end-j['nut_recess'])]:
                 yy=hy
                 px=x+hx*math.cos(a)-yy*math.sin(a);py=y+hx*math.sin(a)+yy*math.cos(a)
-                metal=oobb.get_default_thing(type='v8_joiner_hardware_pose')
+                metal=oobb.get_default_thing(type='v9_joiner_hardware_pose')
                 oobb.append_full(metal,type='positive',shape='import_stl',m='',
                     file=f'joiner_{kind}_reference.stl',color=[.72,.75,.78])
                 scene['components'].append(dict(type='rotation',typetype='positive',
@@ -781,7 +724,7 @@ def floor_supports(p):
     if width != 15 or 2*width >= span:
         raise ValueError('Use two 15 mm tabs with an open centre in the original stop span')
     if p['floor_support_projection'] != 12:
-        raise ValueError('Floor extensions project 12 mm past the 6 mm web')
+        raise ValueError('Floor extensions project 12 mm past the panel web')
     if not p['thickness_wall'] <= thick < gap or not 0 < tip < thick:
         raise ValueError('Supports must fit between the drawer floors and next top openings')
     depth=p['plate_thickness']+p['floor_support_projection']
@@ -811,7 +754,7 @@ def floor_supports(p):
 
 
 def main(**kwargs):
-    from v8_manufacturing import generate
+    from v9_manufacturing import generate
     generate(**kwargs)
 
 CABINET_SOLIDS = """

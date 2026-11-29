@@ -1,0 +1,82 @@
+{
+  "version": 9,
+  "variant": "1x1",
+  "part_role": "frame",
+  "container": "packaging_takeaway_container_rectangle_100_ml_capacity_109_mm_width_86_mm_height_29_mm_depth_tamper_evident_systempak_209",
+  "grid_per_face": [
+    1,
+    1
+  ],
+  "drawer_sides": 2,
+  "drawer_count": 2,
+  "frame_envelope_mm": [
+    108.5,
+    68.5,
+    209.0
+  ],
+  "printed_face_depth_mm": 3.0,
+  "panel_thickness_mm": 3.0,
+  "inside_span_mm": 203.0,
+  "bom": {
+    "front": 1,
+    "back": 1,
+    "snap_beam": 0,
+    "screw_beam": 4,
+    "front_plug": 0,
+    "screw_adapter": 8,
+    "M3_countersunk_screw_20_mm": 8,
+    "M3_nut": 8
+  },
+  "print_batches": {
+    "screw_beams": {
+      "component": "screw_beam",
+      "count": 4,
+      "pitch": 24
+    },
+    "screw_adapters": {
+      "component": "screw_adapter",
+      "count": 8,
+      "pitch": 15
+    }
+  },
+  "cap_quantities": {
+    "front_plug": 0,
+    "front_plug_square": 0
+  },
+  "frame_mounts": [
+    {
+      "x": -44.65,
+      "hole_y": 5.75,
+      "kind": "screw_beam",
+      "corner_beam": true,
+      "divider_x": -44.65,
+      "shared_runner": false
+    },
+    {
+      "x": 44.65,
+      "hole_y": 5.75,
+      "kind": "screw_beam",
+      "corner_beam": true,
+      "divider_x": 44.65,
+      "shared_runner": false
+    },
+    {
+      "x": -44.65,
+      "hole_y": -21.25,
+      "kind": "screw_beam",
+      "corner_beam": true,
+      "divider_x": -44.65,
+      "shared_runner": false
+    },
+    {
+      "x": 44.65,
+      "hole_y": -21.25,
+      "kind": "screw_beam",
+      "corner_beam": true,
+      "divider_x": 44.65,
+      "shared_runner": false
+    }
+  ],
+  "stop_profile": "inside_flat",
+  "compatible_joiner_part": "oobb_organization_storage_drawer_unit_systempak_209_100_ml_joiners_v9"
+}

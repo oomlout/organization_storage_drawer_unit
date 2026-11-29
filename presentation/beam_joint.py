@@ -47,7 +47,7 @@ def render_installation(folder, holes, wood, a_faces, a_rails, hardware, joint, 
 
 def withdrawal_sweeps(p):
     from presentation.sync_packaging import model_folder
-    from v8_cabinet import solid
+    from v9_cabinet import solid
 
     model = model_folder(p["container"])
     cfg = json.loads((model / "model.json").read_text())
@@ -66,10 +66,10 @@ def withdrawal_sweeps(p):
 
 
 def fit_cases(folder, hosts, frames, applications, shapes, reference, scratch):
-    from v8_beam_joints import dimensions, JOINT_PLATE_MM
+    from v9_beam_joints import dimensions, JOINT_PLATE_MM
     from presentation.drawer_labels import LOCATION_MM
     from presentation.stocked import edge_label_y
-    from v8_cabinet import solid, mirror
+    from v9_cabinet import solid, mirror
     from working_oomp_populate import record_id
 
     write_hardware(hosts[reference], scratch)
@@ -106,7 +106,7 @@ def fit_cases(folder, hosts, frames, applications, shapes, reference, scratch):
                 if not m["corner_beam"]:
                     continue
                 x, y = m["x"], m["hole_y"]
-                native = cad.v8_beam_to_frame(p, m, "screw_beam")
+                native = cad.v9_beam_to_frame(p, m, "screw_beam")
                 inward = mirror(z=-1) @ pose(z=-q["assembled_depth"]) if back else np.eye(4)
                 rail = beam.transform((pose(-x, -y) @ inward @ native)[:3])
                 outside = m3d.Manifold.cube((44, 106, t)).translate((-22, -53, -t))

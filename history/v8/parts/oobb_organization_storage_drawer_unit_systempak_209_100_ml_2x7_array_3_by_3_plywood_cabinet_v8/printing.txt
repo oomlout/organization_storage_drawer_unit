@@ -1,0 +1,1 @@
+Build nine standard 2x7 frames. Print the full cabinet 3MF once for the correct quantity and handedness of every bracket. Reuse the corner beam screws. See README.md for the plywood drawings, fasteners and assembly order.

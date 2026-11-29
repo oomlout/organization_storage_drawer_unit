@@ -1,4 +1,4 @@
-"""Build presentation views from the same mesh coordinates used in the V8 fit tests."""
+"""Build presentation views from the same mesh coordinates used in the V9 fit tests."""
 
 import json
 import shutil
@@ -11,7 +11,7 @@ import oobb
 import trimesh
 
 import working_scad as cad
-from v8_validation import region_clip
+from v9_validation import region_clip
 
 HERE = Path(__file__).resolve().parent
 
@@ -49,7 +49,7 @@ def tray_reference(path, dims, inset):
 
 
 def write_hardware(p, scratch):
-    from v8_manufacturing import write_solid
+    from v9_manufacturing import write_solid
 
     for kind in ("screw", "nut"):
         thing = oobb.get_default_thing(type="presentation_hardware")
@@ -70,7 +70,7 @@ def frame_views(folder, p, scratch, *, structure_only=False):
     for m in p["frame_mounts"]:
         kind = m["kind"]
         snap = kind == "snap_beam"
-        beam = part(kind, "rail", cad.v8_beam_to_frame(p, m, kind))
+        beam = part(kind, "rail", cad.v9_beam_to_frame(p, m, kind))
         beams.append(beam)
         for back in (False, True):
             depth = q["assembled_depth"] if back else 0
@@ -80,7 +80,7 @@ def frame_views(folder, p, scratch, *, structure_only=False):
             )
             fitting = m.get("cap_component", "front_plug") if snap else "screw_adapter"
             x, y = m["x"], m["hole_y"]
-            trans = pose(x, y, depth - sign * extension, cad.v8_external_part_rotation(p, kind, back))
+            trans = pose(x, y, depth - sign * extension, cad.v9_external_part_rotation(p, kind, back))
             if p.get("omit_corner_adapters") and m["corner_beam"]:
                 if typical is None:
                     typical = (m, beam, pose(x,y,p["panel_thickness"]+p["screw"]["nut_near"]))
@@ -144,7 +144,7 @@ def joiner_views(folder, p, scratch, host):
         body.export(scratch / (file + ".stl"))
     frame = trimesh.load_mesh(host / "assembled.stl")
     faces = []
-    for i, xy in enumerate(cad.v8_joiner_layout(p)["units"]):
+    for i, xy in enumerate(cad.v9_joiner_layout(p)["units"]):
         shifted = frame.copy()
         shifted.apply_translation(xy)
         region_clip(shifted, [-23, -22, -6], [23, 22, 29]).export(scratch / f"corner{i}.stl")

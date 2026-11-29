@@ -22,7 +22,7 @@ def main():
         role = opt["part_role"]
         if role in ("cabinet", "array"):
             if args.part == opt["variant"]:
-                from v8_cabinet import rebuild
+                from v9_cabinet import rebuild
                 rebuild(root, opt, records)
             continue
         if args.part and opt["variant"] != args.part:
@@ -35,7 +35,7 @@ def main():
             )
         meta = json.loads((folder / "assembly.json").read_text(encoding="utf-8"))
         if opt["part_role"] == "accessory":
-            from v8_beam_joints import build
+            from v9_beam_joints import build
             from .print_kit import generate, validate_slice
             build(folder,opt,{r["variant"]:r for r in records},True)
             generate(folder, opt)

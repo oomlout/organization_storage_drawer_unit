@@ -2,6 +2,8 @@
 
 Run commands from the checkout containing `action_make_all.py`. Make-all writes there by default, even if launched from another working directory.
 
+The current faces use a 3 mm web. The clip shoulders and friction caps match this thickness. The opposing screw guides share the receiver with 0.10 mm between their tips. The rails span 203 mm between the faces to retain the 209 mm assembled depth. Use the [archived 6 mm catalogue](history/v8/README.md) for replacement parts for an existing 6 mm frame.
+
 ## Set up another machine
 
 The tested toolchain is Python 3.12, OpenSCAD 2026.04.16 with the Manifold backend, OOBB v5, OOMP v5 and Blender 5.2. Make-all uses Blender in background mode for the studio views. Put its executable on the same PATH as OpenSCAD. The renderer can use OptiX or CPU, and needs no online service. Install OpenSCAD and put the directory containing its command-line executable on `PATH`. Use the console executable `openscad.com` on Windows. Install the Python dependencies with the same interpreter you will use to generate parts.
@@ -37,8 +39,8 @@ python -m unittest discover -s tests
 | `python action_make_all.py --part 1x1` | One frame. Substitute `2x2` or `2x7` to select another |
 | `python action_make_all.py --part joiners` | Joiner kit and all three compatible frame builds used as its fit fixtures |
 | `python action_make_all.py --part array-3x3` | Nine joined 2 × 7 frames, the complete colour-separated kit, assembly drawing, render and fit report |
-| `python action_make_all.py --output-dir ../drawer-v8-build` | Complete independent build in the specified directory |
-| `python action_make_all.py --no-stl --output-dir ../drawer-v8-cad` | Editable SCAD and laser DXFs. Use a separate directory for this source-only build |
+| `python action_make_all.py --output-dir ../drawer-v9-build` | Complete independent build in the specified directory |
+| `python action_make_all.py --no-stl --output-dir ../drawer-v9-cad` | Editable SCAD and laser DXFs. Use a separate directory for this source-only build |
 
 Each output root contains `parts_source` for populated definitions, `parts` for OOMP records and manufacturing files, and `navigation_oobb` for the taxonomy view. The web app’s **Run Generation** button calls the same make-all script.
 
@@ -48,9 +50,9 @@ Open `working.3mf` in a part folder as a project and print each plate once. The 
 
 Make-all uses the retained OOBB P1S template in `source_file/default.3mf`. It checks the editable-object and plate bindings and slices every plate with the Bambu Studio CLI. Install Bambu Studio on the build machine. The generator looks for `bambu-studio` on PATH or the standard Windows installation. The part folder includes the plate inventory in `print-plates.json` and the slice results in `slice-validation.json`. Screws, nuts, aluminium runners, pots and plywood are listed separately for assembly.
 
-**Frame.** Open the part folder and read `printing.txt`. Print one handed front, one handed back and each listed batch once. The BOM and mount positions are in `assembly.json`. Beam mounts use M3 × 20 countersunk screws. The kit includes separate 6 mm laser-face and 3 mm reinforced trial DXFs. Cut the complete nested 3 mm drawing once per trial face. Individual spare STLs and editable SCAD sources are in each part folder.
+**Frame.** Open the part folder and read `printing.txt`. Print one handed front, one handed back and each listed batch once. The BOM and mount positions are in `assembly.json`. Beam mounts use M3 × 20 countersunk screws. For laser-cut faces, cut the production DXF twice from measured 3 mm sheet. The clips latch directly onto the sheet. Individual spare STLs and editable SCAD sources are in each part folder.
 
-**One-piece 3 × 3 laser face.** The `array-3x3` and `cabinet-3x3` builds both export `array_face_laser.dxf` and `array_face_laser.stl` for the same 6 mm sheet. One sheet replaces nine module faces. Cut two copies for front and rear. The fit report checks the host cutouts, the runner passages, the assembled hardware and, in the cabinet folder, the plywood opening. Source-only builds include the DXF and extrusion source.
+**One-piece 3 × 3 laser face.** The `array-3x3` and `cabinet-3x3` builds both export `array_face_laser.dxf` and `array_face_laser.stl` for the same 3 mm sheet. One sheet replaces nine module faces. Cut two copies for front and rear. The fit report checks the host cutouts, the runner passages, the assembled hardware and, in the cabinet folder, the plywood opening. Source-only builds include the DXF and extrusion source.
 
 **Joining brackets.** The joining plates are 3 mm thick. Remove the individual adapters at the adjoining outer screw beams. Install the printed two- or four-hole bracket and reuse the M3 x 20 screws and captive nuts. Select the pitch shown for the frame and tier gap in the joiner part README.
 
@@ -62,10 +64,10 @@ The faces are 209 mm apart. The 1x1 measures 213.8 mm over its screw adapters. T
 
 | Stage | Source and responsibility |
 | --- | --- |
-| Populate | [working_oomp_populate.py](working_oomp_populate.py) declares the pot, grids, frame or accessory role, host compatibility and taxonomy. [v8_profile.yaml](v8_profile.yaml) holds dimensions in mm. The screw-beam profile defines the common countersink and receiver pilot. |
+| Populate | [working_oomp_populate.py](working_oomp_populate.py) declares the pot, grids, frame or accessory role, host compatibility and taxonomy. [v9_profile.yaml](v9_profile.yaml) holds dimensions in mm. The screw-beam profile defines the common countersink and receiver pilot. |
 | OOMP | [working_oomp.py](working_oomp.py) publishes the selected canonical IDs and checks the populated records. |
 | SCAD | [working_scad.py](working_scad.py) draws the solids. [working_scad_container_cutout.py](working_scad_container_cutout.py) supplies the cuts, including OOBB countersinks and nut pockets. |
-| Export and check | [v8_manufacturing.py](v8_manufacturing.py) exports and packages each part. [v8_validation.py](v8_validation.py) checks the manufactured meshes, the laser contours and the actual hardware placement. |
+| Export and check | [v9_manufacturing.py](v9_manufacturing.py) exports and packages each part. [v9_validation.py](v9_validation.py) checks the manufactured meshes, the laser contours and the actual hardware placement. |
 
 After changing a dimension or a grid, run make-all again. Use `validation.json` in each completed part folder for its measurements. Checks cover body counts, print batches, both beam types at every receiver, laser contours, compact-frame stop profiles and the assembled joiner. The joint checks compare the guide and countersink to the standard beam adapter. The cabinet fit report covers both faces, wood pilots and pot withdrawal. These are nominal CAD results. The trial print is the check for physical tolerances before committing to a complete unit.
 
@@ -77,7 +79,7 @@ Edit `TRAYS` in [working_oomp_populate.py](working_oomp_populate.py). A layout's
 "1x3": {"grid": (1, 3), "mounts": "top_braces"},
 ```
 
-For another tray size, add a family with its own stable taxonomy key. Supply the tray's display name, capacity in ml, full OOMP container ID, short name, dimensions and layouts. Use a different selector, such as `150ml-1x3`, if another family already uses the same grid. `across` is the rim width across the face opening, `height` is the working pot height and `depth` runs into the frame. All three are millimetres. The V8 geometry assumes the stepped lip and side-running support described in [v8_profile.yaml](v8_profile.yaml). A different rim profile needs its own mechanical fit check.
+For another tray size, add a family with its own stable taxonomy key. Supply the tray's display name, capacity in ml, full OOMP container ID, short name, dimensions and layouts. Use a different selector, such as `150ml-1x3`, if another family already uses the same grid. `across` is the rim width across the face opening, `height` is the working pot height and `depth` runs into the frame. All three are millimetres. The V9 geometry assumes the stepped lip and side-running support described in [v9_profile.yaml](v9_profile.yaml). A different rim profile needs its own mechanical fit check.
 
 Choose `top_braces` for the compact layout or `four_corner_replacements` for the multi-row plywood layout. Every Systempak 209 layout uses the corner screw-beam interface. One `"featured": True` layout supplies the landing-page example.
 

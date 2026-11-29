@@ -1,9 +1,10 @@
-# Drawer unit archive, V1–V7
+# Drawer unit archive, V1–V8
 
-This folder preserves the earlier source stages, generator entry points, manufactured files, release locks, test suites, previews and design notes. Relative paths used by the original historical tools are retained here. For ordinary production use the [V8 make-all instructions](../README.md).
+This folder preserves the earlier source stages, generator entry points, manufactured files, release locks, test suites, previews and design notes. Relative paths used by the original historical tools are retained here. For ordinary production use the [current make-all instructions](../README.md).
 
 | Location | Contents |
 | --- | --- |
+| [V8 catalogue and files](v8/README.md) | Frozen 6 mm faces, mating hardware, outputs and generators from commit `781f521`. [File checksums](v8/checksums.json). |
 | [AGENTS.md](AGENTS.md) | Original project history and instructions as they stood before migration |
 | [parts](parts) and [parts_source](parts_source) | Final V7 parts and definitions, including the former 1×2 and 4×12 |
 | [navigation_oobb](navigation_oobb) | Pre-migration catalogue navigation |

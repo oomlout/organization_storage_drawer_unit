@@ -1,0 +1,438 @@
+{
+  "plywood_double_41p5": {
+    "single_printed_body": true,
+    "plate_mm": 3.0,
+    "plate_section_mm2": 1061.87,
+    "outer_edge_from_beam_mm": 21.6,
+    "original_m3_seats_and_guides": 2,
+    "wood_clearance_mm": 4
+  },
+  "plywood_seam_top_13p6": {
+    "single_printed_body": true,
+    "plate_mm": 3.0,
+    "plate_section_mm2": 598.48,
+    "outer_edge_from_beam_mm": null,
+    "original_m3_seats_and_guides": 2,
+    "wood_clearance_mm": 4
+  },
+  "plywood_corner_top_13p6_right": {
+    "single_printed_body": true,
+    "plate_mm": 3.0,
+    "plate_section_mm2": 645.24,
+    "outer_edge_from_beam_mm": 21.6,
+    "original_m3_seats_and_guides": 1,
+    "wood_clearance_mm": 4
+  },
+  "plywood_corner_top_13p6_left": {
+    "single_printed_body": true,
+    "plate_mm": 3.0,
+    "plate_section_mm2": 645.24,
+    "outer_edge_from_beam_mm": 21.6,
+    "original_m3_seats_and_guides": 1,
+    "wood_clearance_mm": 4
+  },
+  "plywood_seam_bottom_28p5": {
+    "single_printed_body": true,
+    "plate_mm": 3.0,
+    "plate_section_mm2": 911.38,
+    "outer_edge_from_beam_mm": null,
+    "original_m3_seats_and_guides": 2,
+    "wood_clearance_mm": 4
+  },
+  "plywood_corner_bottom_28p5_right": {
+    "single_printed_body": true,
+    "plate_mm": 3.0,
+    "plate_section_mm2": 980.49,
+    "outer_edge_from_beam_mm": 21.6,
+    "original_m3_seats_and_guides": 1,
+    "wood_clearance_mm": 4
+  },
+  "plywood_corner_bottom_28p5_left": {
+    "single_printed_body": true,
+    "plate_mm": 3.0,
+    "plate_section_mm2": 980.49,
+    "outer_edge_from_beam_mm": 21.6,
+    "original_m3_seats_and_guides": 1,
+    "wood_clearance_mm": 4
+  },
+  "plywood_double_32p5": {
+    "single_printed_body": true,
+    "plate_mm": 3.0,
+    "plate_section_mm2": 866.4,
+    "outer_edge_from_beam_mm": 21.6,
+    "original_m3_seats_and_guides": 2,
+    "wood_clearance_mm": 4
+  },
+  "plywood_double_34p5": {
+    "single_printed_body": true,
+    "plate_mm": 3.0,
+    "plate_section_mm2": 915.5,
+    "outer_edge_from_beam_mm": 21.6,
+    "original_m3_seats_and_guides": 2,
+    "wood_clearance_mm": 4
+  },
+  "plywood_seam_top_22p6": {
+    "single_printed_body": true,
+    "plate_mm": 3.0,
+    "plate_section_mm2": 787.48,
+    "outer_edge_from_beam_mm": null,
+    "original_m3_seats_and_guides": 2,
+    "wood_clearance_mm": 4
+  },
+  "plywood_corner_top_22p6_right": {
+    "single_printed_body": true,
+    "plate_mm": 3.0,
+    "plate_section_mm2": 847.74,
+    "outer_edge_from_beam_mm": 21.6,
+    "original_m3_seats_and_guides": 1,
+    "wood_clearance_mm": 4
+  },
+  "plywood_corner_top_22p6_left": {
+    "single_printed_body": true,
+    "plate_mm": 3.0,
+    "plate_section_mm2": 847.74,
+    "outer_edge_from_beam_mm": 21.6,
+    "original_m3_seats_and_guides": 1,
+    "wood_clearance_mm": 4
+  },
+  "plywood_seam_bottom_10p5": {
+    "single_printed_body": true,
+    "plate_mm": 3.0,
+    "plate_section_mm2": 533.38,
+    "outer_edge_from_beam_mm": null,
+    "original_m3_seats_and_guides": 2,
+    "wood_clearance_mm": 4
+  },
+  "plywood_corner_bottom_10p5_right": {
+    "single_printed_body": true,
+    "plate_mm": 3.0,
+    "plate_section_mm2": 575.49,
+    "outer_edge_from_beam_mm": 21.6,
+    "original_m3_seats_and_guides": 1,
+    "wood_clearance_mm": 4
+  },
+  "plywood_corner_bottom_10p5_left": {
+    "single_printed_body": true,
+    "plate_mm": 3.0,
+    "plate_section_mm2": 575.49,
+    "outer_edge_from_beam_mm": 21.6,
+    "original_m3_seats_and_guides": 1,
+    "wood_clearance_mm": 4
+  },
+  "installed": {
+    "1x1": {
+      "plywood_double_41p5": {
+        "front": {
+          "placements": 2,
+          "face_hole_cap_and_label_checks": 4,
+          "withdrawal_paths": 4,
+          "max_intersection_mm3": 3e-05
+        },
+        "rear": {
+          "placements": 2,
+          "face_hole_cap_and_label_checks": 4,
+          "withdrawal_paths": 4,
+          "max_intersection_mm3": 1e-05
+        }
+      },
+      "plywood_seam_top_13p6": {
+        "front": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 2,
+          "withdrawal_paths": 2,
+          "max_intersection_mm3": 3e-05
+        },
+        "rear": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 2,
+          "withdrawal_paths": 2,
+          "max_intersection_mm3": 1e-05
+        }
+      },
+      "plywood_corner_top_13p6_right": {
+        "front": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 1,
+          "withdrawal_paths": 1,
+          "max_intersection_mm3": 2e-05
+        },
+        "rear": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 1,
+          "withdrawal_paths": 1,
+          "max_intersection_mm3": 1e-05
+        }
+      },
+      "plywood_corner_top_13p6_left": {
+        "front": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 1,
+          "withdrawal_paths": 1,
+          "max_intersection_mm3": 3e-05
+        },
+        "rear": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 1,
+          "withdrawal_paths": 1,
+          "max_intersection_mm3": 1e-05
+        }
+      },
+      "plywood_seam_bottom_28p5": {
+        "front": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 2,
+          "withdrawal_paths": 2,
+          "max_intersection_mm3": 2e-05
+        },
+        "rear": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 2,
+          "withdrawal_paths": 2,
+          "max_intersection_mm3": 1e-05
+        }
+      },
+      "plywood_corner_bottom_28p5_right": {
+        "front": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 1,
+          "withdrawal_paths": 1,
+          "max_intersection_mm3": 2e-05
+        },
+        "rear": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 1,
+          "withdrawal_paths": 1,
+          "max_intersection_mm3": 1e-05
+        }
+      },
+      "plywood_corner_bottom_28p5_left": {
+        "front": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 1,
+          "withdrawal_paths": 1,
+          "max_intersection_mm3": 2e-05
+        },
+        "rear": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 1,
+          "withdrawal_paths": 1,
+          "max_intersection_mm3": 1e-05
+        }
+      }
+    },
+    "2x2": {
+      "plywood_double_41p5": {
+        "front": {
+          "placements": 2,
+          "face_hole_cap_and_label_checks": 4,
+          "withdrawal_paths": 16,
+          "max_intersection_mm3": 5e-05
+        },
+        "rear": {
+          "placements": 2,
+          "face_hole_cap_and_label_checks": 4,
+          "withdrawal_paths": 16,
+          "max_intersection_mm3": 1e-05
+        }
+      },
+      "plywood_seam_top_13p6": {
+        "front": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 2,
+          "withdrawal_paths": 8,
+          "max_intersection_mm3": 5e-05
+        },
+        "rear": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 2,
+          "withdrawal_paths": 8,
+          "max_intersection_mm3": 1e-05
+        }
+      },
+      "plywood_corner_top_13p6_right": {
+        "front": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 1,
+          "withdrawal_paths": 4,
+          "max_intersection_mm3": 3e-05
+        },
+        "rear": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 1,
+          "withdrawal_paths": 4,
+          "max_intersection_mm3": 1e-05
+        }
+      },
+      "plywood_corner_top_13p6_left": {
+        "front": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 1,
+          "withdrawal_paths": 4,
+          "max_intersection_mm3": 5e-05
+        },
+        "rear": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 1,
+          "withdrawal_paths": 4,
+          "max_intersection_mm3": 1e-05
+        }
+      },
+      "plywood_seam_bottom_28p5": {
+        "front": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 2,
+          "withdrawal_paths": 8,
+          "max_intersection_mm3": 3e-05
+        },
+        "rear": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 2,
+          "withdrawal_paths": 8,
+          "max_intersection_mm3": 1e-05
+        }
+      },
+      "plywood_corner_bottom_28p5_right": {
+        "front": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 1,
+          "withdrawal_paths": 4,
+          "max_intersection_mm3": 2e-05
+        },
+        "rear": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 1,
+          "withdrawal_paths": 4,
+          "max_intersection_mm3": 1e-05
+        }
+      },
+      "plywood_corner_bottom_28p5_left": {
+        "front": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 1,
+          "withdrawal_paths": 4,
+          "max_intersection_mm3": 3e-05
+        },
+        "rear": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 1,
+          "withdrawal_paths": 4,
+          "max_intersection_mm3": 1e-05
+        }
+      }
+    },
+    "2x7": {
+      "plywood_double_32p5": {
+        "front": {
+          "placements": 2,
+          "face_hole_cap_and_label_checks": 4,
+          "withdrawal_paths": 56,
+          "max_intersection_mm3": 7e-05
+        },
+        "rear": {
+          "placements": 2,
+          "face_hole_cap_and_label_checks": 4,
+          "withdrawal_paths": 56,
+          "max_intersection_mm3": 3e-05
+        }
+      },
+      "plywood_double_34p5": {
+        "front": {
+          "placements": 2,
+          "face_hole_cap_and_label_checks": 4,
+          "withdrawal_paths": 56,
+          "max_intersection_mm3": 7e-05
+        },
+        "rear": {
+          "placements": 2,
+          "face_hole_cap_and_label_checks": 4,
+          "withdrawal_paths": 56,
+          "max_intersection_mm3": 3e-05
+        }
+      },
+      "plywood_seam_top_22p6": {
+        "front": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 2,
+          "withdrawal_paths": 28,
+          "max_intersection_mm3": 7e-05
+        },
+        "rear": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 2,
+          "withdrawal_paths": 28,
+          "max_intersection_mm3": 3e-05
+        }
+      },
+      "plywood_corner_top_22p6_right": {
+        "front": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 1,
+          "withdrawal_paths": 14,
+          "max_intersection_mm3": 4e-05
+        },
+        "rear": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 1,
+          "withdrawal_paths": 14,
+          "max_intersection_mm3": 3e-05
+        }
+      },
+      "plywood_corner_top_22p6_left": {
+        "front": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 1,
+          "withdrawal_paths": 14,
+          "max_intersection_mm3": 7e-05
+        },
+        "rear": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 1,
+          "withdrawal_paths": 14,
+          "max_intersection_mm3": 2e-05
+        }
+      },
+      "plywood_seam_bottom_10p5": {
+        "front": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 2,
+          "withdrawal_paths": 28,
+          "max_intersection_mm3": 6e-05
+        },
+        "rear": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 2,
+          "withdrawal_paths": 28,
+          "max_intersection_mm3": 2e-05
+        }
+      },
+      "plywood_corner_bottom_10p5_right": {
+        "front": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 1,
+          "withdrawal_paths": 14,
+          "max_intersection_mm3": 4e-05
+        },
+        "rear": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 1,
+          "withdrawal_paths": 14,
+          "max_intersection_mm3": 2e-05
+        }
+      },
+      "plywood_corner_bottom_10p5_left": {
+        "front": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 1,
+          "withdrawal_paths": 14,
+          "max_intersection_mm3": 6e-05
+        },
+        "rear": {
+          "placements": 1,
+          "face_hole_cap_and_label_checks": 1,
+          "withdrawal_paths": 14,
+          "max_intersection_mm3": 1e-05
+        }
+      }
+    }
+  }
+}

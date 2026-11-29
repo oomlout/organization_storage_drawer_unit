@@ -1,4 +1,4 @@
-"""Compatibility entry point for the V8 make-all pipeline."""
+"""Compatibility entry point for the V9 make-all pipeline."""
 from action_make_all import cli
 from working import run
 
