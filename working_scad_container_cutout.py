@@ -7,6 +7,13 @@ def cut(pos, thing, **kwargs):
     """Complete V9 removals, independent of every frozen connector profile."""
     p=kwargs
     component=p['v9_component']
+    if component == 'strip_label':
+        x, y, z = pos
+        oobb.append_full(thing, type='negative', shape='text', m='',
+                         text=p['label'], font='Arial:style=Bold', size=p['size'],
+                         height=p['depth']+.1, depth=p['depth']+.1,
+                         halign='center', valign='center', pos=[x,y,z-p['depth']])
+        return
     if component=='sample_window':
         x0,y0,x1,y1=p['sample_bounds']
         for x,y,w,h in [(-500,-500,x0+500,1000),(x1,-500,500,1000),

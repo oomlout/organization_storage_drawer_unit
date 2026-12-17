@@ -1,0 +1,31 @@
+{
+  "panel_mm": 3.0,
+  "receiver_width_mm": 5.2,
+  "strip_size_mm": [
+    75.0,
+    19.3,
+    11.6
+  ],
+  "samples": [
+    {
+      "width_mm": 2.6,
+      "total_receiver_clearance_mm": 0.2
+    },
+    {
+      "width_mm": 2.65,
+      "total_receiver_clearance_mm": 0.15
+    },
+    {
+      "width_mm": 2.7,
+      "total_receiver_clearance_mm": 0.1
+    },
+    {
+      "width_mm": 2.75,
+      "total_receiver_clearance_mm": 0.05
+    },
+    {
+      "width_mm": 2.8,
+      "total_receiver_clearance_mm": 0.0
+    }
+  ]
+}

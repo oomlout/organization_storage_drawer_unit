@@ -21,6 +21,8 @@ TRAYS = {
     },
 }
 JOINER = "joiners"
+CLIP_STRIP = "front-clip-strip"
+WIDE_CLIP_STRIP = "front-clip-strip-wide"
 PLYWOOD_JOINT = "plywood-joint"
 JOINT_PLATE_MM = 3.0
 JOINER_REFERENCE = "2x2"
@@ -58,10 +60,20 @@ def get_current_options():
             if family == "systempak_209_100_ml":
                 hosts.append(variant)
             parts.append(frame)
-    selectors = [p["variant"] for p in parts] + [JOINER, PLYWOOD_JOINT, ARRAY, CABINET]
+    selectors = [p["variant"] for p in parts] + [JOINER, PLYWOOD_JOINT, ARRAY, CABINET, CLIP_STRIP, WIDE_CLIP_STRIP]
     if len(set(selectors)) != len(selectors) or len({record_id(p) for p in parts}) != len(parts):
         raise ValueError("Each layout needs a unique selector and a unique catalogue ID")
     ref = next(p for p in parts if p["variant"] == JOINER_REFERENCE)
+    snap_hosts = [p["variant"] for p in parts if p["variant"] in hosts and p["snap_beam_count"]]
+    for selector, suffix, title in [
+        (CLIP_STRIP, "", "V9 front clip wedge test strip"),
+        (WIDE_CLIP_STRIP, "_wide", "V9 front clip wedge test strip, 2.90 to 3.30 mm"),
+    ]:
+        parts.append(dict(deepcopy(profile["components"]), **common, variant=selector,
+                          part_role="calibration", taxonomy_5=ref["taxonomy_5"],
+                          taxonomy_6="front_clip_test_strip" + suffix, taxonomy_7="v9",
+                          product_name=title, strip=profile["front_clip_strip" + suffix],
+                          compatible_frames=list(snap_hosts)))
     for selector, taxonomy, name in [
         (JOINER, "joiners", "Corner screw-beam joining brackets"),
         (PLYWOOD_JOINT, "plywood_joint", "Corner screw-beam to plywood joint"),

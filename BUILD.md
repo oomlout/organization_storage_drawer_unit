@@ -37,6 +37,8 @@ python -m unittest discover -s tests
 | --- | --- |
 | `python action_make_all.py` | Three frames, both joint types, the bare array and the plywood cabinet, with meshes, laser drawings, part READMEs, studio views, assembly booklets and loose print files |
 | `python action_make_all.py --part 1x1` | One frame. Substitute `2x2` or `2x7` to select another |
+| `python action_make_all.py --part front-clip-strip` | [Front clip test strip](parts/oobb_organization_storage_drawer_unit_systempak_209_100_ml_front_clip_test_strip_v9/README.md), individual caps, sample 71 and a 3 mm receiver |
+| `python action_make_all.py --part front-clip-strip-wide` | [Wider front clip strip](parts/oobb_organization_storage_drawer_unit_systempak_209_100_ml_front_clip_test_strip_wide_v9/README.md) from 2.90 to 3.30 mm in 0.10 mm steps with the same test fixtures |
 | `python action_make_all.py --part joiners` | Joiner kit and all three compatible frame builds used as its fit fixtures |
 | `python action_make_all.py --part array-3x3` | Nine joined 2 × 7 frames, the complete colour-separated kit, assembly drawing, render and fit report |
 | `python action_make_all.py --output-dir ../drawer-v9-build` | Complete independent build in the specified directory |

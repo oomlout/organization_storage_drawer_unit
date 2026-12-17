@@ -27,6 +27,22 @@ face:
   depth_clearance: 1.5
   container_clearance: 1.5
   opening_height_extra: 1.0
+# Keep the trial widths independent of the production front_plug.stem_width.
+front_clip_strip: &clip_strip
+  widths_mm: [2.60, 2.65, 2.70, 2.75, 2.80]
+  pitch: 15.0
+  rail_depth: 7.0
+  rail_height: 1.6
+  tab_length: 2.5
+  tab_width: 1.2
+  tab_height: 0.4
+  label_size: 3.4
+front_clip_strip_wide:
+  <<: *clip_strip
+  widths_mm: [2.90, 3.00, 3.10, 3.20, 3.30]
+  # Bench samples only. Both allowances are total widths across the pair of arms.
+  max_receiver_interference_mm: 0.50
+  max_hook_interference_mm: 0.10
 components:
   panel_material: MDF
   panel_thickness: 3.0

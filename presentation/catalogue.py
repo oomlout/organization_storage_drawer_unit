@@ -238,6 +238,53 @@ def write_part(folder, record, meta, steps, items):
     (folder / "README.md").write_text("\n".join(lines), encoding="utf-8")
 
 
+def write_clip_strip(folder, record, meta, report, *, render):
+    if render:
+        from .joint_studio import view, render_views
+        from .scenes import item, pose
+        strip = item(folder / "front_clip_strip.stl", "cap", pose(rotation=(90, 0, 0)))
+        views = []
+        views.append(view(folder / "presentation.png", [strip], (0.22, -1, 1.55), (1440, 640)))
+        render_views(views)
+    steps = [
+        "Print working.3mf once at 100% using your usual cap filament and settings. "
+        "For an existing snap beam, you can print front_clip_strip.stl alone, wedges up.",
+        "For a bench test, push the hooked end of sample_71 through receiver_3_0 until it latches. "
+        "Fit each cap from the other side with the wedge between the arms.",
+        "Start at the smallest engraved width. Snip one tab at a time and trim the edge flush. "
+        "Keep each loose cap beside its label.",
+        "Choose the thinnest wedge that seats fully by hand and holds snugly. "
+        "Stop if a cap binds or the arms show stress. Record the width in millimetres.",
+    ]
+    wide = "max_hook_interference_mm" in record["strip"]
+    if wide:
+        steps.append("These test wedges spread the arms beyond the nominal receiver width. "
+                     "A negative clearance means the parts must flex or have extra printed clearance. "
+                     "Try the spare clip first and do not force a cap.")
+    rows = []
+    for sample, check in zip(meta["samples"], report["samples"], strict=True):
+        width = sample["width_mm"]
+        gap = check["total_receiver_clearance_mm"]
+        name = sample["component"]
+        if gap == 0:
+            steps.append(f"{width:.2f} mm has zero nominal clearance. Do not force it.")
+        hooks = f' {check["total_hook_clearance_mm"]:.2f} mm |' if wide else ""
+        rows.append(f"| {width:.2f} mm | {gap:.2f} mm |{hooks} [STL]({name}.stl) · [SCAD]({name}.scad) |")
+    (folder / "printing.txt").write_text("\n".join(steps) + "\n", encoding="utf-8")
+    lines = [
+        "# " + record["product_name"], "", "![Break-off caps with engraved wedge widths](presentation.png)", "",
+        f'Test the square friction cap on a {meta["panel_thickness_mm"]:g} mm face. '
+        f'The production wedge is {meta["production_width_mm"]:.2f} mm wide. Only the wedge width varies.', "",
+        "[Bambu Studio kit](working.3mf) · [Strip STL](front_clip_strip.stl) · [Strip SCAD](front_clip_strip.scad) "
+        "· [Clip STL](sample_71.stl) · [Receiver STL](receiver_3_0.stl)", "",
+        *[f"{i}. {step}" for i, step in enumerate(steps, 1)], "",
+        "| Wedge | Total clearance across both arms |" + (" Hook clearance inside cap |" if wide else "") + " Individual cap |",
+        "| --- | --- | --- |" + (" --- |" if wide else ""), *rows, "",
+        "Clearance is measured from the CAD meshes. Check the chosen cap on the actual frame before printing a batch.", "",
+    ]
+    (folder / "README.md").write_text("\n".join(lines), encoding="utf-8")
+
+
 def write_index(root, records):
     frames = [r for r in records if r["part_role"] == "frame"]
     if not frames:
@@ -309,7 +356,7 @@ def write_index(root, records):
             )
         lines.append("")
     for r in records:
-        if r["part_role"] == "accessory":
+        if r["part_role"] in ("accessory", "calibration"):
             lines += [
                 f'[<img src="{base(r)}/presentation.png" width="250" alt="{r["product_name"]}">]({base(r)}/README.md)', "",
                 f'**[{r["product_name"]}]({base(r)}/README.md)** · [Editable 3MF]({base(r)}/working.3mf)',

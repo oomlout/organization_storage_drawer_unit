@@ -396,6 +396,51 @@ def validate_joiner_profile(folder,frame_folder,p):
         report['pieces'].append(dict(name=part['name'],size_mm=part['size'],corner_radius_mm=cap['cover_radius']))
     return report['pieces']
 
+def validate_clip_strip(folder, p, samples):
+    """Measure each printed wedge against the clip arms and receiver on the same plate."""
+    def load(name):
+        mesh = trimesh.load_mesh(folder / (name + ".stl"))
+        assert mesh.is_volume and mesh.body_count == 1 and abs(mesh.bounds[0, 2]) < .001, name
+        return mesh
+
+    strip = load("front_clip_strip")
+    receiver = load("receiver_3_0")
+    panel = receiver.extents[2]
+    assert abs(panel - p["panel_thickness"]) < .001
+    hole, = section(receiver, panel/2).interiors
+    opening = hole.bounds[2] - hole.bounds[0]
+    clip = section(load("sample_71"), p["tongue_height"]/2)
+    arms = clip.intersection(LineString([(-10, panel/2), (10, panel/2)]))
+    assert len(arms.geoms) == 2 and abs(opening - p["receiver_hole_width"]) < .001
+    cap = p["front_plug"]
+    limits = p["strip"]
+    hook_y = p["trials"][0]["shoulder_y"] + p["hook_land"]/2
+    hooks = clip.intersection(LineString([(-10, hook_y), (10, hook_y)]))
+    assert len(hooks.geoms) == 2
+    z = cap["outer_y"] - panel/2
+    stems = sorted(section(strip, z).geoms, key=lambda s: s.centroid.x)
+    results = []
+    for sample, stem in zip(samples, stems, strict=True):
+        width = stem.bounds[2] - stem.bounds[0]
+        assert abs(width - sample["width_mm"]) < .001
+        assert abs(stem.centroid.x - sample["x_mm"]) < .001
+        loose = load(sample["component"])
+        assert translate(stem, xoff=-sample["x_mm"]).symmetric_difference(section(loose, z)).area < .001
+        clearance = round(opening - arms.length - width, 3)
+        assert -limits.get("max_receiver_interference_mm", 0) <= clearance < round(opening - p["neck_width"], 3)
+        result = dict(width_mm=round(width, 3), total_receiver_clearance_mm=clearance)
+        if "max_hook_interference_mm" in limits:
+            cup = section(loose, cap["outer_y"] - hook_y)
+            rim, = [part for part in cup.geoms if part.interiors]
+            left, _, right, _ = rim.interiors[0].bounds
+            hook_gap = round(right - left - hooks.length - width, 3) or 0.0
+            assert hook_gap >= -limits["max_hook_interference_mm"]
+            result["total_hook_clearance_mm"] = hook_gap
+        results.append(result)
+    return dict(panel_mm=round(panel, 3), receiver_width_mm=round(opening, 3),
+                strip_size_mm=strip.extents.round(2).tolist(), samples=results)
+
+
 def validate_clip_fit(meshes, p):
     receiver = meshes["receiver_3_0"]
     panel = receiver.extents[2]

@@ -34,7 +34,10 @@ def main():
                 f"{folder.name} has changed in population. Run make-all before refreshing its guide."
             )
         meta = json.loads((folder / "assembly.json").read_text(encoding="utf-8"))
-        if opt["part_role"] == "accessory":
+        if role == "calibration":
+            report = json.loads((folder / "validation.json").read_text(encoding="utf-8"))
+            catalogue.write_clip_strip(folder, opt, meta, report, render=args.render)
+        elif role == "accessory":
             from v9_beam_joints import build
             from .print_kit import generate, validate_slice
             build(folder,opt,{r["variant"]:r for r in records},True)

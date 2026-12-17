@@ -40,6 +40,14 @@ Each slot has a permanent XY address. Each pot has a separate contents label. Sc
 | [<img src="parts/oobb_organization_storage_drawer_unit_systempak_209_100_ml_2_column_2_row_v9/presentation.jpg" width="150" alt="2 × 2 drawer unit">](parts/oobb_organization_storage_drawer_unit_systempak_209_100_ml_2_column_2_row_v9/README.md) | [2 × 2 drawer unit](parts/oobb_organization_storage_drawer_unit_systempak_209_100_ml_2_column_2_row_v9/README.md) | 8 | [Illustrated guide](parts/oobb_organization_storage_drawer_unit_systempak_209_100_ml_2_column_2_row_v9/assembly.pdf) | [Editable 3MF](parts/oobb_organization_storage_drawer_unit_systempak_209_100_ml_2_column_2_row_v9/working.3mf) |
 | [<img src="parts/oobb_organization_storage_drawer_unit_systempak_209_100_ml_2_column_7_row_v9/presentation.jpg" width="150" alt="2 × 7 drawer unit">](parts/oobb_organization_storage_drawer_unit_systempak_209_100_ml_2_column_7_row_v9/README.md) | [2 × 7 drawer unit](parts/oobb_organization_storage_drawer_unit_systempak_209_100_ml_2_column_7_row_v9/README.md) | 28 | [Illustrated guide](parts/oobb_organization_storage_drawer_unit_systempak_209_100_ml_2_column_7_row_v9/assembly.pdf) | [Editable 3MF](parts/oobb_organization_storage_drawer_unit_systempak_209_100_ml_2_column_7_row_v9/working.3mf) |
 
+[<img src="parts/oobb_organization_storage_drawer_unit_systempak_209_100_ml_front_clip_test_strip_v9/presentation.png" width="250" alt="V9 front clip wedge test strip">](parts/oobb_organization_storage_drawer_unit_systempak_209_100_ml_front_clip_test_strip_v9/README.md)
+
+**[V9 front clip wedge test strip](parts/oobb_organization_storage_drawer_unit_systempak_209_100_ml_front_clip_test_strip_v9/README.md)** · [Editable 3MF](parts/oobb_organization_storage_drawer_unit_systempak_209_100_ml_front_clip_test_strip_v9/working.3mf)
+
+[<img src="parts/oobb_organization_storage_drawer_unit_systempak_209_100_ml_front_clip_test_strip_wide_v9/presentation.png" width="250" alt="V9 front clip wedge test strip, 2.90 to 3.30 mm">](parts/oobb_organization_storage_drawer_unit_systempak_209_100_ml_front_clip_test_strip_wide_v9/README.md)
+
+**[V9 front clip wedge test strip, 2.90 to 3.30 mm](parts/oobb_organization_storage_drawer_unit_systempak_209_100_ml_front_clip_test_strip_wide_v9/README.md)** · [Editable 3MF](parts/oobb_organization_storage_drawer_unit_systempak_209_100_ml_front_clip_test_strip_wide_v9/working.3mf)
+
 [<img src="parts/oobb_organization_storage_drawer_unit_systempak_209_100_ml_joiners_v9/presentation.png" width="250" alt="Corner screw-beam joining brackets">](parts/oobb_organization_storage_drawer_unit_systempak_209_100_ml_joiners_v9/README.md)
 
 **[Corner screw-beam joining brackets](parts/oobb_organization_storage_drawer_unit_systempak_209_100_ml_joiners_v9/README.md)** · [Editable 3MF](parts/oobb_organization_storage_drawer_unit_systempak_209_100_ml_joiners_v9/working.3mf)

@@ -46,6 +46,33 @@ class V9CatalogueTests(unittest.TestCase):
         self.assertGreater(cap["cap_inner_y"],t["tip_y"])
         self.assertAlmostEqual(3-screw["beam_engagement"]-screw["adapter_engagement"],.1)
 
+    def test_front_clip_strip_is_independent_of_production(self):
+        record, = population.selected_options("front-clip-strip")
+        self.assertEqual(record["compatible_frames"], ["2x2", "2x7"])
+        solids, samples = cad.front_clip_strip(**record)
+        self.assertEqual([s["width_mm"] for s in samples], [2.60, 2.65, 2.70, 2.75, 2.80])
+        self.assertEqual(set(solids), {"front_clip_strip", "sample_71", "receiver_3_0",
+                                       *(s["component"] for s in samples)})
+        self.assertEqual(record["front_plug"], self.parts["2x7"]["front_plug"])
+        self.assertEqual(record["front_plug"]["stem_width"], 2.60)
+        self.assertEqual(record["panel_thickness"], 3)
+        with self.assertRaisesRegex(ValueError, "Front cap needs room"):
+            cad.front_clip_strip(**dict(record, strip=dict(record["strip"], widths_mm=[2.6, 2.85])))
+
+    def test_wide_strip_allows_interference_only_on_trial_caps(self):
+        wide, = population.selected_options("front-clip-strip-wide")
+        original = self.parts["front-clip-strip"]
+        self.assertNotEqual(population.record_id(wide), population.record_id(original))
+        _, samples = cad.front_clip_strip(**wide)
+        self.assertEqual([s["width_mm"] for s in samples], [2.9, 3.0, 3.1, 3.2, 3.3])
+        self.assertEqual(wide["front_plug"], original["front_plug"])
+        with self.assertRaisesRegex(ValueError, "Front cap needs room"):
+            cad.front_clip_strip(**dict(wide, strip=dict(wide["strip"], widths_mm=[2.9, 3.4])))
+        with self.assertRaisesRegex(ValueError, "Front cap needs room"):
+            cad.component_parameters(**dict(self.parts["2x7"], strip=wide["strip"],
+                                            connector_view="front_plug_square",
+                                            front_plug=dict(wide["front_plug"], stem_width=2.9)))
+
     def test_new_tray_family_reaches_the_catalogue_and_manual(self):
         from presentation.catalogue import write_index, tray_name
         tray = dict(population.TRAYS["systempak_209_100_ml"], name="Test pot", capacity_ml=150,

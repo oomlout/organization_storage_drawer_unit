@@ -84,10 +84,17 @@ def component_parameters(**kwargs):
         s['insertion_spread']=(s.get('detent_width',s['stem_width'])-s['free_slot_width'])/2
         s['expanded_neck_width']=p['neck_width']+2*s['seated_spread']
         s['insertion_neck_width']=p['neck_width']+2*s['insertion_spread']
+        # Only the dedicated test caps can deliberately load the receiver and cup.
+        limits = (p['strip'] if p.get('part_role') == 'calibration'
+                  and p.get('connector_view') == 'front_plug_square' else {})
+        hook_span = 2*(p['outer']+p['hook_projection']+s['insertion_spread'])
+        hook_gap = s['cavity_width'] - hook_span
+        hook_fit = (hook_gap >= -limits['max_hook_interference_mm']-1e-6
+                    if 'max_hook_interference_mm' in limits else hook_gap > 0)
         if not (0<s['seated_spread']<=s['insertion_spread'] and
-                s['insertion_neck_width']<=p['receiver_hole_width']+1e-6 and
+                s['insertion_neck_width']<=p['receiver_hole_width']+limits.get('max_receiver_interference_mm', 0)+1e-6 and
                 s['panel_stop_y']>=p['panel_thickness'] and s['cap_inner_y']>trial['tip_y'] and
-                s['cavity_width']>2*(p['outer']+p['hook_projection']+s['insertion_spread']) and
+                hook_fit and
                 s['cavity_height']>p['tongue_height'] and
                 p['upper_support_height']>p['receiver_hole_height']):
             raise ValueError('Front cap needs room to spread, clear the hooks and support above the hole')
@@ -209,6 +216,46 @@ def draw_component(thing, **kwargs):
     thing['ai_design']=dict(style='ai_version_9',part_role='connector_test',view=view,
         expected_bodies=count,experimental=True,material='PETG / 3 mm MDF',
         physical_fit='Awaiting numbered sample feedback')
+
+def front_clip_strip(**kwargs):
+    """Return the break-off strip and its unmodified, individually printable caps."""
+    import working_scad_container_cutout as cuts
+    cfg = kwargs["strip"]
+    widths = cfg["widths_mm"]
+    pitch = cfg["pitch"]
+    cap = kwargs["front_plug"]
+    if len(widths) < 2 or widths != sorted(set(widths)) or pitch <= cap["cover_width"]:
+        raise ValueError("Use increasing wedge widths and space the caps apart")
+    strip = oobb.get_default_thing(type="v9_front_clip_strip")
+    edge = cap["cover_offset_y"] - cap["cover_height"] / 2
+    rail_y = edge - cfg["tab_length"] - cfg["rail_depth"] / 2
+    oobb.append_full(strip, type="positive", shape="rounded_rectangle", m="",
+                     size=[len(widths)*pitch, cfg["rail_depth"], cfg["rail_height"]],
+                     radius=1, pos=[0, rail_y, 0])
+    samples = []
+    solids = {"front_clip_strip": strip}
+    for i, width in enumerate(widths):
+        label = f"{width:.2f}"
+        name = "front_plug_" + label.replace(".", "_")
+        x = (i - (len(widths)-1)/2) * pitch
+        plug = oobb.get_default_thing(type=name)
+        draw_component(plug, **dict(kwargs, front_plug=dict(cap, stem_width=width),
+                                    connector_view="front_plug_square"))
+        solids[name] = plug
+        samples.append(dict(width_mm=width, x_mm=x, component=name))
+        strip["components"].append(dict(type="rotation", typetype="positive", rot=[0,0,0],
+                                        pos=[x,0,0], objects=plug["components"]))
+        # Overlap each end just enough to fuse the tab to the rail and outside edge.
+        oobb.append_full(strip, type="positive", shape="cube", m="",
+                         size=[cfg["tab_width"], cfg["tab_length"]+.2, cfg["tab_height"]],
+                         pos=[x-cfg["tab_width"]/2, edge-cfg["tab_length"]-.1, 0])
+        cuts.cut([x,rail_y,cfg["rail_height"]], strip, v9_component="strip_label",
+                 label=label, size=cfg["label_size"], depth=kwargs["number_depth"])
+    for name in ("sample_71", "receiver_3_0"):
+        solids[name] = oobb.get_default_thing(type=name)
+        draw_component(solids[name], **dict(kwargs, connector_view=name, suppress_markings=True))
+    return solids, samples
+
 
 def plan_face(p):
     """Opening pitch and receiver coordinates in front-face CAD axes."""

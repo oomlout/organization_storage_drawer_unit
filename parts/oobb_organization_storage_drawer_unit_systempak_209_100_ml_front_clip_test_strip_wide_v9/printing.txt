@@ -1,0 +1,5 @@
+Print working.3mf once at 100% using your usual cap filament and settings. For an existing snap beam, you can print front_clip_strip.stl alone, wedges up.
+For a bench test, push the hooked end of sample_71 through receiver_3_0 until it latches. Fit each cap from the other side with the wedge between the arms.
+Start at the smallest engraved width. Snip one tab at a time and trim the edge flush. Keep each loose cap beside its label.
+Choose the thinnest wedge that seats fully by hand and holds snugly. Stop if a cap binds or the arms show stress. Record the width in millimetres.
+These test wedges spread the arms beyond the nominal receiver width. A negative clearance means the parts must flex or have extra printed clearance. Try the spare clip first and do not force a cap.

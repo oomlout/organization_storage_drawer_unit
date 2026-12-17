@@ -14,7 +14,7 @@ import yaml
 from presentation import catalogue, scenes
 import working_scad as cad
 from working_oomp_populate import record_id, selected_options
-from v9_validation import validate_frame
+from v9_validation import validate_clip_strip, validate_frame
 
 
 def write_json(path, data):
@@ -117,6 +117,21 @@ def frame_outputs(folder, inputs, export, joiner_id):
         scenes.render(folder,p,inputs,meta)
 
 
+def clip_strip_outputs(folder, record, export):
+    solids, samples = cad.front_clip_strip(**record)
+    for name, solid in solids.items():
+        write_solid(folder, name, solid, export)
+    meta = dict(version=record["version"], variant=record["variant"], part_role=record["part_role"],
+                panel_thickness_mm=record["panel_thickness"], samples=samples,
+                production_width_mm=record["front_plug"]["stem_width"],
+                bom=dict(front_clip_strip=1, sample_71=1, receiver_3_0=1))
+    write_json(folder/"assembly.json", meta)
+    if export:
+        report = validate_clip_strip(folder, cad.component_parameters(**record), samples)
+        write_json(folder/"validation.json", report)
+        catalogue.write_clip_strip(folder, record, meta, report, render=True)
+
+
 def publish(stage, folder):
     for entry in list(stage.iterdir()):
         dest = folder / entry.name
@@ -189,6 +204,8 @@ def generate(part=None,generate_stl=True):
             stage=Path(tmp)
             if record["part_role"]=="frame":
                 frame_outputs(stage,record,generate_stl,joiner_id)
+            elif record["part_role"]=="calibration":
+                clip_strip_outputs(stage,record,generate_stl)
             elif record["part_role"]=="array":
                 from v9_array import build
                 build(stage,record,records[record["array"]["host"]],generate_stl)
@@ -207,7 +224,7 @@ def generate(part=None,generate_stl=True):
         nav=Path("navigation_oobb").joinpath(*(opt[f"taxonomy_{i}"] for i in range(1,9) if f"taxonomy_{i}" in opt))
         nav.mkdir(parents=True,exist_ok=True)
         retire_previous_outputs(nav,record)
-        if record["part_role"] in {"cabinet","array","accessory"}:
+        if record["part_role"] in {"cabinet","array","accessory","calibration"}:
             for legacy in ("printing.txt","validation.json","assembly.json"):
                 (nav/legacy).unlink(missing_ok=True)
             shutil.copyfile(folder/"working.yaml",nav/"working.yaml")

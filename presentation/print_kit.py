@@ -28,6 +28,8 @@ MARGIN = 4
 def inventory(folder, record):
     data = json.loads((folder / "assembly.json").read_text())
     kind = record["part_role"]
+    if kind == "calibration":
+        return {folder / (name + ".stl"): (qty, 1) for name, qty in data["bom"].items()}
     if kind == "accessory":
         return {folder / (name + ".stl"): (1, 3) for name in data["parts"]}
     grouped = kind in ("array", "cabinet")

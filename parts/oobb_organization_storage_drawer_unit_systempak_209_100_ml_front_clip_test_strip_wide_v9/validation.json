@@ -1,0 +1,36 @@
+{
+  "panel_mm": 3.0,
+  "receiver_width_mm": 5.2,
+  "strip_size_mm": [
+    75.0,
+    19.3,
+    11.6
+  ],
+  "samples": [
+    {
+      "width_mm": 2.9,
+      "total_receiver_clearance_mm": -0.1,
+      "total_hook_clearance_mm": 0.3
+    },
+    {
+      "width_mm": 3.0,
+      "total_receiver_clearance_mm": -0.2,
+      "total_hook_clearance_mm": 0.2
+    },
+    {
+      "width_mm": 3.1,
+      "total_receiver_clearance_mm": -0.3,
+      "total_hook_clearance_mm": 0.1
+    },
+    {
+      "width_mm": 3.2,
+      "total_receiver_clearance_mm": -0.4,
+      "total_hook_clearance_mm": 0.0
+    },
+    {
+      "width_mm": 3.3,
+      "total_receiver_clearance_mm": -0.5,
+      "total_hook_clearance_mm": -0.1
+    }
+  ]
+}
