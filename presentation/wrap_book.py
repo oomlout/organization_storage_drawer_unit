@@ -1,6 +1,6 @@
 """Printable drawings, illustrated workshop booklet and an asset contact sheet."""
 from pathlib import Path
-import math
+import csv,math
 import fitz
 from pypdf import PdfReader
 from PIL import Image,ImageDraw,ImageFont,ImageOps
@@ -104,7 +104,7 @@ class Book:
             y=150+i*154
             length=b["length"]
             scale=490/length
-            self.txt(39,y,b["side"].upper()+f'    /    {length:g} × 209 × 12',12,INK,"Bold")
+            self.txt(39,y,b["side"].upper()+f'    /    {length:g} × {b["depth"]:g} × {b["thickness"]:g}',12,INK,"Bold")
             self.txt(363,y,"FRONT EDGE AT TOP",9,TEAL,"Mono")
             self.box(48,y+18,490,71,"#EBD6B9")
             self.box(48,y+18,490,2,INK)
@@ -150,7 +150,7 @@ class Book:
         if any(not page.extract_text() for page in reader.pages):
             raise ValueError("Blank booklet page")
         with fitz.open(pdf) as f:
-            for name,ids in [("cut-sheet",[3,4,5]),("print-list",[1,2])]:
+            for name,ids in [("cut-sheet",[3,4,5]),("cut-list",[3]),("print-list",[1,2])]:
                 target=fitz.open()
                 for i in ids:target.insert_pdf(f,from_page=i,to_page=i)
                 target.save(self.dir/(name+".pdf"),garbage=4,deflate=True)
@@ -189,7 +189,8 @@ def publish(folder,record,jobs,report):
         b.box(x,592,166,73,PALE)
         b.txt(x+11,624,value,18,INK,"Bold",146)
         b.txt(x+11,648,label,9,TEAL,"Bold")
-    b.steps([("Start with a dry fit","Print two panels, an edge strip, one of each beam, two plugs and a mounting pair. Check a real open pot and a 12 mm plywood offcut before printing the full kit.")],694)
+    b.txt(38,691,"02–03   Hardware and prints     /     04–06   Cut list and cut sheet     /     07–12   Assembly",11,TEAL,"Bold",519)
+    b.steps([("Start with a dry fit","Print two panels, an edge strip, one of each beam, two plugs and a mounting pair. Check a real open pot and a 12 mm plywood offcut before printing the full kit.")],712)
     b.page("01    /    Materials","Gather the hardware","Counts cover both banks. All printed parts are listed on the next page.")
     b.table([("Purchase","Specification","Qty"),("Open pots",f"Systempak {sku}, no lids",n),("Plywood","12 mm, four boards",4),
              ("Machine screw","M3 × 25 countersunk",2*a),("Hex nut","M3 plain",2*a),("Wing screw","4 × 12 pan head wood",2*a),
@@ -204,8 +205,8 @@ def publish(folder,record,jobs,report):
     b.table(table,[47,303,373,437,493],135,min(26,430/len(table)))
     b.steps([("Layered sheets","Map filament 2 to teal PLA and 4 to black PETG. Each stack starts in PLA and changes material every 3 mm. Leave the sheets touching and inspect the slicer preview before sending."),
              ("Separate and sort","Split cooled stacks and clear the holes. Five sheets give three teal and two black. Colours in the views illustrate positions. Fit either colour at any depth. Use black slot 1 for beams and plugs, yellow slot 3 for brackets.")],596,96)
-    b.page("03    /    Timber","Cut four boards","Use the measured stock thickness. Finished dimensions exclude the printed fittings.")
-    b.table([("Board","Length","Depth","Stock","Qty")]+[(u["side"].title(),f'{u["length"]:g}',209,12,1) for u in p["boards"]],[48,201,304,410,498],140,29)
+    b.page("03    /    Timber","Plywood cut list","Four boards in millimetres. Use finished sizes and allow for the saw kerf between boards.")
+    b.table([("Board","Length","Depth","Stock","Qty")]+[(u["side"].title(),f'{u["length"]:g}',f'{u["depth"]:g}',f'{u["thickness"]:g}',1) for u in p["boards"]],[48,201,304,410,498],140,29)
     b.box(38,310,519,274,PALE)
     k=min(210/p["width"],194/p["height"])
     w=p["width"]*k; h=p["height"]*k
@@ -234,7 +235,7 @@ def publish(folder,record,jobs,report):
     b.txt(315,548,"Keep the rail and square holes intact.",10,MUTED)
     b.steps([("Fit the sides between the boards","The top and bottom span the full outside width. Stand the two equal uprights between them. Mark each front edge and the board names before drilling."),
              ("Keep the finished size","Use cuts.csv for finished sizes. Add your saw kerf between pieces. In cuts.dxf use OUTLINE for the perimeter. The other layers are hole locations and notes. Check scale against a 209 mm edge.")],610,87)
-    b.page("04    /    Drilling","Mark the broad faces","All positions are local to each cut board. Mark from the same datum on both edges.")
+    b.page("04    /    Drilling","Cut sheet and drilling map","All positions are local to each cut board. Mark from the same datum on both edges.")
     b.draw_boards()
     b.page("05    /    Joinery","Bore the corner joints","Use the bracket and a scrap joint to verify hole centres and fastener fit first.")
     b.box(38,138,519,265,PALE)
@@ -291,3 +292,38 @@ def publish(folder,record,jobs,report):
     (folder/"printing.txt").write_text("\n".join(b.notes).replace("**",""),encoding="utf8")
     (folder/"assembly-instructions.md").write_text("\n".join(b.notes),encoding="utf8")
     return pages
+
+
+def check_publication(folder,plan):
+    """Reject missing assets, stale board data and documents hidden behind the hero."""
+    from presentation.catalogue import WORKSHOP_FILES
+    for filename in (*WORKSHOP_FILES,"drilling.csv","cuts.svg","cuts.dxf"):
+        asset=folder/filename
+        if not asset.is_file() or not asset.stat().st_size:
+            raise ValueError(f"Missing workshop file {asset}")
+    for root,prefix in ((folder,""),(folder.parent.parent,f"parts/{folder.name}/")):
+        readme=(root/"README.md").read_text(encoding="utf8").split("![",1)[0]
+        for file in WORKSHOP_FILES:
+            if f"]({prefix}{file})" not in readme:
+                raise ValueError(f"Missing prominent {file} link in {root}/README.md")
+    with (folder/"cuts.csv").open(encoding="utf8",newline="") as stream:
+        rows=list(csv.DictReader(stream))
+    expected=[(b["side"],1,b["length"],b["depth"],b["thickness"],"plywood") for b in plan["boards"]]
+    actual=[(r["board"],int(r["qty"]),float(r["length_mm"]),float(r["depth_mm"]),
+             float(r["thickness_mm"]),r["material"]) for r in rows]
+    if expected!=actual:
+        raise ValueError("Cut list differs from the current board plan")
+    def pages(file):
+        with fitz.open(folder/file) as doc:
+            return [" ".join(page.get_text().split()) for page in doc]
+    guide=pages("assembly.pdf")
+    if len(guide)!=12 or not all(guide) or "Plywood cut list" not in guide[3] or "Cut sheet and drilling map" not in guide[4]:
+        raise ValueError("The assembly guide must include the cut list and drilling map")
+    for name,text in (("cut-list.pdf",guide[3:4]),("cut-sheet.pdf",guide[3:6]),("print-list.pdf",guide[1:3])):
+        if pages(name)!=text:
+            raise ValueError(f"{name} differs from the assembly guide")
+    for side,qty,length,depth,stock,_ in expected:
+        row=f"{side.title()} {length:g} {depth:g} {stock:g} {qty}"
+        label=f"{side.upper()} / {length:g} × {depth:g} × {stock:g}"
+        if row not in guide[3] or label not in guide[4]:
+            raise ValueError(f"Missing or stale PDF dimensions for {side}")

@@ -61,7 +61,7 @@ def contact(folder,p,book):
             img.paste(scaled,(x+(505-scaled.width)//2,y))
         label(x+55,y+338,f"0{i+2}   "+name,22)
     draw.line((35,928,1965,928),fill=TEAL,width=3)
-    for i,(page,title) in enumerate(((0,"Booklet"),(1,"Hardware"),(2,"Print list"),(3,"Cut sheet"),(4,"Drilling map"),(5,"Section"),(6,"Front layout"),(11,"File index"))):
+    for i,(page,title) in enumerate(((0,"Booklet"),(1,"Hardware"),(2,"Print list"),(3,"Cut list"),(4,"Cut sheet"),(5,"Section"),(6,"Front layout"),(11,"File index"))):
         pix=book[page].get_pixmap(matrix=fitz.Matrix(.34,.34),alpha=False)
         x=35+i*246
         img.paste(Image.frombytes("RGB",(pix.width,pix.height),pix.samples),(x,949))

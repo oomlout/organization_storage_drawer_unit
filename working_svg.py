@@ -56,12 +56,12 @@ def drawings(folder,p):
     with (folder/"cuts.csv").open("w",newline="") as f,(folder/"drilling.csv").open("w",newline="") as g:
         cuts=csv.writer(f)
         marks=csv.writer(g)
-        cuts.writerow(["board","qty","length_mm","depth_mm","thickness_mm"])
+        cuts.writerow(["board","qty","length_mm","depth_mm","thickness_mm","material"])
         marks.writerow(["board","operation","from_left_or_top_mm","from_front_mm","depth_mm","diameter_mm"])
         for i,b in enumerate(p["boards"]):
             u=b["length"]
             label=b["side"]
-            cuts.writerow([label,1,u,d,b["thickness"]])
+            cuts.writerow([label,1,u,d,b["thickness"],"plywood"])
             y=i*(d+48)
             model.add_lwpolyline([(0,y),(u,y),(u,y+d),(0,y+d)],close=True,dxfattribs={"layer":"OUTLINE"})
             model.add_text(label.upper(),height=6,dxfattribs={"layer":"ANNOTATION"}).set_placement((12,y+d/2))

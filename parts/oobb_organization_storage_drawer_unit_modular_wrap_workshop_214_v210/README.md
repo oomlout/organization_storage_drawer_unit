@@ -1,14 +1,18 @@
 # Workshop 214 · Systempak 214
 
+[Assembly guide (PDF)](assembly.pdf) · [Cut sheet (PDF)](cut-sheet.pdf) · [Cut list (PDF)](cut-list.pdf) · [Cut list (CSV)](cuts.csv) · [Print list (PDF)](print-list.pdf)
+
+The guide includes the plywood cut list on page 4, the drilling map on page 5 and corner joints on page 6.
+
 6 × 6 open drawers per face. 72 pots across both sides. The 12 mm plywood wrap measures 593 × 668 × 209 mm before fittings.
 
 ![Assembled cabinet](studio.jpg)
 
 The top and bottom run the full width. Fit the sides between them. Trim both tabs flush on the 12 top-row panels across both faces. Leave all lower tabs intact. [Trimmed reference](cad/installed_top.stl)
 
-[Assembly booklet](assembly.pdf) · [Contact sheet](contact-sheet.jpg) · [Booklet preview](booklet-pages.jpg) · [Step-by-step text](assembly-instructions.md) · [Print list](print-list.pdf)
+[Contact sheet](contact-sheet.jpg) · [Booklet preview](booklet-pages.jpg) · [Step-by-step text](assembly-instructions.md)
 
-[Cut sheet](cut-sheet.pdf) · [DXF](cuts.dxf) · [Cut map](cuts.svg) · [Cut list](cuts.csv) · [Drill positions](drilling.csv)
+[DXF](cuts.dxf) · [Cut map](cuts.svg) · [Drill positions](drilling.csv)
 
 [Assembly](assembly.scad) · [Blender scene](assembly.blend) · [Elevation](assembly.svg) · [All placements](assembly.json) · [Fit checks](validation.json)
 

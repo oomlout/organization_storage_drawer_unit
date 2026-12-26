@@ -13,3 +13,5 @@ Run `python -m unittest discover -s tests` for catalogue regressions. Make-all r
 Keep former version code, releases, tests, prior generated parts and original design notes under [history](history/README.md). Active population, OOMP and SCAD select current V210 records explicitly. The archive is independent of manufacturing and must stay reproducible for historical comparisons.
 
 Publish individual files in their part folders. Keep ZIP archives out of generation and Git.
+
+For every named cabinet, build the assembly guide PDF, printable plywood cut sheet, cut list PDF and CSV, drilling map, full-size patterns and print list from the current plan during make-all. Include the cut list and drawings inside the guide before assembly. Link each download above the main image in the root and kit READMEs. Check the documents, dimensions, quantities and links on a clean build and on a selected-part refresh. Missing or stale workshop files must fail publication.

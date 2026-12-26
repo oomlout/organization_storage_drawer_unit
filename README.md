@@ -6,6 +6,10 @@ Run `python webserver/app.py` and open [Layered modules](http://127.0.0.1:5703/p
 
 [Planning and dimensions](ARRAY_PLANNER.md) · [Build and print](BUILD.md) · [Source map](README_AI.md) · [Archive](history/README.md)
 
+## Assembly guides and cut sheets
+
+**[Workshop 214](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/README.md)** · [Assembly guide (PDF)](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/assembly.pdf) · [Cut sheet (PDF)](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/cut-sheet.pdf) · [Cut list (PDF)](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/cut-list.pdf) · [Cut list (CSV)](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/cuts.csv) · [Print list (PDF)](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/print-list.pdf)
+
 ## Workshop 214 · Systempak 214
 
 6 × 6 drawers on each face, 72 pots in total. The plywood measures 593 × 668 × 209 mm before brackets.
@@ -14,7 +18,7 @@ Cut two 593 mm full-width boards and two 644 mm uprights. Trim the projecting ta
 
 [![Assembled Workshop 214](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/studio.jpg)](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/README.md)
 
-[Kit and print schedule](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/README.md) · [Booklet](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/assembly.pdf) · [Cut sheet](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/cut-sheet.pdf) · [DXF](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/cuts.dxf) · [Contact sheet](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/contact-sheet.jpg) · [Blender scene](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/assembly.blend)
+[Kit and print schedule](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/README.md) · [DXF](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/cuts.dxf) · [Drilling coordinates](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/drilling.csv) · [Contact sheet](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/contact-sheet.jpg) · [Blender scene](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/assembly.blend)
 
 ## V210 staggered panels
 

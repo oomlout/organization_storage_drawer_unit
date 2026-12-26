@@ -54,9 +54,9 @@ Open the projects in print/ as Bambu Studio projects. The runs column tells you 
 
 2. Separate and sort  Split cooled stacks and clear the holes. Five sheets give three teal and two black. Colours in the views illustrate positions. Fit either colour at any depth. Use black slot 1 for beams and plugs, yellow slot 3 for brackets.
 
-## Cut four boards
+## Plywood cut list
 
-Use the measured stock thickness. Finished dimensions exclude the printed fittings.
+Four boards in millimetres. Use finished sizes and allow for the saw kerf between boards.
 
 | Board | Length | Depth | Stock | Qty |
 | --- | --- | --- | --- | --- |
@@ -69,7 +69,7 @@ Use the measured stock thickness. Finished dimensions exclude the printed fittin
 
 2. Keep the finished size  Use cuts.csv for finished sizes. Add your saw kerf between pieces. In cuts.dxf use OUTLINE for the perimeter. The other layers are hole locations and notes. Check scale against a 209 mm edge.
 
-## Mark the broad faces
+## Cut sheet and drilling map
 
 All positions are local to each cut board. Mark from the same datum on both edges.
 

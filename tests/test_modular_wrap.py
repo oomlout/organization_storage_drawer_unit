@@ -1,5 +1,8 @@
 """Named plywood cabinets share the manufacturing plan used in the web UI."""
 import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from shutil import copyfile
 from unittest.mock import patch
 from modular_layout import DEFAULTS, definition
 from working_oomp_populate import selected_options
@@ -8,6 +11,42 @@ from webserver.routes.wrap_planner import preview
 
 
 class WorkshopTests(unittest.TestCase):
+    def test_workshop_publication(self):
+        from presentation.wrap_book import check_publication
+        from presentation.catalogue import WORKSHOP_FILES
+        from working_oomp_populate import record_id
+        kit,=selected_options("wrap-workshop_214")
+        root=Path(__file__).resolve().parents[1]
+        base=root/"parts"/record_id(kit)
+        with TemporaryDirectory() as tmp:
+            folder=Path(tmp)/"parts"/base.name
+            folder.mkdir(parents=True)
+            landing=Path(tmp)/"README.md"
+            copyfile(root/"README.md",landing)
+            for name in (*WORKSHOP_FILES,"README.md","drilling.csv","cuts.svg","cuts.dxf"):
+                copyfile(base/name,folder/name)
+            check_publication(folder,kit["plan"])
+            for name in ("cut-sheet.pdf","cut-list.pdf","cuts.csv","assembly.pdf"):
+                (folder/name).unlink()
+                with self.assertRaisesRegex(ValueError,"Missing workshop file"):
+                    check_publication(folder,kit["plan"])
+                copyfile(base/name,folder/name)
+            csv=folder/"cuts.csv"
+            csv.write_text(csv.read_text().replace("593.0","599.0"))
+            with self.assertRaisesRegex(ValueError,"Cut list differs"):
+                check_publication(folder,kit["plan"])
+            copyfile(base/"cuts.csv",csv)
+            copyfile(base/"print-list.pdf",folder/"assembly.pdf")
+            with self.assertRaisesRegex(ValueError,"assembly guide"):
+                check_publication(folder,kit["plan"])
+            copyfile(base/"assembly.pdf",folder/"assembly.pdf")
+            for readme in (landing,folder/"README.md"):
+                original=readme.read_text(encoding="utf8")
+                readme.write_text(original.replace("assembly.pdf","wrong.pdf"),encoding="utf8")
+                with self.assertRaisesRegex(ValueError,"assembly.pdf link"):
+                    check_publication(folder,kit["plan"])
+                readme.write_text(original,encoding="utf8")
+
     def test_workshop_plan(self):
         kit, = selected_options("wrap-workshop_214")
         p=kit["plan"]

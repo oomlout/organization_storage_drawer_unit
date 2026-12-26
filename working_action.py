@@ -2,15 +2,18 @@
 import json
 from pathlib import Path
 from working_oomp_populate import get_current_options,selected_options,record_id
-from presentation.catalogue import write_index
+from presentation.catalogue import write_index,workshop_links
 
 
 def main(**kwargs):
     part=kwargs.get("part")
     root=Path.cwd()
+    cabinets=[]
     for record in selected_options(part):
         folder=root/"parts"/record_id(record)
         if not (folder/"validation.json").is_file():
+            if record["part_role"]=="modular_wrap":
+                raise ValueError(f'Build {record["variant"]} before publishing its guide.')
             continue
         def data(name):
             return json.loads((folder/name).read_text(encoding="utf8"))
@@ -18,7 +21,9 @@ def main(**kwargs):
             from presentation.wrap_book import publish
             if kwargs.get("recheck"):
                 from drawer_components.modular_wrap import verify_published
+                from working_svg import drawings
                 verify_published(folder,record)
+                drawings(folder,record["plan"])
             for key,source in record["catalog"].items():
                 if key=="panel" or key.startswith("edge_"):
                     stack=(root/"parts"/source/"3dpr_layered.scad").read_text(encoding="utf8")
@@ -30,13 +35,16 @@ def main(**kwargs):
             if not report["meshes"] or data("assembly.json")["settings"]!=p["settings"]:
                 raise ValueError("Rebuild the named setup before refreshing its guide.")
             publish(folder,record,jobs,report)
+            cabinets.append(record)
             s=p["settings"]
             lines=[f'# {s["name"]} · Systempak {s["bin"]}',"",
+                   workshop_links(),"",
+                   "The guide includes the plywood cut list on page 4, the drilling map on page 5 and corner joints on page 6.","",
                    f'{s["columns"]} × {s["rows"]} open drawers per face. {p["count"]} pots across both sides. The 12 mm plywood wrap measures {p["width"]:g} × {p["height"]:g} × 209 mm before fittings.',"",
                    "![Assembled cabinet](studio.jpg)","",
                    f'The top and bottom run the full width. Fit the sides between them. Trim both tabs flush on the {p["trim"]["panels"]} top-row panels across both faces. Leave all lower tabs intact. [Trimmed reference](cad/installed_top.stl)',"",
-                   "[Assembly booklet](assembly.pdf) · [Contact sheet](contact-sheet.jpg) · [Booklet preview](booklet-pages.jpg) · [Step-by-step text](assembly-instructions.md) · [Print list](print-list.pdf)","",
-                   "[Cut sheet](cut-sheet.pdf) · [DXF](cuts.dxf) · [Cut map](cuts.svg) · [Cut list](cuts.csv) · [Drill positions](drilling.csv)","",
+                   "[Contact sheet](contact-sheet.jpg) · [Booklet preview](booklet-pages.jpg) · [Step-by-step text](assembly-instructions.md)","",
+                   "[DXF](cuts.dxf) · [Cut map](cuts.svg) · [Drill positions](drilling.csv)","",
                    "[Assembly](assembly.scad) · [Blender scene](assembly.blend) · [Elevation](assembly.svg) · [All placements](assembly.json) · [Fit checks](validation.json)","",
                    "## Print schedule","",
                    "Open the 3MF as a project. Check that slot 2 is teal PLA and 4 is black PETG. Slots 1 and 3 carry black and yellow hardware. Keep the relaxed snap beam for printing.","",
@@ -62,3 +70,6 @@ def main(**kwargs):
         (folder/"README_AI.md").write_text("\n".join(notes)+"\n",encoding="utf8")
     published=[r for r in get_current_options() if (root/"parts"/record_id(r)/"README.md").is_file()]
     write_index(root,published)
+    for record in cabinets:
+        from presentation.wrap_book import check_publication
+        check_publication(root/"parts"/record_id(record),record["plan"])

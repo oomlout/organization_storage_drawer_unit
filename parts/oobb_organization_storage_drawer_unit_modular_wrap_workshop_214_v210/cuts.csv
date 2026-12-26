@@ -1,5 +1,5 @@
-board,qty,length_mm,depth_mm,thickness_mm
-top,1,593.0,209.0,12
-right,1,644.0,209.0,12
-bottom,1,593.0,209.0,12
-left,1,644.0,209.0,12
+board,qty,length_mm,depth_mm,thickness_mm,material
+top,1,593.0,209.0,12,plywood
+right,1,644.0,209.0,12,plywood
+bottom,1,593.0,209.0,12,plywood
+left,1,644.0,209.0,12,plywood
