@@ -1,6 +1,8 @@
 # Workshop 214 · Systempak 214
 
-[Assembly guide (PDF)](assembly.pdf) · [Cut sheet (PDF)](cut-sheet.pdf) · [Cut list (PDF)](cut-list.pdf) · [Cut list (CSV)](cuts.csv) · [Print list (PDF)](print-list.pdf)
+[Offline assembly guide (HTML)](assembly.html) · [Full assembly guide (PDF)](assembly.pdf) · [Cut sheet (PDF)](cut-sheet.pdf) · [Cut list (PDF)](cut-list.pdf) · [Cut list (CSV)](cuts.csv) · [Print list (PDF)](print-list.pdf)
+
+Download the HTML file and open it locally. Choose **Full PDF** to save all 12 pages, or **Workshop files** for the cut sheets, patterns and lists. Everything in the viewer works offline.
 
 The guide includes the plywood cut list on page 4, the drilling map on page 5 and corner joints on page 6.
 

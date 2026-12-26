@@ -2,7 +2,7 @@
 const el = id => document.getElementById(id);
 const {defaults, designs} = JSON.parse(el('data').textContent);
 const views = {studio:'studio.jpg', exploded:'exploded.jpg', cuts:'cuts.svg'};
-const primary = {'assembly.pdf':'Assembly guide (PDF)','cut-list.pdf':'Cut list (PDF)','cuts.csv':'Cut list (CSV)','contact-sheet.jpg':'Contact sheet',
+const primary = {'assembly.html':'Download offline guide (HTML)','assembly.pdf':'Full assembly guide (PDF)','cut-list.pdf':'Cut list (PDF)','cuts.csv':'Cut list (CSV)','contact-sheet.jpg':'Contact sheet',
   'cut-sheet.pdf':'Cut sheet','cuts.dxf':'DXF','drilling.csv':'Drill map',
   'print-list.pdf':'Print list','assembly.blend':'Blender scene','booklet-pages.jpg':'Booklet preview'};
 const api = '/planner/modular/';

@@ -11,6 +11,9 @@ parts/**/*.3mf binary
 parts/**/*.stl -text
 parts/**/*.blend binary
 parts/**/*.dxf -text
+parts/**/assembly.html -text -diff
+parts/**/cuts.csv -text
+parts/**/drilling.csv -text
 source_file/**/*.stl -text
 
 # These snapshots include mixed line endings and file-level checksums.

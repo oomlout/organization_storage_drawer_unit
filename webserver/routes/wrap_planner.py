@@ -16,10 +16,10 @@ PUBLIC={".pdf",".jpg",".svg",".dxf",".csv",".blend",".json",".scad",".stl",".3mf
 
 def files(root,key):
     folder=root/"parts"/key
-    if not (folder/"assembly.pdf").is_file():
+    if not all((folder/name).is_file() for name in ("assembly.pdf","assembly.html")):
         return []
     return sorted(p.relative_to(folder).as_posix() for p in folder.rglob("*")
-                  if p.is_file() and p.suffix in PUBLIC and not p.is_symlink())
+                  if p.is_file() and (p.suffix in PUBLIC or p==folder/"assembly.html") and not p.is_symlink())
 
 
 def designs(root):
@@ -104,7 +104,7 @@ def register(bp,root,lock):
                             log.append(line)
                             if line.startswith(("Building","Verified","Rendering","Publishing")):
                                 states[key]=dict(state="building",message=line.split("{")[0][:100])
-                    if proc.returncode or not (ROOT/"parts"/key/"assembly.pdf").exists():
+                    if proc.returncode or not files(ROOT,key):
                         raise RuntimeError("".join(log)[-600:])
                     states[key]=dict(state="ready")
                 except Exception as exc:

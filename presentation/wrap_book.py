@@ -289,6 +289,8 @@ def publish(folder,record,jobs,report):
              ("Manufacturing files","Use the 3MF files on page 3. The installed_snap model shows the arms spread by the plug. Print the relaxed snap_beam. The pot is illustrative."),
              ("Sources and limits","AI-assisted OOBB design. Shelf corner models come from the shelf unit v5 library. Pot taper and material behaviour need a real trial. Clearances are CAD checks. No load or durability test has been performed.")],469,98)
     pages=b.save()
+    from presentation.wrap_viewer import publish_viewer
+    publish_viewer(folder,p)
     (folder/"printing.txt").write_text("\n".join(b.notes).replace("**",""),encoding="utf8")
     (folder/"assembly-instructions.md").write_text("\n".join(b.notes),encoding="utf8")
     return pages
@@ -327,3 +329,5 @@ def check_publication(folder,plan):
         label=f"{side.upper()} / {length:g} × {depth:g} × {stock:g}"
         if row not in guide[3] or label not in guide[4]:
             raise ValueError(f"Missing or stale PDF dimensions for {side}")
+    from presentation.wrap_viewer import check_viewer
+    check_viewer(folder)

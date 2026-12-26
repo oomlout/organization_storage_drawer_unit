@@ -26,7 +26,7 @@ class WorkshopTests(unittest.TestCase):
             for name in (*WORKSHOP_FILES,"README.md","drilling.csv","cuts.svg","cuts.dxf"):
                 copyfile(base/name,folder/name)
             check_publication(folder,kit["plan"])
-            for name in ("cut-sheet.pdf","cut-list.pdf","cuts.csv","assembly.pdf"):
+            for name in ("cut-sheet.pdf","cut-list.pdf","cuts.csv","assembly.pdf","assembly.html"):
                 (folder/name).unlink()
                 with self.assertRaisesRegex(ValueError,"Missing workshop file"):
                     check_publication(folder,kit["plan"])
@@ -40,6 +40,18 @@ class WorkshopTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError,"assembly guide"):
                 check_publication(folder,kit["plan"])
             copyfile(base/"assembly.pdf",folder/"assembly.pdf")
+            viewer=folder/"assembly.html"
+            original=viewer.read_text(encoding="utf8")
+            viewer.write_text(original.replace('download="assembly.pdf"','download="other.pdf"'),encoding="utf8")
+            with self.assertRaisesRegex(ValueError,"offline attachment assembly.pdf"):
+                check_publication(folder,kit["plan"])
+            viewer.write_text(original.replace('id="page-05"','id="page-06"'),encoding="utf8")
+            with self.assertRaisesRegex(ValueError,"HTML differs from PDF page 5"):
+                check_publication(folder,kit["plan"])
+            viewer.write_text(original.replace('src="data:', 'src="https://example.org/',1),encoding="utf8")
+            with self.assertRaisesRegex(ValueError,"external resource"):
+                check_publication(folder,kit["plan"])
+            copyfile(base/"assembly.html",viewer)
             for readme in (landing,folder/"README.md"):
                 original=readme.read_text(encoding="utf8")
                 readme.write_text(original.replace("assembly.pdf","wrong.pdf"),encoding="utf8")
@@ -99,6 +111,14 @@ class WorkshopTests(unittest.TestCase):
 
     def test_workshop_routes(self):
         with app.test_client() as client:
+            key=definition(DEFAULTS)[0]
+            listing=client.get("/planner/modular/status/"+key).json["files"]
+            for file in ("assembly.html","assembly.pdf"):
+                self.assertIn(file,listing)
+                with client.get(f"/planner/modular/files/{key}/{file}") as response:
+                    self.assertEqual(response.status_code,200)
+                    if file.endswith(".html"):
+                        self.assertIn("attachment",response.headers["Content-Disposition"])
             self.assertIn(b'Layered modules',client.get("/planner/").data)
             self.assertEqual(client.get("/").location,"/planner/")
             self.assertEqual(client.get("/planner/modular/files/unknown/assembly.pdf").status_code,404)

@@ -8,7 +8,9 @@ Run `python webserver/app.py` and open [Layered modules](http://127.0.0.1:5703/p
 
 ## Assembly guides and cut sheets
 
-**[Workshop 214](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/README.md)** · [Assembly guide (PDF)](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/assembly.pdf) · [Cut sheet (PDF)](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/cut-sheet.pdf) · [Cut list (PDF)](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/cut-list.pdf) · [Cut list (CSV)](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/cuts.csv) · [Print list (PDF)](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/print-list.pdf)
+Download the HTML file and open it in a browser. It includes the complete PDF, print list, cutting patterns and drilling coordinates for offline use.
+
+**[Workshop 214](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/README.md)** · [Offline assembly guide (HTML)](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/assembly.html) · [Full assembly guide (PDF)](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/assembly.pdf) · [Cut sheet (PDF)](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/cut-sheet.pdf) · [Cut list (PDF)](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/cut-list.pdf) · [Cut list (CSV)](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/cuts.csv) · [Print list (PDF)](parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/print-list.pdf)
 
 ## Workshop 214 · Systempak 214
 

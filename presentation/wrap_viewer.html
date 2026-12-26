@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>$title · Assembly guide</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#142f39;--teal:#007c80;--pale:#e2efed;--line:#d9e4e4}
+body{margin:0;color:var(--ink);background:#e6eeed;font:15px/1.4 "Segoe UI",Arial,sans-serif}
+header,footer,.tools,.title{display:flex;align-items:center;gap:10px}
+header{background:var(--ink);color:white;min-height:68px;padding:10px 22px}
+.title{min-width:0;flex:1}
+h1{font-size:19px;line-height:1.1;margin:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.brand,.kicker{font:700 12px/1.5 Consolas,monospace;letter-spacing:1.2px}
+.brand{color:#7ce2d6;border-right:1px solid #557177;padding-right:15px;margin-right:6px}
+a,button{font:inherit;font-weight:600;color:inherit;text-decoration:none;cursor:pointer;border:none}
+button,header a{display:inline-flex;align-items:center;justify-content:center;min-height:38px;border-radius:7px;padding:7px 13px;background:white;color:var(--ink)}
+header a{background:#a8f1e8}
+header button{background:#294954;color:#fff}
+button:hover:not(:disabled),a:hover{background:#c7e9e5;color:var(--ink)}
+button:disabled{opacity:.38;cursor:default}
+:focus-visible{outline:3px solid #dba314;outline-offset:1px}
+aside{background:white;padding:22px 14px;overflow:auto}
+.kicker{color:var(--teal);margin:0 10px 14px}
+nav a,details a{display:flex;align-items:center;padding:10px 11px;gap:13px;border-radius:6px;font-size:14px;font-weight:500}
+nav b{font:13px Consolas,monospace;color:var(--teal)}
+nav a[aria-current]{background:var(--pale);font-weight:700;color:#005e61}
+details{border-top:1px solid var(--line);margin-top:18px;padding:14px 6px}
+summary{cursor:pointer;font-weight:650;padding:6px}
+details a{color:var(--teal);padding:8px}
+main{overflow:auto;padding:18px;overscroll-behavior:contain}
+section{margin:0 auto 18px;background:white;box-shadow:0 3px 16px #19364020;width:min(100%,800px)}
+section img{width:100%;display:block}
+.transcript{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:pre-wrap}
+footer,.tools,.menu,#print{display:none}
+.ready{height:100dvh;display:grid;grid-template-columns:265px minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto}
+.ready header{grid-column:1/-1}
+.ready aside{grid-row:2/4;border-right:1px solid var(--line)}
+.ready main{grid-column:2;grid-row:2;container-type:size}
+.ready section{margin:0 auto;width:min(100%,70.7cqh)}
+.ready .active{display:block}
+.ready section:not(.active){display:none}
+.ready .tools,.ready footer{display:flex}
+.ready #print{display:inline-flex}
+footer{background:#fff;min-height:60px;padding:8px 14px;border-top:1px solid var(--line);justify-content:space-between}
+footer button{border:1px solid #c8d7d7;font-size:14px}
+#next{background:var(--teal);color:white;border-color:var(--teal)}
+#status{font:14px Consolas,monospace;white-space:nowrap}
+.tools{gap:5px}
+.tools button{min-width:38px;padding:6px 10px}
+.reading .active img{display:none}
+.reading .active .transcript{position:static;width:auto;height:auto;clip-path:none;padding:24px;font:17px/1.65 "Segoe UI",sans-serif}
+.ready.reading section{width:min(720px,100%)!important}
+@media(max-width:800px){
+  .ready{grid-template-columns:minmax(0,1fr);position:relative}
+  header{padding:8px;gap:6px;min-height:56px}
+  header a,header button{font-size:13px;padding:6px 10px}
+  .brand,.ready #print{display:none}
+  h1{font-size:16px}
+  .ready .menu{display:inline-flex}
+  .ready aside{display:none;position:absolute;left:0;top:0;bottom:0;z-index:2;width:min(90vw,315px);box-shadow:6px 0 20px #14313922}
+  .ready.open aside{display:block}
+  .ready main{grid-column:1;padding:8px}
+  footer{padding:6px;gap:3px;min-height:52px}
+  footer button,.tools button{padding:5px 7px;min-width:32px;font-size:13px}
+  .tools{gap:3px}
+  #status{font-size:12px}
+}
+@page{size:A4 portrait;margin:0}
+@media print{
+  body.ready,body,main,.ready main{display:block;background:white;height:auto;overflow:visible;padding:0;margin:0;container-type:normal}
+  header,aside,footer,.ready aside,.ready.open aside,.ready footer,.transcript{display:none!important}
+  main section,.ready main section,.ready.reading main section{display:block!important;width:210mm!important;height:296.9mm;break-after:page;box-shadow:none;margin:0}
+  section:last-child{break-after:auto!important}
+  section img{display:block!important;width:100%;height:100%}
+}
+</style>
+</head>
+<body>
+<header>
+  <button class="menu" aria-expanded="false" aria-controls="index">Pages</button>
+  <div class="title"><span class="brand">OOBB / V210</span><h1>$title</h1></div>
+  <button id="print">Print all</button>
+  $pdf
+</header>
+<aside id="index">
+  <div class="kicker">SYSTEMPAK $sku · ASSEMBLY</div>
+  <nav aria-label="Contents">$contents</nav>
+  <details><summary>Workshop files</summary>$files</details>
+</aside>
+<main aria-label="Assembly guide" tabindex="0">$pages</main>
+<footer>
+  <button id="prev" aria-label="Previous page">← Prev</button>
+  <span id="status" role="status"></span>
+  <div class="tools">
+    <button id="less" aria-label="Zoom out">−</button>
+    <button id="fit" aria-label="Fit page">Fit</button>
+    <button id="more" aria-label="Zoom in">+</button>
+    <button id="read" aria-pressed="false">Text</button>
+  </div>
+  <button id="next" aria-label="Next page">Next →</button>
+</footer>
+<script>
+'use strict';
+const select=s=>document.querySelector(s);
+const body=document.body,main=select('main'),menu=select('.menu');
+const pages=Array.from(main.children),links=Array.from(document.querySelectorAll('nav a'));
+let current=0,zoom=1;
+function resize(value){
+  zoom=Math.min(5,Math.max(1,value));
+  pages[current].style.width=zoom===1?'':'min('+(zoom*100)+'%, '+(zoom*70.7)+'cqh)';
+  select('#less').disabled=zoom===1;
+  select('#more').disabled=zoom===5;
+}
+function toggleMenu(open){
+  body.classList.toggle('open',open);
+  menu.setAttribute('aria-expanded',String(open));
+}
+function show(index){
+  current=Math.max(0,Math.min(pages.length-1,index));
+  pages.forEach((p,i)=>{
+    p.classList.toggle('active',i===current);
+    if(i===current) links[i].setAttribute('aria-current','page');
+    else links[i].removeAttribute('aria-current');
+  });
+  select('#prev').disabled=current===0;
+  select('#next').disabled=current===pages.length-1;
+  select('#status').textContent=(current+1)+' / '+pages.length;
+  toggleMenu(false);
+  resize(zoom);
+  main.scrollTo(0,0);
+  links[current].scrollIntoView({block:'nearest'});
+}
+function go(i){if(pages[i])location.hash=pages[i].id}
+function navigate(){show(pages.findIndex(p=>'#'+p.id===location.hash))}
+links.forEach(link=>link.onclick=()=>toggleMenu(false));
+menu.onclick=()=>toggleMenu(!body.classList.contains('open'));
+select('#print').onclick=()=>window.print();
+select('#read').onclick=e=>{
+  const reading=body.classList.toggle('reading');
+  e.currentTarget.setAttribute('aria-pressed',String(reading));
+  e.currentTarget.textContent=reading?'Page':'Text';
+  for(const id of ['#less','#fit','#more'])select(id).style.display=reading?'none':'';
+  main.scrollTo(0,0);
+};
+select('#fit').onclick=()=>resize(1);
+select('#more').onclick=()=>resize(zoom+.5);
+select('#less').onclick=()=>resize(zoom-.5);
+select('#prev').onclick=()=>go(current-1);
+select('#next').onclick=()=>go(current+1);
+document.addEventListener('keydown',event=>{
+  if(event.ctrlKey||event.altKey||event.metaKey)return;
+  const keys={ArrowLeft:current-1,ArrowRight:current+1,Home:0,End:pages.length-1};
+  if(event.key in keys){event.preventDefault();go(keys[event.key])}
+  if(event.key==='Escape')toggleMenu(false);
+});
+let touch;
+main.addEventListener('touchstart',e=>{touch=e.touches.length===1?e.touches[0]:null},{passive:true});
+main.addEventListener('touchend',e=>{
+  if(!touch||zoom>1||body.classList.contains('reading'))return;
+  const dx=e.changedTouches[0].clientX-touch.clientX,dy=e.changedTouches[0].clientY-touch.clientY;
+  if(Math.abs(dx)>55&&Math.abs(dx)>1.5*Math.abs(dy))go(current+(dx<0?1:-1));
+},{passive:true});
+window.addEventListener('hashchange',navigate);
+body.classList.add('ready');
+navigate();
+</script>
+</body>
+</html>

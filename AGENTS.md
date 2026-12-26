@@ -15,3 +15,5 @@ Keep former version code, releases, tests, prior generated parts and original de
 Publish individual files in their part folders. Keep ZIP archives out of generation and Git.
 
 For every named cabinet, build the assembly guide PDF, printable plywood cut sheet, cut list PDF and CSV, drilling map, full-size patterns and print list from the current plan during make-all. Include the cut list and drawings inside the guide before assembly. Link each download above the main image in the root and kit READMEs. Check the documents, dimensions, quantities and links on a clean build and on a selected-part refresh. Missing or stale workshop files must fail publication.
+
+Generate a single offline `assembly.html` beside the complete `assembly.pdf`. Embed every page, the exact downloadable PDF and the cut and print documents. Keep page navigation, zoom and printing functional without a network connection. Verify page parity, attachments and direct links from the root README, kit README and planner.

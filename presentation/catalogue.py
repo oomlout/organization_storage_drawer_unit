@@ -4,7 +4,8 @@ from presentation.staggered import index
 
 
 WORKSHOP_FILES = {
-    "assembly.pdf": "Assembly guide (PDF)",
+    "assembly.html": "Offline assembly guide (HTML)",
+    "assembly.pdf": "Full assembly guide (PDF)",
     "cut-sheet.pdf": "Cut sheet (PDF)",
     "cut-list.pdf": "Cut list (PDF)",
     "cuts.csv": "Cut list (CSV)",
@@ -24,7 +25,8 @@ def write_index(root, records):
            "", "[Planning and dimensions](ARRAY_PLANNER.md) · [Build and print](BUILD.md) · [Source map](README_AI.md) · [Archive](history/README.md)", ""]
     units.sort(key=lambda item:item["variant"]!="wrap-workshop_214")
     if units:
-        lines.extend(["## Assembly guides and cut sheets", ""])
+        lines.extend(["## Assembly guides and cut sheets", "",
+                      "Download the HTML file and open it in a browser. It includes the complete PDF, print list, cutting patterns and drilling coordinates for offline use.", ""])
         for r in units:
             base="parts/"+record_id(r)+"/"
             lines.extend([f'**[{r["product_name"]}]({base}README.md)** · '+workshop_links(base),""])

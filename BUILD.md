@@ -37,12 +37,14 @@ Run commands in this project. Full generation uses OpenSCAD, Blender and Bambu S
 | `python action_make_all.py --part wrap-hardware` | Screw beam, four mounts and two shelf corners |
 | `python action_make_all.py --part v210-6mm` | Printed module family with nominal beam |
 | `python action_make_all.py --part laser-arrays` | Saved laser designs |
-| `python action_make_all.py --docs-only` | Guides and PDFs from published outputs |
+| `python action_make_all.py --docs-only` | Offline HTML, full PDF, cutting files and guides from published outputs |
 | `python -m unittest discover -s tests` | Geometry, population, planner and kit regressions |
 
 Use a fresh output folder with `--output-dir` for trial builds. Use `--no-stl` only in a separate folder for editable CAD previews. Rebuild the complete catalogue after changing shared dimensions. Population reads the checked-in source definitions before OOMP materialises each full ID. SCAD then manufactures the parts, checks geometry and generates print projects. The publication stage makes the illustrated guides and index.
 
 ## Prepare a print
+
+For offline use, download `assembly.html` and open it in a browser. The page menu, arrow keys and swipe gestures move between pages. Use **Full PDF** to save the complete booklet and **Workshop files** to save individual cut and print documents. The Bambu projects and CAD models remain separate downloads.
 
 1. Open the cabinet's `print-list.pdf`. Each file in `print/` is a Bambu project. Run each plate the stated number of times. The final shorter stack accounts for the remainder.
 2. Map slot 1 to black for beams and plugs, slot 2 to teal PLA, slot 3 to yellow for the brackets and slot 4 to black PETG. Verify the actual AMS tray mapping at the printer. Check materials and profiles on one small stack first.
