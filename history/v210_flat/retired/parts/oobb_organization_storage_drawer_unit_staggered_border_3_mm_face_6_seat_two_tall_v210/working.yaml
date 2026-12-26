@@ -1,0 +1,310 @@
+angle: 0
+bip_39_2_word_array:
+- aware
+- elephant
+bip_39_2_word_no_space: awareelephant
+bip_39_2_word_space: aware elephant
+bip_39_2_word_underscore: aware_elephant
+bip_39_3_word_array:
+- aware
+- elephant
+- liar
+bip_39_3_word_no_space: awareelephantliar
+bip_39_3_word_space: aware elephant liar
+bip_39_3_word_underscore: aware_elephant_liar
+bip_39_4_word_array:
+- aware
+- elephant
+- liar
+- fruit
+bip_39_4_word_no_space: awareelephantliarfruit
+bip_39_4_word_space: aware elephant liar fruit
+bip_39_4_word_underscore: aware_elephant_liar_fruit
+bip_39_full_array:
+- aware
+- elephant
+- liar
+- fruit
+- lucky
+- gym
+- globe
+- enhance
+- account
+- rally
+- unfold
+- bridge
+bip_39_full_no_space: awareelephantliarfruitluckygymglobeenhanceaccountrallyunfoldbridge
+bip_39_full_space: aware elephant liar fruit lucky gym globe enhance account rally
+    unfold bridge
+bip_39_full_underscore: aware_elephant_liar_fruit_lucky_gym_globe_enhance_account_rally_unfold_bridge
+directory: parts/oobb_organization_storage_drawer_unit_staggered_border_3_mm_face_6_seat_two_tall_v210
+id: oobb_organization_storage_drawer_unit_staggered_border_3_mm_face_6_seat_two_tall_v210
+id_no_class: oobb_organization_storage_drawer_unit_staggered_border_3_mm_face_6_seat_two_tall_v210
+id_no_size: oobb_organization_storage_drawer_unit_staggered_border_3_mm_face_6_seat_two_tall_v210
+id_no_type: oobb_organization_storage_drawer_unit_staggered_border_3_mm_face_6_seat_two_tall_v210
+kind: border
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_organization_storage_drawer_unit_staggered_border_3_mm_face_6_seat_two_tall_v210
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_organization_storage_drawer_unit_staggered_border_3_mm_face_6_seat_two_tall_v210
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_organization_storage_drawer_unit_staggered_border_3_mm_face_6_seat_two_tall_v210
+md5: 1048fa032ee84ad018d25401962bb48d
+md5_10: 1048fa032e
+md5_10_upper: 1048FA032E
+md5_5: 1048f
+md5_5_upper: 1048F
+md5_6: 1048fa
+md5_6_alpha: mvi2zo
+md5_6_alpha_legacy: mvi2
+md5_6_alpha_upper: MVI2ZO
+md5_6_upper: 1048FA
+module:
+    bed_margin: 4
+    body_width_209: 75.4
+    column_gap: 3.0
+    copies: 5
+    cover: 13.4
+    cy: 23.0
+    face:
+        bed_exclusion:
+        - 18.0
+        - 28.0
+        bed_height: 256.0
+        bed_margin: 2.0
+        bed_width: 256.0
+        catch_tab_height: 2.5
+        catch_tab_width: 56.0
+        container_clearance: 1.5
+        corner_hole_inset: 5.0
+        corner_hole_size: m3
+        depth_clearance: 1.5
+        depth_lip: 12.0
+        drawer_border_edge: 10.5
+        floor_support_projection: 12.0
+        floor_support_tab_width: 15.0
+        floor_support_thickness: 2.0
+        floor_support_tip_chamfer: 0.75
+        inset_lip: 5.5
+        lip_cutout_radius: 1.0
+        middle_stop_thickness: 3.0
+        middle_stop_width: 19.0
+        opening_height_extra: 1.0
+        outer_mount_offset: 0.9
+        outer_radius: 2.4
+        row_spacing_extra: 1.0
+        thickness_wall: 3.0
+    floor_clearance: 0.55
+    hole: 5.6
+    key_depth: 7.5
+    key_head: 8.0
+    key_neck: 4.6
+    key_shoulder: 2.5
+    lap_depth: 1.5
+    lip_clearance: 0.2
+    pad_width: 13.4
+    panel: 3.0
+    plug_step: 0.1
+    plug_steps: 5
+    row: 35.5
+    sample_pitch: 18.0
+    seam: 0.2
+    shift: 1.5
+    span: 203.0
+    spine_inset: 0.4
+    top: 3.0
+name: Oobb Organization Storage Drawer Unit Staggered Border 3 Mm Face 6 Seat Two
+    Tall V210
+name_no_class: Oobb Organization Storage Drawer Unit Staggered Border 3 Mm Face 6
+    Seat Two Tall V210
+name_no_size: Oobb Organization Storage Drawer Unit Staggered Border 3 Mm Face 6 Seat
+    Two Tall V210
+name_no_type: Oobb Organization Storage Drawer Unit Staggered Border 3 Mm Face 6 Seat
+    Two Tall V210
+oobb_details:
+    angle: 0
+    kind: border
+    module:
+        bed_margin: 4
+        body_width_209: 75.4
+        column_gap: 3.0
+        copies: 5
+        cover: 13.4
+        cy: 23.0
+        face:
+            bed_exclusion:
+            - 18.0
+            - 28.0
+            bed_height: 256.0
+            bed_margin: 2.0
+            bed_width: 256.0
+            catch_tab_height: 2.5
+            catch_tab_width: 56.0
+            container_clearance: 1.5
+            corner_hole_inset: 5.0
+            corner_hole_size: m3
+            depth_clearance: 1.5
+            depth_lip: 12.0
+            drawer_border_edge: 10.5
+            floor_support_projection: 12.0
+            floor_support_tab_width: 15.0
+            floor_support_thickness: 2.0
+            floor_support_tip_chamfer: 0.75
+            inset_lip: 5.5
+            lip_cutout_radius: 1.0
+            middle_stop_thickness: 3.0
+            middle_stop_width: 19.0
+            opening_height_extra: 1.0
+            outer_mount_offset: 0.9
+            outer_radius: 2.4
+            row_spacing_extra: 1.0
+            thickness_wall: 3.0
+        floor_clearance: 0.55
+        hole: 5.6
+        key_depth: 7.5
+        key_head: 8.0
+        key_neck: 4.6
+        key_shoulder: 2.5
+        lap_depth: 1.5
+        lip_clearance: 0.2
+        pad_width: 13.4
+        panel: 3.0
+        plug_step: 0.1
+        plug_steps: 5
+        row: 35.5
+        sample_pitch: 18.0
+        seam: 0.2
+        shift: 1.5
+        span: 203.0
+        spine_inset: 0.4
+        top: 3.0
+    part_role: staggered
+    product_name: 6-seat border, two tall (3 mm face)
+    seats: 6
+    style: ai_version_210
+    taxonomy_1: oobb
+    taxonomy_2: organization
+    taxonomy_3: storage
+    taxonomy_4: drawer_unit
+    taxonomy_5: staggered_border
+    taxonomy_6: 3_mm_face_6_seat_two_tall
+    taxonomy_7: v210
+    variant: v210-3mm-border-two_tall
+    version: 210
+oomp_key: oomp_oobb_organization_storage_drawer_unit_staggered_border_3_mm_face_6_seat_two_tall_v210
+part_role: staggered
+product_name: 6-seat border, two tall (3 mm face)
+seats: 6
+style: ai_version_210
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: organization
+taxonomy_2_capital: Organization
+taxonomy_2_first_letter: o
+taxonomy_2_first_letter_upper: O
+taxonomy_2_length_1: o
+taxonomy_2_length_2: or
+taxonomy_2_length_3: org
+taxonomy_2_length_4: orga
+taxonomy_2_length_5: organ
+taxonomy_2_upper: ORGANIZATION
+taxonomy_2_upper_length_1: O
+taxonomy_2_upper_length_2: OR
+taxonomy_2_upper_length_3: ORG
+taxonomy_2_upper_length_4: ORGA
+taxonomy_2_upper_length_5: ORGAN
+taxonomy_3: storage
+taxonomy_3_capital: Storage
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: st
+taxonomy_3_length_3: sto
+taxonomy_3_length_4: stor
+taxonomy_3_length_5: stora
+taxonomy_3_upper: STORAGE
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: ST
+taxonomy_3_upper_length_3: STO
+taxonomy_3_upper_length_4: STOR
+taxonomy_3_upper_length_5: STORA
+taxonomy_4: drawer_unit
+taxonomy_4_capital: Drawer Unit
+taxonomy_4_first_letter: d
+taxonomy_4_first_letter_upper: D
+taxonomy_4_length_1: d
+taxonomy_4_length_2: dr
+taxonomy_4_length_3: dra
+taxonomy_4_length_4: draw
+taxonomy_4_length_5: drawe
+taxonomy_4_upper: DRAWER_UNIT
+taxonomy_4_upper_length_1: D
+taxonomy_4_upper_length_2: DR
+taxonomy_4_upper_length_3: DRA
+taxonomy_4_upper_length_4: DRAW
+taxonomy_4_upper_length_5: DRAWE
+taxonomy_5: staggered_border
+taxonomy_5_capital: Staggered Border
+taxonomy_5_first_letter: s
+taxonomy_5_first_letter_upper: S
+taxonomy_5_length_1: s
+taxonomy_5_length_2: st
+taxonomy_5_length_3: sta
+taxonomy_5_length_4: stag
+taxonomy_5_length_5: stagg
+taxonomy_5_upper: STAGGERED_BORDER
+taxonomy_5_upper_length_1: S
+taxonomy_5_upper_length_2: ST
+taxonomy_5_upper_length_3: STA
+taxonomy_5_upper_length_4: STAG
+taxonomy_5_upper_length_5: STAGG
+taxonomy_6: 3_mm_face_6_seat_two_tall
+taxonomy_6_capital: 3 mm Face 6 Seat Two Tall
+taxonomy_6_first_letter: '3'
+taxonomy_6_first_letter_upper: '3'
+taxonomy_6_length_1: '3'
+taxonomy_6_length_2: '3_'
+taxonomy_6_length_3: 3_m
+taxonomy_6_length_4: 3_mm
+taxonomy_6_length_5: 3_mm_
+taxonomy_6_upper: 3_MM_FACE_6_SEAT_TWO_TALL
+taxonomy_6_upper_length_1: '3'
+taxonomy_6_upper_length_2: '3_'
+taxonomy_6_upper_length_3: 3_M
+taxonomy_6_upper_length_4: 3_MM
+taxonomy_6_upper_length_5: 3_MM_
+taxonomy_7: v210
+taxonomy_7_capital: V210
+taxonomy_7_first_letter: v
+taxonomy_7_first_letter_upper: V
+taxonomy_7_length_1: v
+taxonomy_7_length_2: v2
+taxonomy_7_length_3: v21
+taxonomy_7_length_4: v210
+taxonomy_7_length_5: v210
+taxonomy_7_upper: V210
+taxonomy_7_upper_length_1: V
+taxonomy_7_upper_length_2: V2
+taxonomy_7_upper_length_3: V21
+taxonomy_7_upper_length_4: V210
+taxonomy_7_upper_length_5: V210
+taxonomy_8: ''
+taxonomy_9: ''
+variant: v210-3mm-border-two_tall
+version: 210

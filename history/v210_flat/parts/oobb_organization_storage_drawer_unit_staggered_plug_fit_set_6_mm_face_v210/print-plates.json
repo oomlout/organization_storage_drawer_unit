@@ -1,0 +1,24 @@
+{
+  "template_sha256": "2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e",
+  "object_count": 11,
+  "plates": [
+    {
+      "plate": 1,
+      "colour": "Teal",
+      "filament_slot": 2,
+      "pieces": {
+        "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_5_mm_2_1_mm_stem_v210": 1,
+        "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_4_mm_2_2_mm_stem_v210": 1,
+        "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_3_mm_2_3_mm_stem_v210": 1,
+        "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_2_mm_2_4_mm_stem_v210": 1,
+        "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_1_mm_2_5_mm_stem_v210": 1,
+        "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_v210": 1,
+        "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_plus_0_1_mm_2_7_mm_stem_v210": 1,
+        "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_plus_0_2_mm_2_8_mm_stem_v210": 1,
+        "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_plus_0_3_mm_2_9_mm_stem_v210": 1,
+        "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_plus_0_4_mm_3_0_mm_stem_v210": 1,
+        "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_plus_0_5_mm_3_1_mm_stem_v210": 1
+      }
+    }
+  ]
+}

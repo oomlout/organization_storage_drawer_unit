@@ -1,0 +1,126 @@
+{
+  "face_mm": 6.0,
+  "beam_span_mm": 197.0,
+  "kind": "fit_set",
+  "column_gap_mm": 3.0,
+  "material_interval_mm": 3.0,
+  "supports": false,
+  "bom": {
+    "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_5_mm_2_1_mm_stem_v210": 1,
+    "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_4_mm_2_2_mm_stem_v210": 1,
+    "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_3_mm_2_3_mm_stem_v210": 1,
+    "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_2_mm_2_4_mm_stem_v210": 1,
+    "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_1_mm_2_5_mm_stem_v210": 1,
+    "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_v210": 1,
+    "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_plus_0_1_mm_2_7_mm_stem_v210": 1,
+    "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_plus_0_2_mm_2_8_mm_stem_v210": 1,
+    "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_plus_0_3_mm_2_9_mm_stem_v210": 1,
+    "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_plus_0_4_mm_3_0_mm_stem_v210": 1,
+    "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_plus_0_5_mm_3_1_mm_stem_v210": 1
+  },
+  "plate_positions_mm": {
+    "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_5_mm_2_1_mm_stem_v210": [
+      31.299999999999997,
+      121.3
+    ],
+    "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_4_mm_2_2_mm_stem_v210": [
+      49.3,
+      121.3
+    ],
+    "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_3_mm_2_3_mm_stem_v210": [
+      67.3,
+      121.3
+    ],
+    "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_2_mm_2_4_mm_stem_v210": [
+      85.3,
+      121.3
+    ],
+    "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_1_mm_2_5_mm_stem_v210": [
+      103.3,
+      121.3
+    ],
+    "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_v210": [
+      121.3,
+      121.3
+    ],
+    "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_plus_0_1_mm_2_7_mm_stem_v210": [
+      139.3,
+      121.3
+    ],
+    "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_plus_0_2_mm_2_8_mm_stem_v210": [
+      157.3,
+      121.3
+    ],
+    "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_plus_0_3_mm_2_9_mm_stem_v210": [
+      175.3,
+      121.3
+    ],
+    "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_plus_0_4_mm_3_0_mm_stem_v210": [
+      193.3,
+      121.3
+    ],
+    "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_plus_0_5_mm_3_1_mm_stem_v210": [
+      211.3,
+      121.3
+    ]
+  },
+  "copies": 5,
+  "samples_left_to_right": [
+    {
+      "delta_mm": -0.5,
+      "id": "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_5_mm_2_1_mm_stem_v210",
+      "stem_mm": 2.1
+    },
+    {
+      "delta_mm": -0.4,
+      "id": "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_4_mm_2_2_mm_stem_v210",
+      "stem_mm": 2.2
+    },
+    {
+      "delta_mm": -0.3,
+      "id": "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_3_mm_2_3_mm_stem_v210",
+      "stem_mm": 2.3
+    },
+    {
+      "delta_mm": -0.2,
+      "id": "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_2_mm_2_4_mm_stem_v210",
+      "stem_mm": 2.4
+    },
+    {
+      "delta_mm": -0.1,
+      "id": "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_1_mm_2_5_mm_stem_v210",
+      "stem_mm": 2.5
+    },
+    {
+      "delta_mm": 0.0,
+      "id": "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_v210",
+      "stem_mm": 2.6
+    },
+    {
+      "delta_mm": 0.1,
+      "id": "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_plus_0_1_mm_2_7_mm_stem_v210",
+      "stem_mm": 2.7
+    },
+    {
+      "delta_mm": 0.2,
+      "id": "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_plus_0_2_mm_2_8_mm_stem_v210",
+      "stem_mm": 2.8
+    },
+    {
+      "delta_mm": 0.3,
+      "id": "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_plus_0_3_mm_2_9_mm_stem_v210",
+      "stem_mm": 2.9
+    },
+    {
+      "delta_mm": 0.4,
+      "id": "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_plus_0_4_mm_3_0_mm_stem_v210",
+      "stem_mm": 3.0
+    },
+    {
+      "delta_mm": 0.5,
+      "id": "oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_plus_0_5_mm_3_1_mm_stem_v210",
+      "stem_mm": 3.1
+    }
+  ],
+  "part_height_mm": 14.6
+}

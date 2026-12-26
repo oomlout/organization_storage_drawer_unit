@@ -1,0 +1,13 @@
+Build nine standard 2x7 frames. Print the full cabinet 3MF once for the correct quantity and handedness of every bracket. Reuse the corner beam screws. See README.md for the plywood drawings, fasteners and assembly order.
+For 3 mm laser-cut faces, use the 3.00 mm wedge on each V9 snap beam end. Print working_caps_laser_3mm.3mf once for both faces (306 caps) or use the front_plug_square_laser_3mm.stl for spares. Skip the printed faces and their standard square caps in the main kit.
+
+Use these parts only for V8 beams made for 6 mm faces. Measure between the flat seats, excluding the hooks or guides. The older beams measure 197 mm. Current 203 mm beams fit the 3 mm faces directly. You can mix the two lengths in one cabinet.
+
+working_beam_adapter_trial.3mf · beam_adapter_6mm_to_3mm.stl · front_plug_6mm_beam.stl · beam-adapter-validation.json
+
+1. Print the trial flat as supplied. It includes two spacers and two caps for one snap beam. Try it on measured 3 mm sheet or a printed face before printing a batch.
+2. Slip a spacer over each end of the old beam with the 11.2 mm side vertical. Seat it against the beam shoulder, inside the cabinet. Push the hooks through the faceplate until both clear the outside surface.
+3. From outside, push the long cap between the arms. The wide edge of the cap follows the wider side of the beam end. Use the 2.60 mm wedge for this 6 mm stack on either printed or laser-cut faces. Skip the short V9 caps on these beams. Check that the hooks hold and the drawer slides freely.
+4. For an older screw beam, preload its nuts and fit the same spacer at each end. Centre the square guide in the spacer. Fit the normal plywood bracket outside with the M3 × 20 screw. No snap cap is needed.
+
+working_beam_adapters_6mm.3mf supplies 306 spacers and 306 caps for all 153 snap beams. The separate working_screw_beam_spacers_6mm.3mf supplies 72 more spacers for 36 older corner beams. For a partial conversion, print only two spacers per old beam and two caps per old snap beam. The 209 mm plywood depth and drilling stay the same.

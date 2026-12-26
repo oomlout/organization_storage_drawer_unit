@@ -1,0 +1,378 @@
+schema: 4
+id: oobb_organization_storage_drawer_unit_laser_array_bench_3_by_7_v9
+taxonomy:
+  taxonomy_1: oobb
+  taxonomy_2: organization
+  taxonomy_3: storage
+  taxonomy_4: drawer_unit
+  taxonomy_5: laser_array
+  taxonomy_6: bench_3_by_7
+  taxonomy_7: v9
+plan:
+  settings:
+    name: Bench 3 by 7
+    bin: '209'
+    columns: 3
+    rows: 7
+    shape: square
+    width: 400.0
+    height: 400.0
+    across: 1.5
+    vertical: 2.5
+    clearance: 0.5
+    corner: 0.5
+  bin_spec:
+    container: packaging_takeaway_container_rectangle_100_ml_capacity_109_mm_width_86_mm_height_29_mm_depth_tamper_evident_systempak_209
+    capacity_ml: 100
+    depth: 109
+    across: 86
+    height: 29
+  bracket:
+    id: oobb_part_organize_shelf_bracket_corner_l_12_mm_stock_m6_long_30_mm_offset_19_mm_depth
+    stock: 12
+    offset: 30
+    radius: 7.6
+    plate: 4
+    grip: 15
+    hole_diameter: 6.6
+    channel_clearance: 0.2
+  boards:
+  - side: Top
+    x: 0
+    y: 0
+    w: 413.0
+    h: 12
+    length: 413.0
+  - side: Right
+    x: 413.0
+    y: 0
+    w: 12
+    h: 413.0
+    length: 413.0
+  - side: Bottom
+    x: 12
+    y: 413.0
+    w: 413.0
+    h: 12
+    length: 413.0
+  - side: Left
+    x: 0
+    y: 12
+    w: 12
+    h: 413.0
+    length: 413.0
+  mounts:
+  - x: 21.6
+    y: 59.9
+    screw: true
+    support: false
+  - x: 110.9
+    y: 59.9
+    screw: false
+    support: false
+  - x: 167.85
+    y: 59.9
+    screw: false
+    support: false
+  - x: 257.15
+    y: 59.9
+    screw: false
+    support: false
+  - x: 314.1
+    y: 59.9
+    screw: false
+    support: false
+  - x: 403.4
+    y: 59.9
+    screw: true
+    support: false
+  - x: 21.6
+    y: 101.4
+    screw: true
+    support: false
+  - x: 110.9
+    y: 101.4
+    screw: false
+    support: false
+  - x: 167.85
+    y: 101.4
+    screw: false
+    support: false
+  - x: 257.15
+    y: 101.4
+    screw: false
+    support: false
+  - x: 314.1
+    y: 101.4
+    screw: false
+    support: false
+  - x: 403.4
+    y: 101.4
+    screw: true
+    support: false
+  - x: 21.6
+    y: 159.075
+    screw: false
+    support: false
+  - x: 110.9
+    y: 159.075
+    screw: false
+    support: false
+  - x: 167.85
+    y: 159.075
+    screw: false
+    support: false
+  - x: 257.15
+    y: 159.075
+    screw: false
+    support: false
+  - x: 314.1
+    y: 159.075
+    screw: false
+    support: false
+  - x: 403.4
+    y: 159.075
+    screw: false
+    support: false
+  - x: 21.6
+    y: 216.75
+    screw: false
+    support: false
+  - x: 110.9
+    y: 216.75
+    screw: false
+    support: false
+  - x: 167.85
+    y: 216.75
+    screw: false
+    support: false
+  - x: 257.15
+    y: 216.75
+    screw: false
+    support: false
+  - x: 314.1
+    y: 216.75
+    screw: false
+    support: false
+  - x: 403.4
+    y: 216.75
+    screw: false
+    support: false
+  - x: 21.6
+    y: 274.425
+    screw: false
+    support: false
+  - x: 110.9
+    y: 274.425
+    screw: false
+    support: false
+  - x: 167.85
+    y: 274.425
+    screw: false
+    support: false
+  - x: 257.15
+    y: 274.425
+    screw: false
+    support: false
+  - x: 314.1
+    y: 274.425
+    screw: false
+    support: false
+  - x: 403.4
+    y: 274.425
+    screw: false
+    support: false
+  - x: 21.6
+    y: 332.1
+    screw: true
+    support: false
+  - x: 110.9
+    y: 332.1
+    screw: false
+    support: false
+  - x: 167.85
+    y: 332.1
+    screw: false
+    support: false
+  - x: 257.15
+    y: 332.1
+    screw: false
+    support: false
+  - x: 314.1
+    y: 332.1
+    screw: false
+    support: false
+  - x: 403.4
+    y: 332.1
+    screw: true
+    support: false
+  - x: 21.6
+    y: 373.6
+    screw: true
+    support: false
+  - x: 110.9
+    y: 373.6
+    screw: false
+    support: false
+  - x: 167.85
+    y: 373.6
+    screw: false
+    support: false
+  - x: 257.15
+    y: 373.6
+    screw: false
+    support: false
+  - x: 314.1
+    y: 373.6
+    screw: false
+    support: false
+  - x: 403.4
+    y: 373.6
+    screw: true
+    support: false
+  - x: 202.9
+    y: 25.6
+    screw: true
+    support: true
+    turn: 90
+  - x: 222.1
+    y: 25.6
+    screw: true
+    support: true
+    turn: 90
+  - x: 202.9
+    y: 402.5
+    screw: true
+    support: true
+    turn: -90
+  - x: 222.1
+    y: 402.5
+    screw: true
+    support: true
+    turn: -90
+  plates:
+  - side: left
+    part: plywood_double_m6
+    holes:
+    - - 21.6
+      - 59.9
+    - - 21.6
+      - 101.4
+    m6:
+    - 6.0
+    - 80.65
+  - side: left
+    part: plywood_double_m6
+    holes:
+    - - 21.6
+      - 332.1
+    - - 21.6
+      - 373.6
+    m6:
+    - 6.0
+    - 352.85
+  - side: right
+    part: plywood_double_m6
+    holes:
+    - - 403.4
+      - 59.9
+    - - 403.4
+      - 101.4
+    m6:
+    - 419.0
+    - 80.65
+  - side: right
+    part: plywood_double_m6
+    holes:
+    - - 403.4
+      - 332.1
+    - - 403.4
+      - 373.6
+    m6:
+    - 419.0
+    - 352.85
+  - side: top
+    part: plywood_seam_top_m6
+    holes:
+    - - 202.9
+      - 25.6
+    - - 222.1
+      - 25.6
+    m6:
+    - 212.5
+    - 6.0
+  - side: bottom
+    part: plywood_seam_bottom_m6
+    holes:
+    - - 202.9
+      - 402.5
+    - - 222.1
+      - 402.5
+    m6:
+    - 212.5
+    - 419.0
+  corners:
+  - x: 6.0
+    y: 6.0
+    turn: 0
+  - x: 419.0
+    y: 6.0
+    turn: 90
+  - x: 419.0
+    y: 419.0
+    turn: 180
+  - x: 6.0
+    y: 419.0
+    turn: 270
+  cap_insets:
+    top: 13.6
+    bottom: 10.5
+  stock: 12
+  depth: 209
+  panel: 3.0
+  hole: 5.2
+  W: 425.0
+  H: 425.0
+  outer:
+  - 428.2
+  - 428.2
+  count: 42
+  opening:
+  - 87.5
+  - 31.5
+  pitch:
+  - 146.25
+  - 52.28333333333333
+  first:
+  - 66.25
+  - 39.900000000000006
+  row_tops:
+  - 39.9
+  - 81.4
+  - 139.075
+  - 196.75
+  - 254.425
+  - 312.1
+  - 353.6
+  upright_pitch: 41.5
+  margins:
+    side: 10.5
+    end: 27.9
+  column_gap: 58.75
+  runner_extension: 0
+  screw_extension: 0
+  row_gaps:
+  - 10.0
+  - 26.175
+  - 26.175
+  - 26.175
+  - 26.175
+  - 10.0
+  row_gap: 10.0
+  face:
+  - 400.0
+  - 400.0
+  arm: 32.1
+  relief: 2.0999999999999996
+  inset: 9.6
+  joint_pitch: 15.6

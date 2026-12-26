@@ -1,0 +1,16 @@
+{
+  "meshes": true,
+  "size_mm": [
+    103.9,
+    78.4,
+    1.5
+  ],
+  "bodies": 1,
+  "lip_wall_mm": 2.8,
+  "lip_overlap_mm": 2.6,
+  "square_count": 4,
+  "min_wall_mm": 2.0,
+  "key_gap_mm": 0.2,
+  "side_overlap_mm2": 531.869,
+  "stack_height_mm": 7.5
+}

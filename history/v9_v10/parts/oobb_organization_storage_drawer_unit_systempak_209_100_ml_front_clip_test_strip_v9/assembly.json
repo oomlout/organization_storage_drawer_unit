@@ -1,0 +1,39 @@
+{
+  "version": 9,
+  "variant": "front-clip-strip",
+  "part_role": "calibration",
+  "panel_thickness_mm": 3.0,
+  "samples": [
+    {
+      "width_mm": 2.6,
+      "x_mm": -30.0,
+      "component": "front_plug_2_60"
+    },
+    {
+      "width_mm": 2.65,
+      "x_mm": -15.0,
+      "component": "front_plug_2_65"
+    },
+    {
+      "width_mm": 2.7,
+      "x_mm": 0.0,
+      "component": "front_plug_2_70"
+    },
+    {
+      "width_mm": 2.75,
+      "x_mm": 15.0,
+      "component": "front_plug_2_75"
+    },
+    {
+      "width_mm": 2.8,
+      "x_mm": 30.0,
+      "component": "front_plug_2_80"
+    }
+  ],
+  "production_width_mm": 2.6,
+  "bom": {
+    "front_clip_strip": 1,
+    "sample_71": 1,
+    "receiver_3_0": 1
+  }
+}

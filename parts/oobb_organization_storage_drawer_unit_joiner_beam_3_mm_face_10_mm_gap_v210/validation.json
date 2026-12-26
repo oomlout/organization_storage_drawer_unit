@@ -1,0 +1,11 @@
+{
+  "meshes": true,
+  "face_mm": 3.0,
+  "beam_span_mm": 203.0,
+  "extension_mm": 8.2,
+  "gap_mm": 10,
+  "runner_mm": 16.2,
+  "bodies": 1,
+  "measured_width_mm": 16.2,
+  "face_overlap_mm3": 0.0
+}

@@ -1,0 +1,318 @@
+bip_39_2_word_array:
+- width
+- track
+bip_39_2_word_no_space: widthtrack
+bip_39_2_word_space: width track
+bip_39_2_word_underscore: width_track
+bip_39_3_word_array:
+- width
+- track
+- solid
+bip_39_3_word_no_space: widthtracksolid
+bip_39_3_word_space: width track solid
+bip_39_3_word_underscore: width_track_solid
+bip_39_4_word_array:
+- width
+- track
+- solid
+- clever
+bip_39_4_word_no_space: widthtracksolidclever
+bip_39_4_word_space: width track solid clever
+bip_39_4_word_underscore: width_track_solid_clever
+bip_39_full_array:
+- width
+- track
+- solid
+- clever
+- huge
+- reason
+- track
+- embrace
+- damage
+- promote
+- marine
+- legend
+bip_39_full_no_space: widthtracksolidcleverhugereasontrackembracedamagepromotemarinelegend
+bip_39_full_space: width track solid clever huge reason track embrace damage promote
+    marine legend
+bip_39_full_underscore: width_track_solid_clever_huge_reason_track_embrace_damage_promote_marine_legend
+delta_mm: -0.5
+directory: parts/oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_5_mm_2_1_mm_stem_v10
+id: oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_5_mm_2_1_mm_stem_v10
+id_no_class: oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_5_mm_2_1_mm_stem_v10
+id_no_size: oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_5_mm_2_1_mm_stem_v10
+id_no_type: oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_5_mm_2_1_mm_stem_v10
+kind: plug
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_5_mm_2_1_mm_stem_v10
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_5_mm_2_1_mm_stem_v10
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_5_mm_2_1_mm_stem_v10
+md5: fadcd33a9546eb6639a244371586203f
+md5_10: fadcd33a95
+md5_10_upper: FADCD33A95
+md5_5: fadcd
+md5_5_upper: FADCD
+md5_6: fadcd3
+md5_6_alpha: 9sdlfp
+md5_6_alpha_legacy: 9sdlf
+md5_6_alpha_upper: 9SDLFP
+md5_6_upper: FADCD3
+module:
+    bed_margin: 4
+    body_width_209: 75.4
+    column_gap: 5.0
+    copies: 5
+    cover: 13.4
+    cy: 23.0
+    face:
+        bed_exclusion:
+        - 18.0
+        - 28.0
+        bed_height: 256.0
+        bed_margin: 2.0
+        bed_width: 256.0
+        catch_tab_height: 2.5
+        catch_tab_width: 56.0
+        container_clearance: 1.5
+        corner_hole_inset: 5.0
+        corner_hole_size: m3
+        depth_clearance: 1.5
+        depth_lip: 12.0
+        drawer_border_edge: 10.5
+        floor_support_projection: 12.0
+        floor_support_tab_width: 15.0
+        floor_support_thickness: 2.0
+        floor_support_tip_chamfer: 0.75
+        inset_lip: 5.5
+        lip_cutout_radius: 1.0
+        middle_stop_thickness: 3.0
+        middle_stop_width: 19.0
+        opening_height_extra: 1.0
+        outer_mount_offset: 0.9
+        outer_radius: 2.4
+        row_spacing_extra: 1.0
+        thickness_wall: 5.0
+    floor_clearance: 0.55
+    hole: 5.6
+    key_depth: 7.5
+    key_head: 8.0
+    key_neck: 4.6
+    key_shoulder: 2.5
+    lap_depth: 3.0
+    pad_width: 13.4
+    panel: 6.0
+    plug_step: 0.1
+    plug_steps: 5
+    row: 35.5
+    sample_pitch: 18.0
+    seam: 0.2
+    shift: 1.5
+    span: 197.0
+    spine_inset: 0.4
+    top: 3.0
+name: Oobb Organization Storage Drawer Unit Staggered Plug 6 Mm Face Minus 0 5 Mm
+    2 1 Mm Stem V10
+name_no_class: Oobb Organization Storage Drawer Unit Staggered Plug 6 Mm Face Minus
+    0 5 Mm 2 1 Mm Stem V10
+name_no_size: Oobb Organization Storage Drawer Unit Staggered Plug 6 Mm Face Minus
+    0 5 Mm 2 1 Mm Stem V10
+name_no_type: Oobb Organization Storage Drawer Unit Staggered Plug 6 Mm Face Minus
+    0 5 Mm 2 1 Mm Stem V10
+oobb_details:
+    delta_mm: -0.5
+    kind: plug
+    module:
+        bed_margin: 4
+        body_width_209: 75.4
+        column_gap: 5.0
+        copies: 5
+        cover: 13.4
+        cy: 23.0
+        face:
+            bed_exclusion:
+            - 18.0
+            - 28.0
+            bed_height: 256.0
+            bed_margin: 2.0
+            bed_width: 256.0
+            catch_tab_height: 2.5
+            catch_tab_width: 56.0
+            container_clearance: 1.5
+            corner_hole_inset: 5.0
+            corner_hole_size: m3
+            depth_clearance: 1.5
+            depth_lip: 12.0
+            drawer_border_edge: 10.5
+            floor_support_projection: 12.0
+            floor_support_tab_width: 15.0
+            floor_support_thickness: 2.0
+            floor_support_tip_chamfer: 0.75
+            inset_lip: 5.5
+            lip_cutout_radius: 1.0
+            middle_stop_thickness: 3.0
+            middle_stop_width: 19.0
+            opening_height_extra: 1.0
+            outer_mount_offset: 0.9
+            outer_radius: 2.4
+            row_spacing_extra: 1.0
+            thickness_wall: 5.0
+        floor_clearance: 0.55
+        hole: 5.6
+        key_depth: 7.5
+        key_head: 8.0
+        key_neck: 4.6
+        key_shoulder: 2.5
+        lap_depth: 3.0
+        pad_width: 13.4
+        panel: 6.0
+        plug_step: 0.1
+        plug_steps: 5
+        row: 35.5
+        sample_pitch: 18.0
+        seam: 0.2
+        shift: 1.5
+        span: 197.0
+        spine_inset: 0.4
+        top: 3.0
+    original_beam:
+        original_panel_mm: 6.0
+        original_span_mm: 197.0
+        stem_width_mm: 2.6
+    part_role: staggered
+    product_name: Flat cover plug, 2.1 mm stem (6 mm face)
+    reference_frame: 2x7
+    stem_mm: 2.1
+    style: ai_version_10
+    taxonomy_1: oobb
+    taxonomy_2: organization
+    taxonomy_3: storage
+    taxonomy_4: drawer_unit
+    taxonomy_5: staggered_plug
+    taxonomy_6: 6_mm_face_minus_0_5_mm_2_1_mm_stem
+    taxonomy_7: v10
+    variant: v10-6mm-plug_minus_0_5_mm_2_1_mm_stem
+    version: 10
+oomp_key: oomp_oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_5_mm_2_1_mm_stem_v10
+original_beam:
+    original_panel_mm: 6.0
+    original_span_mm: 197.0
+    stem_width_mm: 2.6
+part_role: staggered
+product_name: Flat cover plug, 2.1 mm stem (6 mm face)
+reference_frame: 2x7
+stem_mm: 2.1
+style: ai_version_10
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: organization
+taxonomy_2_capital: Organization
+taxonomy_2_first_letter: o
+taxonomy_2_first_letter_upper: O
+taxonomy_2_length_1: o
+taxonomy_2_length_2: or
+taxonomy_2_length_3: org
+taxonomy_2_length_4: orga
+taxonomy_2_length_5: organ
+taxonomy_2_upper: ORGANIZATION
+taxonomy_2_upper_length_1: O
+taxonomy_2_upper_length_2: OR
+taxonomy_2_upper_length_3: ORG
+taxonomy_2_upper_length_4: ORGA
+taxonomy_2_upper_length_5: ORGAN
+taxonomy_3: storage
+taxonomy_3_capital: Storage
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: st
+taxonomy_3_length_3: sto
+taxonomy_3_length_4: stor
+taxonomy_3_length_5: stora
+taxonomy_3_upper: STORAGE
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: ST
+taxonomy_3_upper_length_3: STO
+taxonomy_3_upper_length_4: STOR
+taxonomy_3_upper_length_5: STORA
+taxonomy_4: drawer_unit
+taxonomy_4_capital: Drawer Unit
+taxonomy_4_first_letter: d
+taxonomy_4_first_letter_upper: D
+taxonomy_4_length_1: d
+taxonomy_4_length_2: dr
+taxonomy_4_length_3: dra
+taxonomy_4_length_4: draw
+taxonomy_4_length_5: drawe
+taxonomy_4_upper: DRAWER_UNIT
+taxonomy_4_upper_length_1: D
+taxonomy_4_upper_length_2: DR
+taxonomy_4_upper_length_3: DRA
+taxonomy_4_upper_length_4: DRAW
+taxonomy_4_upper_length_5: DRAWE
+taxonomy_5: staggered_plug
+taxonomy_5_capital: Staggered Plug
+taxonomy_5_first_letter: s
+taxonomy_5_first_letter_upper: S
+taxonomy_5_length_1: s
+taxonomy_5_length_2: st
+taxonomy_5_length_3: sta
+taxonomy_5_length_4: stag
+taxonomy_5_length_5: stagg
+taxonomy_5_upper: STAGGERED_PLUG
+taxonomy_5_upper_length_1: S
+taxonomy_5_upper_length_2: ST
+taxonomy_5_upper_length_3: STA
+taxonomy_5_upper_length_4: STAG
+taxonomy_5_upper_length_5: STAGG
+taxonomy_6: 6_mm_face_minus_0_5_mm_2_1_mm_stem
+taxonomy_6_capital: 6 mm Face Minus 0 5 mm 2.1 mm Stem
+taxonomy_6_first_letter: '6'
+taxonomy_6_first_letter_upper: '6'
+taxonomy_6_length_1: '6'
+taxonomy_6_length_2: '6_'
+taxonomy_6_length_3: 6_m
+taxonomy_6_length_4: 6_mm
+taxonomy_6_length_5: 6_mm_
+taxonomy_6_upper: 6_MM_FACE_MINUS_0_5_MM_2_1_MM_STEM
+taxonomy_6_upper_length_1: '6'
+taxonomy_6_upper_length_2: '6_'
+taxonomy_6_upper_length_3: 6_M
+taxonomy_6_upper_length_4: 6_MM
+taxonomy_6_upper_length_5: 6_MM_
+taxonomy_7: v10
+taxonomy_7_capital: V10
+taxonomy_7_first_letter: v
+taxonomy_7_first_letter_upper: V
+taxonomy_7_length_1: v
+taxonomy_7_length_2: v1
+taxonomy_7_length_3: v10
+taxonomy_7_length_4: v10
+taxonomy_7_length_5: v10
+taxonomy_7_upper: V10
+taxonomy_7_upper_length_1: V
+taxonomy_7_upper_length_2: V1
+taxonomy_7_upper_length_3: V10
+taxonomy_7_upper_length_4: V10
+taxonomy_7_upper_length_5: V10
+taxonomy_8: ''
+taxonomy_9: ''
+variant: v10-6mm-plug_minus_0_5_mm_2_1_mm_stem
+version: 10

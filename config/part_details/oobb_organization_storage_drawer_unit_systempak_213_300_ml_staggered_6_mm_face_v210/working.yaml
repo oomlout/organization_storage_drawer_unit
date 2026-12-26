@@ -1,0 +1,11 @@
+taxonomy_1: oobb
+taxonomy_2: organization
+taxonomy_3: storage
+taxonomy_4: drawer_unit
+taxonomy_5: systempak_213_300_ml
+taxonomy_6: staggered_6_mm_face
+taxonomy_7: v210
+oobb_type: staggered
+recipe: v210-6mm-213
+run_scad: true
+run_solidcraft: false

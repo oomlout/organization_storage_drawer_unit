@@ -1,0 +1,75 @@
+kind: mount_top_rear
+oobb_details:
+  kind: mount_top_rear
+  part_role: wrap_hardware
+  product_name: V210 · mount top rear
+  reach: 37.5
+  shift: 1.5
+  style: ai_version_210
+  taxonomy_1: oobb
+  taxonomy_2: organization
+  taxonomy_3: storage
+  taxonomy_4: drawer_unit
+  taxonomy_5: wrap_hardware
+  taxonomy_6: mount_top_rear
+  taxonomy_7: v210
+  variant: wrap-mount_top_rear
+  version: 210
+  wrap:
+    bottom_margin: 14.5
+    corner_end: 43.6
+    corner_gap: 0.9
+    corner_hole_offset: 30
+    corner_id: oobb_part_organize_shelf_bracket_corner_l_12_mm_stock_m6_long_30_mm_offset_19_mm_depth
+    cross_dowel_z: 16
+    flange: 6
+    pilot_depth_position: 14
+    pilot_diameter: 4.5
+    return_half_width: 10
+    screw_length: 25
+    shelf_repository: oomlout_oobb_part_organize_shelf_unit_version_5
+    side_margin: 25
+    stock: 12
+    top_margin: 14.5
+    wing: 4
+    wing_clearance: 0.25
+part_role: wrap_hardware
+product_name: V210 · mount top rear
+reach: 37.5
+shift: 1.5
+style: ai_version_210
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: organization
+taxonomy_3: storage
+taxonomy_4: drawer_unit
+taxonomy_5: wrap_hardware
+taxonomy_6: mount_top_rear
+taxonomy_7: v210
+taxonomy_8: ''
+taxonomy_9: ''
+variant: wrap-mount_top_rear
+version: 210
+wrap:
+  bottom_margin: 14.5
+  corner_end: 43.6
+  corner_gap: 0.9
+  corner_hole_offset: 30
+  corner_id: oobb_part_organize_shelf_bracket_corner_l_12_mm_stock_m6_long_30_mm_offset_19_mm_depth
+  cross_dowel_z: 16
+  flange: 6
+  pilot_depth_position: 14
+  pilot_diameter: 4.5
+  return_half_width: 10
+  screw_length: 25
+  shelf_repository: oomlout_oobb_part_organize_shelf_unit_version_5
+  side_margin: 25
+  stock: 12
+  top_margin: 14.5
+  wing: 4
+  wing_clearance: 0.25

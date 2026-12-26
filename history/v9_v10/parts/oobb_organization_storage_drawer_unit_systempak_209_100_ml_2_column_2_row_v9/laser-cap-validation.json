@@ -1,0 +1,25 @@
+{
+  "panel_mm": 3.0,
+  "stem_width_mm": 3.0,
+  "total_receiver_interference_mm": 0.2,
+  "total_hook_clearance_mm": 0.2,
+  "plates": [
+    {
+      "plate": 1,
+      "colour": "Black",
+      "filament_slot": 1,
+      "pieces": {
+        "front_plug_square_laser_3mm": 8
+      }
+    }
+  ],
+  "slice": {
+    "project_sha256": "26631e455412a732163b7648f211b199373699f5b5d197f8488ab8e7a73ce3b3",
+    "sliced_plates": 1,
+    "sliced_objects": 8,
+    "checked_filament_slots": [
+      1
+    ],
+    "warnings": {}
+  }
+}

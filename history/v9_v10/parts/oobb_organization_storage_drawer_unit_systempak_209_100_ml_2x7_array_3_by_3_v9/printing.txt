@@ -1,0 +1,2 @@
+Print working.3mf once for the full array. Per-plate quantities are in print-plates.json.
+For 3 mm laser-cut faces, use the 3.00 mm wedge on each snap beam end. Print working_caps_laser_3mm.3mf once for both faces (306 caps) or use the front_plug_square_laser_3mm.stl for spares. Skip the printed faces and their standard square caps in the main kit.

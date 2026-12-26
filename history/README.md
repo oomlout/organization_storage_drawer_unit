@@ -1,9 +1,12 @@
-# Drawer unit archive, V1–V8
+# Drawer unit archive
 
 This folder preserves the earlier source stages, generator entry points, manufactured files, release locks, test suites, previews and design notes. Relative paths used by the original historical tools are retained here. For ordinary production use the [current make-all instructions](../README.md).
 
 | Location | Contents |
 | --- | --- |
+| [Earlier V210 catalogue](v210_flat/README.md) | Snapshot before the layered workshop. Includes the previous planner, 68 part folders, 3 mm printed panels and alternative 6 mm beams. The retired originals are preserved under [retired](v210_flat/retired). |
+| [V210 beams before face labels](v210_beams_before_face_labels/parts) | The former gap-only IDs for 3 mm faces and the loose 6 mm beam from the 214 folder. The [current beam table](../README.md#joiner-beams) lists both thicknesses. |
+| [V9 and V10 catalogue](v9_v10/README.md) | Frozen generators, 76 published parts, planner configurations and tests. [Checksums](v9_v10/checksums.json) cover the original snapshot. A later [saved edge-spacer project](v9_v10/saved_projects/staggered_edge_spacer_6_mm_face_v10/3dpr_layered.3mf) is kept separately. |
 | [V8 catalogue and files](v8/README.md) | Frozen 6 mm faces, mating hardware, outputs and generators from commit `781f521`. [File checksums](v8/checksums.json). |
 | [AGENTS.md](AGENTS.md) | Original project history and instructions as they stood before migration |
 | [parts](parts) and [parts_source](parts_source) | Final V7 parts and definitions, including the former 1×2 and 4×12 |

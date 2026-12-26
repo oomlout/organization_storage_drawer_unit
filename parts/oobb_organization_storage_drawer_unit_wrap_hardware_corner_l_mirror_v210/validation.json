@@ -1,0 +1,12 @@
+{
+  "meshes": true,
+  "source_id": "oobb_part_organize_shelf_bracket_corner_l_mirror_12_mm_stock_m6_long_30_mm_offset_19_mm_depth",
+  "repository": "oomlout_oobb_part_organize_shelf_unit_version_5",
+  "sha256": "6b54f38a206a434339e363a8382dd42baa553091c9019c55f66c59b23babcdf8",
+  "size_mm": [
+    45.2,
+    45.2,
+    19.0
+  ],
+  "bodies": 1
+}

@@ -1,0 +1,43 @@
+beam:
+  extension_mm: 3.2
+  gap_mm: 5
+  runner_mm: 11.2
+oobb_details:
+  beam:
+    extension_mm: 3.2
+    gap_mm: 5
+    runner_mm: 11.2
+  part_role: joiner_beam
+  product_name: V9 shared snap beam for a 5 mm column gap
+  reference_frame: 2x7
+  style: ai_version_9
+  taxonomy_1: oobb
+  taxonomy_2: organization
+  taxonomy_3: storage
+  taxonomy_4: drawer_unit
+  taxonomy_5: joiner_beam
+  taxonomy_6: 5_mm_gap
+  taxonomy_7: v9
+  variant: joiner-beam-5
+  version: 9
+part_role: joiner_beam
+product_name: V9 shared snap beam for a 5 mm column gap
+reference_frame: 2x7
+style: ai_version_9
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: organization
+taxonomy_3: storage
+taxonomy_4: drawer_unit
+taxonomy_5: joiner_beam
+taxonomy_6: 5_mm_gap
+taxonomy_7: v9
+taxonomy_8: ''
+taxonomy_9: ''
+variant: joiner-beam-5
+version: 9

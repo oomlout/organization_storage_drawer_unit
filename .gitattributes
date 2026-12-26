@@ -4,3 +4,16 @@
 # Preserve byte offsets in generated assembly booklets on every platform.
 parts/**/assembly.pdf binary
 parts/**/labels-*.pdf binary
+
+# Keep manufacturing downloads byte-for-byte identical to the validated build.
+parts/**/*.pdf binary
+parts/**/*.3mf binary
+parts/**/*.stl -text
+parts/**/*.blend binary
+parts/**/*.dxf -text
+source_file/**/*.stl -text
+
+# These snapshots include mixed line endings and file-level checksums.
+history/v9_v10/** -text
+history/v210_flat/** -text
+history/v210_beams_before_face_labels/** -text

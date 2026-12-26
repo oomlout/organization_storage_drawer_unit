@@ -1,0 +1,49 @@
+beam:
+  extension_mm: 8.2
+  gap_mm: 10
+  runner_mm: 16.2
+beam_span_mm: 203.0
+face_mm: 3.0
+is_default: false
+kind: joiner_beam
+oobb_details:
+  beam:
+    extension_mm: 8.2
+    gap_mm: 10
+    runner_mm: 16.2
+  beam_span_mm: 203.0
+  face_mm: 3.0
+  is_default: false
+  kind: joiner_beam
+  part_role: joiner_beam
+  product_name: V210 beam for 3 mm faces, 10 mm gap, 203 mm span
+  style: ai_version_210
+  taxonomy_1: oobb
+  taxonomy_2: organization
+  taxonomy_3: storage
+  taxonomy_4: drawer_unit
+  taxonomy_5: joiner_beam
+  taxonomy_6: 3_mm_face_10_mm_gap
+  taxonomy_7: v210
+  variant: joiner-beam-10
+  version: 210
+part_role: joiner_beam
+product_name: V210 beam for 3 mm faces, 10 mm gap, 203 mm span
+style: ai_version_210
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: organization
+taxonomy_3: storage
+taxonomy_4: drawer_unit
+taxonomy_5: joiner_beam
+taxonomy_6: 3_mm_face_10_mm_gap
+taxonomy_7: v210
+taxonomy_8: ''
+taxonomy_9: ''
+variant: joiner-beam-10
+version: 210

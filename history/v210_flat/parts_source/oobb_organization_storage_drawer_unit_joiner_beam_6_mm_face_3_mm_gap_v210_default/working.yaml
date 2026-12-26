@@ -1,0 +1,58 @@
+beam:
+  extension_mm: 1.2
+  gap_mm: 3
+  runner_mm: 9.2
+beam_span_mm: 197.0
+face_mm: 6.0
+is_default: true
+kind: joiner_beam
+oobb_details:
+  beam:
+    extension_mm: 1.2
+    gap_mm: 3
+    runner_mm: 9.2
+  beam_span_mm: 197.0
+  face_mm: 6.0
+  is_default: true
+  kind: joiner_beam
+  original_beam:
+    original_panel_mm: 6.0
+    original_span_mm: 197.0
+    stem_width_mm: 2.6
+  part_role: joiner_beam
+  product_name: V210 beam for 6 mm faces, 3 mm gap, 197 mm span (default)
+  style: ai_version_210
+  taxonomy_1: oobb
+  taxonomy_2: organization
+  taxonomy_3: storage
+  taxonomy_4: drawer_unit
+  taxonomy_5: joiner_beam
+  taxonomy_6: 6_mm_face_3_mm_gap
+  taxonomy_7: v210
+  taxonomy_8: default
+  variant: joiner-beam-3-6mm
+  version: 210
+original_beam:
+  original_panel_mm: 6.0
+  original_span_mm: 197.0
+  stem_width_mm: 2.6
+part_role: joiner_beam
+product_name: V210 beam for 6 mm faces, 3 mm gap, 197 mm span (default)
+style: ai_version_210
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: organization
+taxonomy_3: storage
+taxonomy_4: drawer_unit
+taxonomy_5: joiner_beam
+taxonomy_6: 6_mm_face_3_mm_gap
+taxonomy_7: v210
+taxonomy_8: default
+taxonomy_9: ''
+variant: joiner-beam-3-6mm
+version: 210

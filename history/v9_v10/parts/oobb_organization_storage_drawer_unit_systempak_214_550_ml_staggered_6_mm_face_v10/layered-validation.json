@@ -1,0 +1,12 @@
+{
+  "interval_mm": 3.0,
+  "start_filament": 2,
+  "bands": 5,
+  "changes_after_mm": [
+    3.0,
+    6.0,
+    9.0,
+    12.0
+  ],
+  "warnings": ""
+}

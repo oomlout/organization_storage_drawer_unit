@@ -13,6 +13,7 @@ import json
 import os
 import shutil
 import subprocess
+from contextlib import contextmanager
 
 import trimesh
 from PIL import Image, ImageDraw
@@ -28,42 +29,8 @@ MARGIN = 4
 def inventory(folder, record):
     data = json.loads((folder / "assembly.json").read_text())
     kind = record["part_role"]
-    if kind == "calibration":
-        return {folder / (name + ".stl"): (qty, 1) for name, qty in data["bom"].items()}
-    if kind == "accessory":
-        return {folder / (name + ".stl"): (1, 3) for name in data["parts"]}
-    grouped = kind in ("array", "cabinet")
-    host = folder.parent / data["frame"] if grouped else folder
-    frame = json.loads((host / "assembly.json").read_text()) if grouped else data
-    count = data["quantities"]["array_unit"] if grouped else 1
-    bom = Counter(front=count, back=count)
-    for batch in frame["print_batches"].values():
-        bom[batch["component"]] += count * batch["count"]
-    if grouped:
-        # A joining plate takes the place of one adapter at each beam screw.
-        contacts = {"edge_across": 2, "edge_upright": 2, "tee4": 4, "plywood_joint": 1, "plywood_double": 2}
-        for name in data["quantities"]:
-            if name.startswith(("plywood_seam_", "plywood_corner_")):
-                contacts[name] = 2 if name.startswith("plywood_seam_") else 1
-        for name, axes in contacts.items():
-            bom["screw_adapter"] -= axes * data["quantities"].get(name, 0)
-    if bom["screw_adapter"] < 0:
-        raise ValueError("More bracket contacts than available screw adapters")
-    slots = {
-        "front": 2,
-        "back": 2,
-        "screw_beam": 2,
-        "snap_beam": 1,
-        "front_plug_square": 1,
-        "front_plug": 1,
-        "screw_adapter": 3,
-    }
-    pieces = {host / (name + ".stl"): (qty, slots[name]) for name, qty in bom.items() if qty}
-    if grouped:
-        for name in contacts:
-            if data["quantities"].get(name):
-                pieces[folder / (name + ".stl")] = (data["quantities"][name], 3)
-    return pieces
+    slot = {"staggered":2,"joiner_beam":1,"wrap_hardware":3 if record.get("kind")!="screw_beam" else 1}[kind]
+    return {folder / (name + ".stl"): (qty, slot) for name, qty in data["bom"].items()}
 
 
 def core(tag):
@@ -127,9 +94,13 @@ def write_entry(archive, name, payload):
         entry.write(payload.encode("utf-8") if isinstance(payload, str) else payload)
 
 
-def generate(folder, record):
+def generate(folder, record, *, bom=None):
     ET.register_namespace("", CORE)
-    bom = inventory(folder, record)
+    positions = None
+    if bom is None:
+        bom = inventory(folder, record)
+        if record["part_role"] == "staggered":
+            positions = json.loads((folder / "assembly.json").read_text()).get("plate_positions_mm")
     meshes = {}
     for file in bom:
         mesh = trimesh.load_mesh(file)
@@ -140,11 +111,36 @@ def generate(folder, record):
             raise ValueError(f"Expected one closed production piece in {file}")
         mesh.apply_translation(-mesh.bounds[0])
         meshes[file] = mesh
-    plates = layout(bom, meshes)
+    if positions:
+        # The stepped tongues nest inside the neighbouring bounding boxes.
+        # tile_plate checks the actual footprints for separation and bed exclusions.
+        items = []
+        for file, (qty,slot) in bom.items():
+            if qty != 1 or slot != 2:
+                raise ValueError("Nested plate needs one of each tile")
+            x,y = positions[file.stem]
+            w,h = meshes[file].extents[:2]
+            items.append((file, 1, (x,y,x+w,y+h)))
+        plates = []
+        plates.append(dict(slot=2,items=items))
+    else:
+        plates = layout(bom, meshes)
     if sha256(STARTER.read_bytes()).hexdigest() != STARTER_SHA:
         raise ValueError("Unexpected P1S template")
     with ZipFile(STARTER) as base:
         settings = base.read("Metadata/project_settings.config")
+        if record.get("part_role") == "staggered":
+            # Hit the 1.5 mm or 3 mm half-lap boundary exactly.
+            profile = json.loads(settings)
+            profile.update(layer_height="0.1", initial_layer_print_height="0.2",
+                           wall_loops="3", wall_generator="arachne",
+                           bottom_shell_layers="5", top_shell_layers="5",
+                           enable_support="0")
+            if record.get("raised_tabs"):
+                profile.update(enable_support="1",support_type="normal(auto)",
+                               support_on_build_plate_only="1",support_threshold_angle="30",
+                               support_top_z_distance="0.2")
+            settings = json.dumps(profile, indent=2).encode()
         colours = json.loads(settings)["filament_colour"]
         plate_template = ET.fromstring(base.read("Metadata/model_settings.config")).find("plate")
         headers = {
@@ -260,15 +256,19 @@ def generate(folder, record):
     return manifest
 
 
-def validate_slice(folder):
-    exe = shutil.which("bambu-studio") or str(
+def bambu_executable():
+    return shutil.which("bambu-studio") or str(
         Path(os.environ.get("ProgramFiles", "")) / "Bambu Studio/bambu-studio.exe"
     )
-    manifest = json.loads((folder / "print-plates.json").read_text())
+
+
+@contextmanager
+def sliced_project(project):
+    exe = bambu_executable()
     with TemporaryDirectory() as tmp:
         with open(Path(tmp) / "slice.log", "w+", encoding="utf-8") as log:
             proc = subprocess.run(
-                [exe, "--slice", "0", "--outputdir", tmp, str((folder / "working.3mf").resolve())],
+                [exe, "--slice", "0", "--outputdir", tmp, str(project.resolve())],
                 stdout=log,
                 stderr=subprocess.STDOUT,
             )
@@ -276,11 +276,17 @@ def validate_slice(folder):
             if proc.returncode or not result_file.is_file():
                 log.seek(0)
                 raise RuntimeError(
-                    f"{folder.name}: Bambu Studio exited {proc.returncode}: "
+                    f"{project}: Bambu Studio exited {proc.returncode}: "
                     + log.read()[-6000:]
                     + (result_file.read_text() if result_file.exists() else "")
                 )
         data = json.loads(result_file.read_text(encoding="utf-8"))
+        yield data, Path(tmp)
+
+
+def validate_slice(folder):
+    manifest = json.loads((folder / "print-plates.json").read_text())
+    with sliced_project(folder / "working.3mf") as (data, tmp):
         plates = data["sliced_plates"]
         if data["return_code"] or sorted(p["id"] for p in plates) != list(
             range(1, len(manifest["plates"]) + 1)

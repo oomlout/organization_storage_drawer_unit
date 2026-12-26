@@ -1,0 +1,155 @@
+angle: 0
+kind: border
+module:
+  bed_margin: 4
+  body_width_209: 75.4
+  column_gap: 5.0
+  copies: 5
+  cover: 13.4
+  cy: 23.0
+  face:
+    bed_exclusion:
+    - 18.0
+    - 28.0
+    bed_height: 256.0
+    bed_margin: 2.0
+    bed_width: 256.0
+    catch_tab_height: 2.5
+    catch_tab_width: 56.0
+    container_clearance: 1.5
+    corner_hole_inset: 5.0
+    corner_hole_size: m3
+    depth_clearance: 1.5
+    depth_lip: 12.0
+    drawer_border_edge: 10.5
+    floor_support_projection: 12.0
+    floor_support_tab_width: 15.0
+    floor_support_thickness: 2.0
+    floor_support_tip_chamfer: 0.75
+    inset_lip: 5.5
+    lip_cutout_radius: 1.0
+    middle_stop_thickness: 3.0
+    middle_stop_width: 19.0
+    opening_height_extra: 1.0
+    outer_mount_offset: 0.9
+    outer_radius: 2.4
+    row_spacing_extra: 1.0
+    thickness_wall: 5.0
+  floor_clearance: 0.55
+  hole: 5.6
+  key_depth: 7.5
+  key_head: 8.0
+  key_neck: 4.6
+  key_shoulder: 2.5
+  lap_depth: 3.0
+  pad_width: 13.4
+  panel: 6.0
+  plug_step: 0.1
+  plug_steps: 5
+  row: 35.5
+  sample_pitch: 18.0
+  seam: 0.2
+  shift: 1.5
+  span: 197.0
+  spine_inset: 0.4
+  top: 3.0
+oobb_details:
+  angle: 0
+  kind: border
+  module:
+    bed_margin: 4
+    body_width_209: 75.4
+    column_gap: 5.0
+    copies: 5
+    cover: 13.4
+    cy: 23.0
+    face:
+      bed_exclusion:
+      - 18.0
+      - 28.0
+      bed_height: 256.0
+      bed_margin: 2.0
+      bed_width: 256.0
+      catch_tab_height: 2.5
+      catch_tab_width: 56.0
+      container_clearance: 1.5
+      corner_hole_inset: 5.0
+      corner_hole_size: m3
+      depth_clearance: 1.5
+      depth_lip: 12.0
+      drawer_border_edge: 10.5
+      floor_support_projection: 12.0
+      floor_support_tab_width: 15.0
+      floor_support_thickness: 2.0
+      floor_support_tip_chamfer: 0.75
+      inset_lip: 5.5
+      lip_cutout_radius: 1.0
+      middle_stop_thickness: 3.0
+      middle_stop_width: 19.0
+      opening_height_extra: 1.0
+      outer_mount_offset: 0.9
+      outer_radius: 2.4
+      row_spacing_extra: 1.0
+      thickness_wall: 5.0
+    floor_clearance: 0.55
+    hole: 5.6
+    key_depth: 7.5
+    key_head: 8.0
+    key_neck: 4.6
+    key_shoulder: 2.5
+    lap_depth: 3.0
+    pad_width: 13.4
+    panel: 6.0
+    plug_step: 0.1
+    plug_steps: 5
+    row: 35.5
+    sample_pitch: 18.0
+    seam: 0.2
+    shift: 1.5
+    span: 197.0
+    spine_inset: 0.4
+    top: 3.0
+  original_beam:
+    original_panel_mm: 6.0
+    original_span_mm: 197.0
+    stem_width_mm: 2.6
+  part_role: staggered
+  product_name: 6-seat border, two tall (6 mm face)
+  reference_frame: 2x7
+  seats: 6
+  style: ai_version_10
+  taxonomy_1: oobb
+  taxonomy_2: organization
+  taxonomy_3: storage
+  taxonomy_4: drawer_unit
+  taxonomy_5: staggered_border
+  taxonomy_6: 6_mm_face_6_seat_two_tall
+  taxonomy_7: v10
+  variant: v10-6mm-border-two_tall
+  version: 10
+original_beam:
+  original_panel_mm: 6.0
+  original_span_mm: 197.0
+  stem_width_mm: 2.6
+part_role: staggered
+product_name: 6-seat border, two tall (6 mm face)
+reference_frame: 2x7
+seats: 6
+style: ai_version_10
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: organization
+taxonomy_3: storage
+taxonomy_4: drawer_unit
+taxonomy_5: staggered_border
+taxonomy_6: 6_mm_face_6_seat_two_tall
+taxonomy_7: v10
+taxonomy_8: ''
+taxonomy_9: ''
+variant: v10-6mm-border-two_tall
+version: 10

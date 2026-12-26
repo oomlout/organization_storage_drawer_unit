@@ -1,0 +1,11 @@
+{
+  "extension_mm": 13.2,
+  "gap_mm": 15,
+  "runner_mm": 21.2,
+  "bom": {
+    "3dpr": 1
+  },
+  "face_mm": 3.0,
+  "beam_span_mm": 203.0,
+  "is_default": false
+}

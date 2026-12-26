@@ -1,0 +1,27 @@
+{
+  "samples": 16,
+  "palette": {
+    "teal": {
+      "helper": "material/printed_pla"
+    },
+    "black": {
+      "helper": "material/printed_pla",
+      "rgb": [
+        32,
+        32,
+        32
+      ]
+    },
+    "steel": {
+      "helper": "material/steel"
+    },
+    "yellow": {
+      "helper": "material/printed_pla",
+      "rgb": [
+        254,
+        198,
+        1
+      ]
+    }
+  }
+}

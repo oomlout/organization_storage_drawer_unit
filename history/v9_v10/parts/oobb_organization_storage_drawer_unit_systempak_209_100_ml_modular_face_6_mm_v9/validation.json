@@ -1,0 +1,168 @@
+{
+  "meshes": true,
+  "lap_depth_mm": 3.0,
+  "stack_mm": 6.0,
+  "prints": {
+    "A": {
+      "size_mm": [
+        104.5,
+        89.0,
+        6.0
+      ],
+      "bodies": 1,
+      "square_sizes_mm": [
+        [
+          5.6,
+          5.6
+        ],
+        [
+          5.6,
+          5.6
+        ],
+        [
+          5.6,
+          5.6
+        ],
+        [
+          5.6,
+          5.6
+        ]
+      ],
+      "unsupported_area_mm2": 0.0,
+      "column_gap_mm": 3.0
+    },
+    "B": {
+      "size_mm": [
+        104.5,
+        89.0,
+        6.0
+      ],
+      "bodies": 1,
+      "square_sizes_mm": [
+        [
+          5.6,
+          5.6
+        ],
+        [
+          5.6,
+          5.6
+        ],
+        [
+          5.6,
+          5.6
+        ],
+        [
+          5.6,
+          5.6
+        ]
+      ],
+      "unsupported_area_mm2": 0.0,
+      "column_gap_mm": 3.0
+    }
+  },
+  "laser_target_mm": 5.2,
+  "print_cad_mm": 5.6,
+  "allowance_per_side_mm": 0.2,
+  "gauge": {
+    "square_sizes_mm": [
+      [
+        5.2,
+        5.2
+      ],
+      [
+        5.3,
+        5.3
+      ],
+      [
+        5.4,
+        5.4
+      ],
+      [
+        5.5,
+        5.5
+      ],
+      [
+        5.6,
+        5.6
+      ],
+      [
+        5.7,
+        5.7
+      ],
+      [
+        5.8,
+        5.8
+      ]
+    ],
+    "slice": {
+      "project_sha256": "a6804d440562b9985593e5c9c393c9cf5ca85f39623e0bca9ede130d054976c3",
+      "sliced_plates": 1,
+      "sliced_objects": 2,
+      "checked_filament_slots": [
+        2
+      ],
+      "warnings": {}
+    }
+  },
+  "combined_stl": {
+    "bodies": 2,
+    "size_mm": [
+      212.5,
+      89.0,
+      6.0
+    ],
+    "minimum_gap_mm": 3.5
+  },
+  "beam_span_mm": 197.0,
+  "joiner_beam": "joiner_beam_3mm_gap_6mm_face",
+  "installed_checks": 72,
+  "max_overlap_mm3": 0.0,
+  "tile_overlap_mm3": 0.0,
+  "cap_stems_checked": 8,
+  "column_gap_mm": 3.0,
+  "trials": {
+    "1x1": {
+      "tiles": 1,
+      "copies": {
+        "A": 1
+      },
+      "bays": 2,
+      "shared_beams": 0,
+      "open_edge_seats": 4,
+      "minimum_seam_mm": null
+    },
+    "2x2": {
+      "tiles": 4,
+      "copies": {
+        "A": 2,
+        "B": 2
+      },
+      "bays": 8,
+      "shared_beams": 4,
+      "open_edge_seats": 8,
+      "minimum_seam_mm": 0.2
+    },
+    "3x3": {
+      "tiles": 9,
+      "copies": {
+        "A": 5,
+        "B": 4
+      },
+      "bays": 18,
+      "shared_beams": 12,
+      "open_edge_seats": 12,
+      "minimum_seam_mm": 0.2
+    },
+    "4x3": {
+      "tiles": 12,
+      "copies": {
+        "A": 6,
+        "B": 6
+      },
+      "bays": 24,
+      "shared_beams": 17,
+      "open_edge_seats": 14,
+      "minimum_seam_mm": 0.2
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "centred_openings": true,
+  "face_mm": [
+    400.0,
+    400.0
+  ],
+  "column_gap_mm": 58.75,
+  "bracket_inset_mm": 9.6,
+  "corner_clearance_mm": 0.5,
+  "edge_joints_per_face": 6,
+  "screw_beams": 12,
+  "corners_per_face": 4,
+  "contours": 68,
+  "spiral_closed": true,
+  "dxf_error_mm": 0.0,
+  "mesh_error_mm": 0.0005524271728341457,
+  "m6_bore_mm": 6.5
+}

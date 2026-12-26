@@ -1,0 +1,219 @@
+beam:
+    extension_mm: 3.2
+    gap_mm: 5
+    runner_mm: 11.2
+beam_span_mm: 197.0
+bip_39_2_word_array:
+- project
+- floor
+bip_39_2_word_no_space: projectfloor
+bip_39_2_word_space: project floor
+bip_39_2_word_underscore: project_floor
+bip_39_3_word_array:
+- project
+- floor
+- swamp
+bip_39_3_word_no_space: projectfloorswamp
+bip_39_3_word_space: project floor swamp
+bip_39_3_word_underscore: project_floor_swamp
+bip_39_4_word_array:
+- project
+- floor
+- swamp
+- shrug
+bip_39_4_word_no_space: projectfloorswampshrug
+bip_39_4_word_space: project floor swamp shrug
+bip_39_4_word_underscore: project_floor_swamp_shrug
+bip_39_full_array:
+- project
+- floor
+- swamp
+- shrug
+- price
+- void
+- apart
+- royal
+- much
+- miracle
+- noise
+- yellow
+bip_39_full_no_space: projectfloorswampshrugpricevoidapartroyalmuchmiraclenoiseyellow
+bip_39_full_space: project floor swamp shrug price void apart royal much miracle noise
+    yellow
+bip_39_full_underscore: project_floor_swamp_shrug_price_void_apart_royal_much_miracle_noise_yellow
+directory: parts/oobb_organization_storage_drawer_unit_joiner_beam_6_mm_face_5_mm_gap_v210
+face_mm: 6.0
+id: oobb_organization_storage_drawer_unit_joiner_beam_6_mm_face_5_mm_gap_v210
+id_no_class: oobb_organization_storage_drawer_unit_joiner_beam_6_mm_face_5_mm_gap_v210
+id_no_size: oobb_organization_storage_drawer_unit_joiner_beam_6_mm_face_5_mm_gap_v210
+id_no_type: oobb_organization_storage_drawer_unit_joiner_beam_6_mm_face_5_mm_gap_v210
+is_default: false
+kind: joiner_beam
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_organization_storage_drawer_unit_joiner_beam_6_mm_face_5_mm_gap_v210
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_organization_storage_drawer_unit_joiner_beam_6_mm_face_5_mm_gap_v210
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_organization_storage_drawer_unit_joiner_beam_6_mm_face_5_mm_gap_v210
+md5: ac0b2f6ce3aaa7eb0295e59111ae577f
+md5_10: ac0b2f6ce3
+md5_10_upper: AC0B2F6CE3
+md5_5: ac0b2
+md5_5_upper: AC0B2
+md5_6: ac0b2f
+md5_6_alpha: 6pnvzn
+md5_6_alpha_legacy: 6pnvz
+md5_6_alpha_upper: 6PNVZN
+md5_6_upper: AC0B2F
+name: Oobb Organization Storage Drawer Unit Joiner Beam 6 Mm Face 5 Mm Gap V210
+name_no_class: Oobb Organization Storage Drawer Unit Joiner Beam 6 Mm Face 5 Mm Gap
+    V210
+name_no_size: Oobb Organization Storage Drawer Unit Joiner Beam 6 Mm Face 5 Mm Gap
+    V210
+name_no_type: Oobb Organization Storage Drawer Unit Joiner Beam 6 Mm Face 5 Mm Gap
+    V210
+oobb_details:
+    beam:
+        extension_mm: 3.2
+        gap_mm: 5
+        runner_mm: 11.2
+    beam_span_mm: 197.0
+    face_mm: 6.0
+    is_default: false
+    kind: joiner_beam
+    original_beam:
+        original_panel_mm: 6.0
+        original_span_mm: 197.0
+        stem_width_mm: 2.6
+    part_role: joiner_beam
+    product_name: V210 beam for 6 mm faces, 5 mm gap, 197 mm span
+    style: ai_version_210
+    taxonomy_1: oobb
+    taxonomy_2: organization
+    taxonomy_3: storage
+    taxonomy_4: drawer_unit
+    taxonomy_5: joiner_beam
+    taxonomy_6: 6_mm_face_5_mm_gap
+    taxonomy_7: v210
+    variant: joiner-beam-5-6mm
+    version: 210
+oomp_key: oomp_oobb_organization_storage_drawer_unit_joiner_beam_6_mm_face_5_mm_gap_v210
+original_beam:
+    original_panel_mm: 6.0
+    original_span_mm: 197.0
+    stem_width_mm: 2.6
+part_role: joiner_beam
+product_name: V210 beam for 6 mm faces, 5 mm gap, 197 mm span
+style: ai_version_210
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: organization
+taxonomy_2_capital: Organization
+taxonomy_2_first_letter: o
+taxonomy_2_first_letter_upper: O
+taxonomy_2_length_1: o
+taxonomy_2_length_2: or
+taxonomy_2_length_3: org
+taxonomy_2_length_4: orga
+taxonomy_2_length_5: organ
+taxonomy_2_upper: ORGANIZATION
+taxonomy_2_upper_length_1: O
+taxonomy_2_upper_length_2: OR
+taxonomy_2_upper_length_3: ORG
+taxonomy_2_upper_length_4: ORGA
+taxonomy_2_upper_length_5: ORGAN
+taxonomy_3: storage
+taxonomy_3_capital: Storage
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: st
+taxonomy_3_length_3: sto
+taxonomy_3_length_4: stor
+taxonomy_3_length_5: stora
+taxonomy_3_upper: STORAGE
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: ST
+taxonomy_3_upper_length_3: STO
+taxonomy_3_upper_length_4: STOR
+taxonomy_3_upper_length_5: STORA
+taxonomy_4: drawer_unit
+taxonomy_4_capital: Drawer Unit
+taxonomy_4_first_letter: d
+taxonomy_4_first_letter_upper: D
+taxonomy_4_length_1: d
+taxonomy_4_length_2: dr
+taxonomy_4_length_3: dra
+taxonomy_4_length_4: draw
+taxonomy_4_length_5: drawe
+taxonomy_4_upper: DRAWER_UNIT
+taxonomy_4_upper_length_1: D
+taxonomy_4_upper_length_2: DR
+taxonomy_4_upper_length_3: DRA
+taxonomy_4_upper_length_4: DRAW
+taxonomy_4_upper_length_5: DRAWE
+taxonomy_5: joiner_beam
+taxonomy_5_capital: Joiner Beam
+taxonomy_5_first_letter: j
+taxonomy_5_first_letter_upper: J
+taxonomy_5_length_1: j
+taxonomy_5_length_2: jo
+taxonomy_5_length_3: joi
+taxonomy_5_length_4: join
+taxonomy_5_length_5: joine
+taxonomy_5_upper: JOINER_BEAM
+taxonomy_5_upper_length_1: J
+taxonomy_5_upper_length_2: JO
+taxonomy_5_upper_length_3: JOI
+taxonomy_5_upper_length_4: JOIN
+taxonomy_5_upper_length_5: JOINE
+taxonomy_6: 6_mm_face_5_mm_gap
+taxonomy_6_capital: 6 mm Face 5 mm Gap
+taxonomy_6_first_letter: '6'
+taxonomy_6_first_letter_upper: '6'
+taxonomy_6_length_1: '6'
+taxonomy_6_length_2: '6_'
+taxonomy_6_length_3: 6_m
+taxonomy_6_length_4: 6_mm
+taxonomy_6_length_5: 6_mm_
+taxonomy_6_upper: 6_MM_FACE_5_MM_GAP
+taxonomy_6_upper_length_1: '6'
+taxonomy_6_upper_length_2: '6_'
+taxonomy_6_upper_length_3: 6_M
+taxonomy_6_upper_length_4: 6_MM
+taxonomy_6_upper_length_5: 6_MM_
+taxonomy_7: v210
+taxonomy_7_capital: V210
+taxonomy_7_first_letter: v
+taxonomy_7_first_letter_upper: V
+taxonomy_7_length_1: v
+taxonomy_7_length_2: v2
+taxonomy_7_length_3: v21
+taxonomy_7_length_4: v210
+taxonomy_7_length_5: v210
+taxonomy_7_upper: V210
+taxonomy_7_upper_length_1: V
+taxonomy_7_upper_length_2: V2
+taxonomy_7_upper_length_3: V21
+taxonomy_7_upper_length_4: V210
+taxonomy_7_upper_length_5: V210
+taxonomy_8: ''
+taxonomy_9: ''
+variant: joiner-beam-5-6mm
+version: 210

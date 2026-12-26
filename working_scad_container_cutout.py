@@ -3,86 +3,39 @@ import math
 import oobb
 
 
+def trim_top_keys(plan):
+    """Cut flush with the long top edge, leaving the regular panel stock intact."""
+    y=plan["trim"]["cut_y"]
+    length=plan["repeat"][0]
+    return f'translate([-20,-20,-1]) cube([{length+40},{20+y},{plan["face"]+2}]);'
+
+
+def plywood_drills(b):
+    """Local board axes are length, depth and stock thickness."""
+    d,t=b["depth"],b["thickness"]
+    holes=[]
+    for u in b["cross"]:
+        for z in (b["cross_z"],d-b["cross_z"]):
+            holes.append(f"translate([{u}, {z}, -1]) cylinder(d=10,h={t+2});")
+        for z,sign in ((-1,-90),(d+1,90)):
+            holes.append(f"translate([{u},{z},{t/2}]) rotate([{sign},0,0]) cylinder(d=6.6,h=24);")
+    return "\n".join(holes)
+
+
+def mount_holes(thing, cfg, reach):
+    """M3 flat head from the print bed and a transverse wood screw."""
+    oobb.append_full(thing,type="negative",shape="oobb_screw_countersunk",m="",
+        radius_name="m3",depth=cfg["screw_length"],hole=True,nut_include=False,
+        include_nut=False,clearance=["top"],overhang=False,zz="none",rot=[0,180,0],pos=[0,0,0])
+    oobb.append_full(thing,type="negative",shape="cylinder",m="",
+        r=cfg["pilot_diameter"]/2,h=cfg["wing"]+2,rot=[0,90,0],
+        pos=[reach-0.5,0,cfg["flange"]+cfg["pilot_depth_position"]])
+
+
 def cut(pos, thing, **kwargs):
-    """Complete V9 removals, independent of every frozen connector profile."""
+    """Complete V210 removals, independent of every frozen connector profile."""
     p=kwargs
-    component=p['v9_component']
-    if component == 'strip_label':
-        x, y, z = pos
-        oobb.append_full(thing, type='negative', shape='text', m='',
-                         text=p['label'], font='Arial:style=Bold', size=p['size'],
-                         height=p['depth']+.1, depth=p['depth']+.1,
-                         halign='center', valign='center', pos=[x,y,z-p['depth']])
-        return
-    if component=='sample_window':
-        x0,y0,x1,y1=p['sample_bounds']
-        for x,y,w,h in [(-500,-500,x0+500,1000),(x1,-500,500,1000),
-                        (-500,-500,1000,y0+500),(-500,y1,1000,500)]:
-            oobb.append_full(thing,type='negative',shape='cube',m='',
-                size=[w,h,500],pos=[x,y,-100])
-        return
-    if component=='joiner_corner_paths':
-        j=p['corner_fixing'];axis=p['joiner_beam_axis'];length=p['rail_length']
-        offset=max(c['x'] for c in p['frame']['corner_holes'])-max(m['x'] for m in p['frame_mounts'])
-        station=j['backer_depth']-j['nut_recess']
-        reach=j['screw_length']-j['joining_plate_thickness']+j['screw_reference_recess']-p['panel_thickness']
-        for rear in [False,True]:
-            for x in [-offset,offset]:
-                for radius,start,depth in [(oobb.gv('hole_radius_m3','3dpr'),-.1,reach+.3),
-                    (oobb.gv('nut_radius_m3','true')+j['beam_clearance'],station-j['beam_clearance'],
-                     oobb.gv('nut_depth_m3','true')+2*j['beam_clearance'])]:
-                    oobb.append_full(thing,type='negative',shape='cylinder',m='',radius=radius,h=depth,
-                        rot=[-90 if rear else 90,0,0],
-                        pos=[x,-length+start if rear else -start,axis+8])
-        return
-    if component in ('joining_plate','joiner_backer'):
-        j=p['corner_fixing'];part=p['joining_plate']
-        for x0,y0,z0,x1,y1,z1,radius in p['reliefs']:
-            size=[x1-x0,y1-y0,z1-z0]
-            if radius:
-                oobb.append_full(thing,type='negative',shape='rounded_rectangle',m='',
-                    size=size,radius=radius,pos=[(x0+x1)/2,(y0+y1)/2,z0])
-            else:
-                oobb.append_full(thing,type='negative',shape='cube',m='',size=size,pos=[x0,y0,z0])
-        for x,y in part['holes']:
-            if component=='joining_plate':
-                oobb.append_full(thing,type='negative',shape='oobb_screw_countersunk',m='',
-                    mode='3dpr',radius_name='m3',depth=part['size'][2]+.2,hole=True,
-                    nut_include=False,include_nut=False,clearance=['top'],overhang=True,
-                    zz='none',rot=[180,0,0],pos=[x,y,j['countersink_setback']])
-            else:
-                oobb.append_full(thing,type='negative',shape='oobb_hole',m='',mode='3dpr',
-                    radius_name='m3',depth=j['backer_depth']+.4,pos=[x,-y,-.2])
-                # Local +Z points out of the open nut-loading face. The two OOBB
-                # overhang layers transition from the hex seat into the shaft bore.
-                oobb.append_full(thing,type='negative',shape='oobb_nut',m='',mode='3dpr',
-                    radius_name='m3',depth=j['nut_recess'],zz='bottom',clearance='top',
-                    overhang=True,rot=[180,0,0],pos=[x,-y,j['nut_recess']])
-        return
-    if component=='joiner_nut_reference':
-        oobb.append_full(thing,type='negative',shape='oobb_hole',m='',
-            mode='true',radius_name='m3',depth=oobb.gv('nut_depth_m3','true')+.2,
-            pos=[0,0,-.1])
-        return
-    if component=='frame_face':
-        q=p['frame']
-        d=q['plate_thickness']+q['floor_support_projection']+.2
-        for row in range(q['row']):
-            y=q['opening_origin_y']+row*q['pitch_y']
-            for col in range(q['column']):
-                x=(col-(q['column']-1)/2)*q['pitch_x']
-                for width,height in [(q['opening_width'],q['depth_lip']),
-                                    (q['opening_width']-2*q['inset_lip'],q['opening_height'])]:
-                    oobb.append_full(thing,type='negative',shape='rounded_rectangle',m='',
-                        size=[width,height,d],radius=q['lip_cutout_radius'],pos=[x,y+height/2,-.1])
-        for hole in q['corner_holes']:
-            oobb.append_full(thing,type='negative',shape='oobb_hole',m='',radius_name=q['corner_hole_size'],
-                depth=q['plate_thickness']+.2,pos=[hole['x'],hole['y'],-.1])
-        for r in p['frame_mounts']:
-            oobb.append_full(thing,**dict(p,type='negative',shape='cube',m='',
-                size=[p['receiver_hole_width'],p['receiver_hole_height'],p['panel_thickness']+.2],
-                pos=[r['x']-p['receiver_hole_width']/2,r['hole_y']-p['receiver_hole_height']/2,-.1]))
-        return
+    component=p['component']
     if component=='front_upper_support':
         if p.get('suppress_markings'):return
         oobb.append_full(thing,**dict(p,type='negative',shape='text',m='',
@@ -235,103 +188,67 @@ def cut(pos, thing, **kwargs):
                 r=relief['radius'],h=f+.2,pos=[relief['x'],relief['y'],-.1])
 
 
-def floor_stop(thing,**p):
-    feature=p['floor_support_feature']
-    width,root,depth=feature['envelope']
-    if p.get('face_stop_profile')=='inside_flat':
-        web=p['plate_thickness']
-        # Grow the lead-in toward the inner web face. At that plane the
-        # catch ends square; only the level bearing shelf continues inward.
-        rise=min(p['catch_tab_height'],web)
-        points=[[root-rise-.1,-.1],[root+.1,-.1],[root+.1,web+.1]]
-        if feature['kind']=='floor':
-            oobb.append_full(thing,type='negative',shape='cube',m='',
-                size=[width+.2,root,depth-web+.1],
-                pos=[feature['pos'][0]-.1,feature['pos'][1]+p['floor_support_thickness'],web])
-    elif feature['kind']=='top_catch':
-        # Sloped stop underside: each successive print layer is narrower.
-        points=[[root+.1,-.1],[root+.1,depth+.1],[root-depth-.1,depth+.1]]
-    else:
-        thick=p['floor_support_thickness']
-        chamfer=p['floor_support_tip_chamfer']
-        # The bearing roof is horizontal in service. The bed-facing lower
-        # surface rises at 45 degrees, then stays thin and bevels at the tip.
-        points=[[root+.1,-.1],[root+.1,depth+.1],
-                [thick-chamfer-.1,depth+.1],[thick,depth-chamfer],
-                [thick,feature['ramp_end_z']]]
-    p3={
-        **copy.deepcopy(p),'type':'negative','shape':'polygon','m':'',
-        'points':points,'height':width+.2,'depth':width+.2,
-        'rot':[90,0,90],
-        'pos':[feature['pos'][0]-.1,feature['pos'][1],0],
-    }
-    oobb.append_full(thing,**p3)
-
-# Cabinet shop axes match the face CAD: X across, Y down, Z front to rear.
-CABINET_CUTS = """
-module cap_bores() {
-  for (back=[0,1], x=cap_retainer_x)
-    translate([x,t/2,back*depth]) rotate([0,back?180:0,0])
-      translate([0,0,-.01]) cylinder(d=2.5,h=16.01);
-  for (side=[-1,1], i=[0:4])
-    translate([side*(inside_w/2+t/2),0,stations[i]]) rotate([-90,0,0])
-      if (i%2==0) translate([0,0,-.01]) cylinder(d=6.1,h=8.01);
-      else {
-        translate([0,0,-.01]) cylinder(d=4,h=t+.02);
-        translate([0,0,t-1.5]) cylinder(d1=4,d2=7.02,h=1.51);
-      }
-}
-module side_bores() {
-  for (bottom=[0,1], i=[0:4])
-    translate([t/2,bottom*inside_h,stations[i]]) rotate([bottom?90:-90,0,0])
-      translate([0,0,-.01]) cylinder(d=i%2?2.5:6.1,h=i%2?21.01:17.01);
-  for (back=[0,1], y=retainer_y)
-    translate([t/2,y,back*depth]) rotate([0,back?180:0,0])
-      translate([0,0,-.01]) cylinder(d=2.5,h=16.01);
-}
-"""
-
-BEAM_JOINT_CUTS = """
+BEAM_JOINT_BASE = """
 module joint_bores(holes,wood,access) {
   for(slot=access) hull()
     for(y=[slot[1],slot[2]]) translate([slot[0],y,-.05]) cylinder(r=slot[3],h=tie_t+.1);
   // Leave the OOBB countersink and pilot cheeks of each native adapter intact.
   for(p=holes) translate([p[0],p[1],-.05]) cylinder(d=7,h=tie_t+.1);
-  if(len(wood)) translate(wood) {
-    translate([0,0,-.05]) cylinder(d=4,h=tie_t+.1);
-    translate([0,0,-.01]) cylinder(d1=7.02,d2=4,h=1.51);
-  }
+"""
+def bay_opening(cx, top, width, height, face):
+    """One V210 stepped drawer passage including both flat retention tabs."""
+    from shapely.geometry import box
+    radius = face["lip_cutout_radius"]
+    def rounded(w,h):
+        return box(cx-w/2+radius, top+radius, cx+w/2-radius, top+h-radius).buffer(radius, quad_segs=6)
+    opening = rounded(width,face["depth_lip"]).union(rounded(width-2*face["inset_lip"],height))
+    for x in (cx-face["catch_tab_width"]/2,cx+face["catch_tab_width"]/2-face["floor_support_tab_width"]):
+        opening = opening.difference(box(x,top-1,x+face["floor_support_tab_width"],top+face["catch_tab_height"]))
+    return opening
+
+
+def array_cuts(p,face):
+    from shapely.geometry import box
+    d = p["settings"]
+    for row in range(d["rows"]):
+        for col in range(d["columns"]):
+            yield bay_opening(p["first"][0]+col*p["pitch"][0],p["row_tops"][row],
+                              *p["opening"],face)
+    a = p["hole"]/2
+    for m in p["mounts"]:
+        x,y = m["x"],m["y"]
+        yield box(x-a,y-a,x+a,y+a)
+
+
+def corner_clearance(p):
+    from shapely.geometry import box
+    from shapely import affinity
+    t = p["stock"]
+    for sx in (1,-1):
+        for sy in (1,-1):
+            for w,h in ((p["arm"],p["relief"]),(p["relief"],p["arm"])):
+                yield affinity.translate(affinity.scale(box(0,0,t+w,t+h),sx,sy,origin=(0,0)),
+                                         0 if sx==1 else p["W"],0 if sy==1 else p["H"])
+
+
+M6_JOINT_CUTS = BEAM_JOINT_BASE + """
+  translate(wood) m6_tool();
 }
 """
 
 
-def array_laser_gaps(p, cfg, units, strips, clearance):
-    """Keep the tier seams open across each drawer and clear the ends of the flat bars."""
-    from shapely.geometry import box
+def plywood_m6(thing, centre, thickness):
+    oobb.append_full(thing,type="positive",shape="oobb_hole",m="",mode="3dpr",
+                     radius_name="m6",depth=thickness+.2,pos=[*centre,-.1])
 
-    q = p["frame"]
-    bottom_row = max(y for _, y in units)
-    for ux, uy in units:
-        if uy == bottom_row:
-            continue
-        seam_y = uy + q["height_total"] / 2
-        for col in range(p["column"]):
-            x = ux + (col - (p["column"] - 1) / 2) * q["pitch_x"]
-            gap = box(
-                x - q["opening_width"] / 2, seam_y, x + q["opening_width"] / 2, seam_y + cfg["runner_mm"]
-            )
-            for mat in strips:
-                bx, by = mat[:2, 3]
-                if (
-                    abs(by - seam_y) < 0.001
-                    and x - q["opening_width"] / 2 < bx < x + q["opening_width"] / 2
-                ):
-                    gap = gap.union(
-                        box(
-                            bx - clearance,
-                            by - clearance,
-                            bx + cfg["runner_width_mm"] + clearance,
-                            by + cfg["runner_mm"] + clearance,
-                        )
-                    )
-            yield gap
+
+def staggered_voids(s,centres,keys):
+    """Rear and front sheets share the same stepped lips and square centres."""
+    from shapely.geometry import box
+    for key in keys:
+        yield key.buffer(s["seam"],join_style="mitre")
+    for top in s.get("opening_tops",[]):
+        yield bay_opening(s["repeat"][0]/2,top,*s["opening"],s["face"])
+    r=s["hole"]/2
+    for x,y in centres:
+        yield box(x-r,y-r,x+r,y+r)

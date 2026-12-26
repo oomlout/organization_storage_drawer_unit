@@ -1,0 +1,12 @@
+{
+  "meshes": true,
+  "source_id": "oobb_part_organize_shelf_bracket_corner_l_12_mm_stock_m6_long_30_mm_offset_19_mm_depth",
+  "repository": "oomlout_oobb_part_organize_shelf_unit_version_5",
+  "sha256": "e722e96339cc6d13c1be97cd8e697371772dcaee3697f96b633dbcf4a69d70f5",
+  "size_mm": [
+    45.2,
+    45.2,
+    19.0
+  ],
+  "bodies": 1
+}

@@ -1,0 +1,77 @@
+board,operation,from_left_or_top_mm,from_front_mm,depth_mm,diameter_mm
+top,barrel through,36.0,16,12,10
+top,edge bore at 6 mm midline,36.0,0,23,6.6
+top,barrel through,36.0,193.0,12,10
+top,edge bore at 6 mm midline,36.0,209.0,23,6.6
+top,barrel through,557.0,16,12,10
+top,edge bore at 6 mm midline,557.0,0,23,6.6
+top,barrel through,557.0,193.0,12,10
+top,edge bore at 6 mm midline,557.0,209.0,23,6.6
+top,pilot to match screw on scrap,115.5,14,8,test
+top,pilot to match screw on scrap,115.5,195.0,8,test
+top,pilot to match screw on scrap,206.0,14,8,test
+top,pilot to match screw on scrap,206.0,195.0,8,test
+top,pilot to match screw on scrap,296.5,14,8,test
+top,pilot to match screw on scrap,296.5,195.0,8,test
+top,pilot to match screw on scrap,387.0,14,8,test
+top,pilot to match screw on scrap,387.0,195.0,8,test
+top,pilot to match screw on scrap,477.5,14,8,test
+top,pilot to match screw on scrap,477.5,195.0,8,test
+right,barrel through,24.0,16,12,10
+right,edge bore at 6 mm midline,24.0,0,23,6.6
+right,barrel through,24.0,193.0,12,10
+right,edge bore at 6 mm midline,24.0,209.0,23,6.6
+right,barrel through,620.0,16,12,10
+right,edge bore at 6 mm midline,620.0,0,23,6.6
+right,barrel through,620.0,193.0,12,10
+right,edge bore at 6 mm midline,620.0,209.0,23,6.6
+right,pilot to match screw on scrap,61.0,14,8,test
+right,pilot to match screw on scrap,61.0,195.0,8,test
+right,pilot to match screw on scrap,167.5,14,8,test
+right,pilot to match screw on scrap,167.5,195.0,8,test
+right,pilot to match screw on scrap,274.0,14,8,test
+right,pilot to match screw on scrap,274.0,195.0,8,test
+right,pilot to match screw on scrap,380.5,14,8,test
+right,pilot to match screw on scrap,380.5,195.0,8,test
+right,pilot to match screw on scrap,487.0,14,8,test
+right,pilot to match screw on scrap,487.0,195.0,8,test
+right,pilot to match screw on scrap,593.5,14,8,test
+right,pilot to match screw on scrap,593.5,195.0,8,test
+bottom,barrel through,36.0,16,12,10
+bottom,edge bore at 6 mm midline,36.0,0,23,6.6
+bottom,barrel through,36.0,193.0,12,10
+bottom,edge bore at 6 mm midline,36.0,209.0,23,6.6
+bottom,barrel through,557.0,16,12,10
+bottom,edge bore at 6 mm midline,557.0,0,23,6.6
+bottom,barrel through,557.0,193.0,12,10
+bottom,edge bore at 6 mm midline,557.0,209.0,23,6.6
+bottom,pilot to match screw on scrap,115.5,14,8,test
+bottom,pilot to match screw on scrap,115.5,195.0,8,test
+bottom,pilot to match screw on scrap,206.0,14,8,test
+bottom,pilot to match screw on scrap,206.0,195.0,8,test
+bottom,pilot to match screw on scrap,296.5,14,8,test
+bottom,pilot to match screw on scrap,296.5,195.0,8,test
+bottom,pilot to match screw on scrap,387.0,14,8,test
+bottom,pilot to match screw on scrap,387.0,195.0,8,test
+bottom,pilot to match screw on scrap,477.5,14,8,test
+bottom,pilot to match screw on scrap,477.5,195.0,8,test
+left,barrel through,24.0,16,12,10
+left,edge bore at 6 mm midline,24.0,0,23,6.6
+left,barrel through,24.0,193.0,12,10
+left,edge bore at 6 mm midline,24.0,209.0,23,6.6
+left,barrel through,620.0,16,12,10
+left,edge bore at 6 mm midline,620.0,0,23,6.6
+left,barrel through,620.0,193.0,12,10
+left,edge bore at 6 mm midline,620.0,209.0,23,6.6
+left,pilot to match screw on scrap,61.0,14,8,test
+left,pilot to match screw on scrap,61.0,195.0,8,test
+left,pilot to match screw on scrap,167.5,14,8,test
+left,pilot to match screw on scrap,167.5,195.0,8,test
+left,pilot to match screw on scrap,274.0,14,8,test
+left,pilot to match screw on scrap,274.0,195.0,8,test
+left,pilot to match screw on scrap,380.5,14,8,test
+left,pilot to match screw on scrap,380.5,195.0,8,test
+left,pilot to match screw on scrap,487.0,14,8,test
+left,pilot to match screw on scrap,487.0,195.0,8,test
+left,pilot to match screw on scrap,593.5,14,8,test
+left,pilot to match screw on scrap,593.5,195.0,8,test

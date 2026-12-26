@@ -1,0 +1,11 @@
+{
+  "meshes": true,
+  "installed": 474,
+  "passages": 72,
+  "candidate_pairs": 2864,
+  "unique_boolean_checks": 500,
+  "max_intersection_mm3": 0.0,
+  "plates": 15,
+  "print_runs": 45,
+  "warnings": []
+}

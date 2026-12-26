@@ -1,0 +1,9 @@
+{
+  "meshes": true,
+  "extension_mm": 2.2,
+  "gap_mm": 4,
+  "runner_mm": 10.2,
+  "bodies": 1,
+  "measured_width_mm": 10.2,
+  "face_overlap_mm3": 0.0
+}

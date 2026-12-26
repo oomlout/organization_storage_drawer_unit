@@ -1,0 +1,15 @@
+taxonomy_1: oobb
+taxonomy_2: organization
+taxonomy_3: storage
+taxonomy_4: drawer_unit
+taxonomy_5: modular_wrap
+taxonomy_6: workshop_214
+taxonomy_7: v210
+setup:
+  name: Workshop 214
+  bin: '214'
+  columns: 6
+  rows: 6
+oobb_type: modular_wrap
+run_scad: true
+run_solidcraft: false

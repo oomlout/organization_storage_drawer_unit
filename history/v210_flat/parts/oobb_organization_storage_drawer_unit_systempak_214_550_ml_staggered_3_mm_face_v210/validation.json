@@ -1,0 +1,35 @@
+{
+  "meshes": true,
+  "size_mm": [
+    103.9,
+    113.9,
+    1.5
+  ],
+  "bodies": 1,
+  "lip_wall_mm": 2.8,
+  "lip_overlap_mm": 2.6,
+  "square_count": 6,
+  "min_wall_mm": 2.0,
+  "key_gap_mm": 0.2,
+  "side_overlap_mm2": 799.089,
+  "stack_height_mm": 7.5,
+  "mixed": {
+    "shared_beams": 24,
+    "minimum_seam_mm": 0.2,
+    "installed_checks": 624,
+    "max_overlap_mm3": 0.0,
+    "tile_overlap_mm3": 0.0,
+    "cap_stems_checked": 48,
+    "open_drawer_sweeps": 22,
+    "passage_overlap_mm3": 0.0,
+    "slice": {
+      "project_sha256": "87ca7c4a282cf1d9155cc72932de82886a986b3e68d7bf5640dfc0066dff2dd3",
+      "sliced_plates": 2,
+      "sliced_objects": 13,
+      "checked_filament_slots": [
+        2
+      ],
+      "warnings": {}
+    }
+  }
+}

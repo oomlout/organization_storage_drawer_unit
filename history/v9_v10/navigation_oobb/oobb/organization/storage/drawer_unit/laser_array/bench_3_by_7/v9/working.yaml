@@ -1,0 +1,936 @@
+bip_39_2_word_array:
+- animal
+- thumb
+bip_39_2_word_no_space: animalthumb
+bip_39_2_word_space: animal thumb
+bip_39_2_word_underscore: animal_thumb
+bip_39_3_word_array:
+- animal
+- thumb
+- job
+bip_39_3_word_no_space: animalthumbjob
+bip_39_3_word_space: animal thumb job
+bip_39_3_word_underscore: animal_thumb_job
+bip_39_4_word_array:
+- animal
+- thumb
+- job
+- tonight
+bip_39_4_word_no_space: animalthumbjobtonight
+bip_39_4_word_space: animal thumb job tonight
+bip_39_4_word_underscore: animal_thumb_job_tonight
+bip_39_full_array:
+- animal
+- thumb
+- job
+- tonight
+- foster
+- boil
+- adapt
+- south
+- lend
+- super
+- pair
+- juice
+bip_39_full_no_space: animalthumbjobtonightfosterboiladaptsouthlendsuperpairjuice
+bip_39_full_space: animal thumb job tonight foster boil adapt south lend super pair
+    juice
+bip_39_full_underscore: animal_thumb_job_tonight_foster_boil_adapt_south_lend_super_pair_juice
+column: 3
+container: packaging_takeaway_container_rectangle_100_ml_capacity_109_mm_width_86_mm_height_29_mm_depth_tamper_evident_systempak_209
+directory: parts/oobb_organization_storage_drawer_unit_laser_array_bench_3_by_7_v9
+drawer_count: 42
+id: oobb_organization_storage_drawer_unit_laser_array_bench_3_by_7_v9
+id_no_class: oobb_organization_storage_drawer_unit_laser_array_bench_3_by_7_v9
+id_no_size: oobb_organization_storage_drawer_unit_laser_array_bench_3_by_7_v9
+id_no_type: oobb_organization_storage_drawer_unit_laser_array_bench_3_by_7_v9
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_organization_storage_drawer_unit_laser_array_bench_3_by_7_v9
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_organization_storage_drawer_unit_laser_array_bench_3_by_7_v9
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_organization_storage_drawer_unit_laser_array_bench_3_by_7_v9
+md5: 091c2de07245c03200c6817ffb367c3c
+md5_10: 091c2de072
+md5_10_upper: 091C2DE072
+md5_5: 091c2
+md5_5_upper: 091C2
+md5_6: 091c2d
+md5_6_alpha: csodkv
+md5_6_alpha_legacy: csod
+md5_6_alpha_upper: CSODKV
+md5_6_upper: 091C2D
+name: Oobb Organization Storage Drawer Unit Laser Array Bench 3 By 7 V9
+name_no_class: Oobb Organization Storage Drawer Unit Laser Array Bench 3 By 7 V9
+name_no_size: Oobb Organization Storage Drawer Unit Laser Array Bench 3 By 7 V9
+name_no_type: Oobb Organization Storage Drawer Unit Laser Array Bench 3 By 7 V9
+oobb_details:
+    column: 3
+    container: packaging_takeaway_container_rectangle_100_ml_capacity_109_mm_width_86_mm_height_29_mm_depth_tamper_evident_systempak_209
+    drawer_count: 42
+    part_role: laser_array
+    plan:
+        H: 425.0
+        W: 425.0
+        arm: 32.1
+        bin_spec:
+            across: 86
+            capacity_ml: 100
+            container: packaging_takeaway_container_rectangle_100_ml_capacity_109_mm_width_86_mm_height_29_mm_depth_tamper_evident_systempak_209
+            depth: 109
+            height: 29
+        boards:
+        -   h: 12
+            length: 413.0
+            side: Top
+            w: 413.0
+            x: 0
+            y: 0
+        -   h: 413.0
+            length: 413.0
+            side: Right
+            w: 12
+            x: 413.0
+            y: 0
+        -   h: 12
+            length: 413.0
+            side: Bottom
+            w: 413.0
+            x: 12
+            y: 413.0
+        -   h: 413.0
+            length: 413.0
+            side: Left
+            w: 12
+            x: 0
+            y: 12
+        bracket:
+            channel_clearance: 0.2
+            grip: 15
+            hole_diameter: 6.6
+            id: oobb_part_organize_shelf_bracket_corner_l_12_mm_stock_m6_long_30_mm_offset_19_mm_depth
+            offset: 30
+            plate: 4
+            radius: 7.6
+            stock: 12
+        cap_insets:
+            bottom: 10.5
+            top: 13.6
+        column_gap: 58.75
+        corners:
+        -   turn: 0
+            x: 6.0
+            y: 6.0
+        -   turn: 90
+            x: 419.0
+            y: 6.0
+        -   turn: 180
+            x: 419.0
+            y: 419.0
+        -   turn: 270
+            x: 6.0
+            y: 419.0
+        count: 42
+        depth: 209
+        face:
+        - 400.0
+        - 400.0
+        first:
+        - 66.25
+        - 39.900000000000006
+        hole: 5.2
+        inset: 9.6
+        joint_pitch: 15.6
+        margins:
+            end: 27.9
+            side: 10.5
+        mounts:
+        -   screw: true
+            support: false
+            x: 21.6
+            y: 59.9
+        -   screw: false
+            support: false
+            x: 110.9
+            y: 59.9
+        -   screw: false
+            support: false
+            x: 167.85
+            y: 59.9
+        -   screw: false
+            support: false
+            x: 257.15
+            y: 59.9
+        -   screw: false
+            support: false
+            x: 314.1
+            y: 59.9
+        -   screw: true
+            support: false
+            x: 403.4
+            y: 59.9
+        -   screw: true
+            support: false
+            x: 21.6
+            y: 101.4
+        -   screw: false
+            support: false
+            x: 110.9
+            y: 101.4
+        -   screw: false
+            support: false
+            x: 167.85
+            y: 101.4
+        -   screw: false
+            support: false
+            x: 257.15
+            y: 101.4
+        -   screw: false
+            support: false
+            x: 314.1
+            y: 101.4
+        -   screw: true
+            support: false
+            x: 403.4
+            y: 101.4
+        -   screw: false
+            support: false
+            x: 21.6
+            y: 159.075
+        -   screw: false
+            support: false
+            x: 110.9
+            y: 159.075
+        -   screw: false
+            support: false
+            x: 167.85
+            y: 159.075
+        -   screw: false
+            support: false
+            x: 257.15
+            y: 159.075
+        -   screw: false
+            support: false
+            x: 314.1
+            y: 159.075
+        -   screw: false
+            support: false
+            x: 403.4
+            y: 159.075
+        -   screw: false
+            support: false
+            x: 21.6
+            y: 216.75
+        -   screw: false
+            support: false
+            x: 110.9
+            y: 216.75
+        -   screw: false
+            support: false
+            x: 167.85
+            y: 216.75
+        -   screw: false
+            support: false
+            x: 257.15
+            y: 216.75
+        -   screw: false
+            support: false
+            x: 314.1
+            y: 216.75
+        -   screw: false
+            support: false
+            x: 403.4
+            y: 216.75
+        -   screw: false
+            support: false
+            x: 21.6
+            y: 274.425
+        -   screw: false
+            support: false
+            x: 110.9
+            y: 274.425
+        -   screw: false
+            support: false
+            x: 167.85
+            y: 274.425
+        -   screw: false
+            support: false
+            x: 257.15
+            y: 274.425
+        -   screw: false
+            support: false
+            x: 314.1
+            y: 274.425
+        -   screw: false
+            support: false
+            x: 403.4
+            y: 274.425
+        -   screw: true
+            support: false
+            x: 21.6
+            y: 332.1
+        -   screw: false
+            support: false
+            x: 110.9
+            y: 332.1
+        -   screw: false
+            support: false
+            x: 167.85
+            y: 332.1
+        -   screw: false
+            support: false
+            x: 257.15
+            y: 332.1
+        -   screw: false
+            support: false
+            x: 314.1
+            y: 332.1
+        -   screw: true
+            support: false
+            x: 403.4
+            y: 332.1
+        -   screw: true
+            support: false
+            x: 21.6
+            y: 373.6
+        -   screw: false
+            support: false
+            x: 110.9
+            y: 373.6
+        -   screw: false
+            support: false
+            x: 167.85
+            y: 373.6
+        -   screw: false
+            support: false
+            x: 257.15
+            y: 373.6
+        -   screw: false
+            support: false
+            x: 314.1
+            y: 373.6
+        -   screw: true
+            support: false
+            x: 403.4
+            y: 373.6
+        -   screw: true
+            support: true
+            turn: 90
+            x: 202.9
+            y: 25.6
+        -   screw: true
+            support: true
+            turn: 90
+            x: 222.1
+            y: 25.6
+        -   screw: true
+            support: true
+            turn: -90
+            x: 202.9
+            y: 402.5
+        -   screw: true
+            support: true
+            turn: -90
+            x: 222.1
+            y: 402.5
+        opening:
+        - 87.5
+        - 31.5
+        outer:
+        - 428.2
+        - 428.2
+        panel: 3.0
+        pitch:
+        - 146.25
+        - 52.28333333333333
+        plates:
+        -   holes:
+            -   - 21.6
+                - 59.9
+            -   - 21.6
+                - 101.4
+            m6:
+            - 6.0
+            - 80.65
+            part: plywood_double_m6
+            side: left
+        -   holes:
+            -   - 21.6
+                - 332.1
+            -   - 21.6
+                - 373.6
+            m6:
+            - 6.0
+            - 352.85
+            part: plywood_double_m6
+            side: left
+        -   holes:
+            -   - 403.4
+                - 59.9
+            -   - 403.4
+                - 101.4
+            m6:
+            - 419.0
+            - 80.65
+            part: plywood_double_m6
+            side: right
+        -   holes:
+            -   - 403.4
+                - 332.1
+            -   - 403.4
+                - 373.6
+            m6:
+            - 419.0
+            - 352.85
+            part: plywood_double_m6
+            side: right
+        -   holes:
+            -   - 202.9
+                - 25.6
+            -   - 222.1
+                - 25.6
+            m6:
+            - 212.5
+            - 6.0
+            part: plywood_seam_top_m6
+            side: top
+        -   holes:
+            -   - 202.9
+                - 402.5
+            -   - 222.1
+                - 402.5
+            m6:
+            - 212.5
+            - 419.0
+            part: plywood_seam_bottom_m6
+            side: bottom
+        relief: 2.0999999999999996
+        row_gap: 10.0
+        row_gaps:
+        - 10.0
+        - 26.175
+        - 26.175
+        - 26.175
+        - 26.175
+        - 10.0
+        row_tops:
+        - 39.9
+        - 81.4
+        - 139.075
+        - 196.75
+        - 254.425
+        - 312.1
+        - 353.6
+        runner_extension: 0
+        screw_extension: 0
+        settings:
+            across: 1.5
+            bin: '209'
+            clearance: 0.5
+            columns: 3
+            corner: 0.5
+            height: 400.0
+            name: Bench 3 by 7
+            rows: 7
+            shape: square
+            vertical: 2.5
+            width: 400.0
+        stock: 12
+        upright_pitch: 41.5
+    product_name: Bench 3 by 7
+    row: 7
+    style: ai_version_9
+    taxonomy_1: oobb
+    taxonomy_2: organization
+    taxonomy_3: storage
+    taxonomy_4: drawer_unit
+    taxonomy_5: laser_array
+    taxonomy_6: bench_3_by_7
+    taxonomy_7: v9
+    variant: laser-bench_3_by_7
+    version: 9
+oomp_key: oomp_oobb_organization_storage_drawer_unit_laser_array_bench_3_by_7_v9
+part_role: laser_array
+plan:
+    H: 425.0
+    W: 425.0
+    arm: 32.1
+    bin_spec:
+        across: 86
+        capacity_ml: 100
+        container: packaging_takeaway_container_rectangle_100_ml_capacity_109_mm_width_86_mm_height_29_mm_depth_tamper_evident_systempak_209
+        depth: 109
+        height: 29
+    boards:
+    -   h: 12
+        length: 413.0
+        side: Top
+        w: 413.0
+        x: 0
+        y: 0
+    -   h: 413.0
+        length: 413.0
+        side: Right
+        w: 12
+        x: 413.0
+        y: 0
+    -   h: 12
+        length: 413.0
+        side: Bottom
+        w: 413.0
+        x: 12
+        y: 413.0
+    -   h: 413.0
+        length: 413.0
+        side: Left
+        w: 12
+        x: 0
+        y: 12
+    bracket:
+        channel_clearance: 0.2
+        grip: 15
+        hole_diameter: 6.6
+        id: oobb_part_organize_shelf_bracket_corner_l_12_mm_stock_m6_long_30_mm_offset_19_mm_depth
+        offset: 30
+        plate: 4
+        radius: 7.6
+        stock: 12
+    cap_insets:
+        bottom: 10.5
+        top: 13.6
+    column_gap: 58.75
+    corners:
+    -   turn: 0
+        x: 6.0
+        y: 6.0
+    -   turn: 90
+        x: 419.0
+        y: 6.0
+    -   turn: 180
+        x: 419.0
+        y: 419.0
+    -   turn: 270
+        x: 6.0
+        y: 419.0
+    count: 42
+    depth: 209
+    face:
+    - 400.0
+    - 400.0
+    first:
+    - 66.25
+    - 39.900000000000006
+    hole: 5.2
+    inset: 9.6
+    joint_pitch: 15.6
+    margins:
+        end: 27.9
+        side: 10.5
+    mounts:
+    -   screw: true
+        support: false
+        x: 21.6
+        y: 59.9
+    -   screw: false
+        support: false
+        x: 110.9
+        y: 59.9
+    -   screw: false
+        support: false
+        x: 167.85
+        y: 59.9
+    -   screw: false
+        support: false
+        x: 257.15
+        y: 59.9
+    -   screw: false
+        support: false
+        x: 314.1
+        y: 59.9
+    -   screw: true
+        support: false
+        x: 403.4
+        y: 59.9
+    -   screw: true
+        support: false
+        x: 21.6
+        y: 101.4
+    -   screw: false
+        support: false
+        x: 110.9
+        y: 101.4
+    -   screw: false
+        support: false
+        x: 167.85
+        y: 101.4
+    -   screw: false
+        support: false
+        x: 257.15
+        y: 101.4
+    -   screw: false
+        support: false
+        x: 314.1
+        y: 101.4
+    -   screw: true
+        support: false
+        x: 403.4
+        y: 101.4
+    -   screw: false
+        support: false
+        x: 21.6
+        y: 159.075
+    -   screw: false
+        support: false
+        x: 110.9
+        y: 159.075
+    -   screw: false
+        support: false
+        x: 167.85
+        y: 159.075
+    -   screw: false
+        support: false
+        x: 257.15
+        y: 159.075
+    -   screw: false
+        support: false
+        x: 314.1
+        y: 159.075
+    -   screw: false
+        support: false
+        x: 403.4
+        y: 159.075
+    -   screw: false
+        support: false
+        x: 21.6
+        y: 216.75
+    -   screw: false
+        support: false
+        x: 110.9
+        y: 216.75
+    -   screw: false
+        support: false
+        x: 167.85
+        y: 216.75
+    -   screw: false
+        support: false
+        x: 257.15
+        y: 216.75
+    -   screw: false
+        support: false
+        x: 314.1
+        y: 216.75
+    -   screw: false
+        support: false
+        x: 403.4
+        y: 216.75
+    -   screw: false
+        support: false
+        x: 21.6
+        y: 274.425
+    -   screw: false
+        support: false
+        x: 110.9
+        y: 274.425
+    -   screw: false
+        support: false
+        x: 167.85
+        y: 274.425
+    -   screw: false
+        support: false
+        x: 257.15
+        y: 274.425
+    -   screw: false
+        support: false
+        x: 314.1
+        y: 274.425
+    -   screw: false
+        support: false
+        x: 403.4
+        y: 274.425
+    -   screw: true
+        support: false
+        x: 21.6
+        y: 332.1
+    -   screw: false
+        support: false
+        x: 110.9
+        y: 332.1
+    -   screw: false
+        support: false
+        x: 167.85
+        y: 332.1
+    -   screw: false
+        support: false
+        x: 257.15
+        y: 332.1
+    -   screw: false
+        support: false
+        x: 314.1
+        y: 332.1
+    -   screw: true
+        support: false
+        x: 403.4
+        y: 332.1
+    -   screw: true
+        support: false
+        x: 21.6
+        y: 373.6
+    -   screw: false
+        support: false
+        x: 110.9
+        y: 373.6
+    -   screw: false
+        support: false
+        x: 167.85
+        y: 373.6
+    -   screw: false
+        support: false
+        x: 257.15
+        y: 373.6
+    -   screw: false
+        support: false
+        x: 314.1
+        y: 373.6
+    -   screw: true
+        support: false
+        x: 403.4
+        y: 373.6
+    -   screw: true
+        support: true
+        turn: 90
+        x: 202.9
+        y: 25.6
+    -   screw: true
+        support: true
+        turn: 90
+        x: 222.1
+        y: 25.6
+    -   screw: true
+        support: true
+        turn: -90
+        x: 202.9
+        y: 402.5
+    -   screw: true
+        support: true
+        turn: -90
+        x: 222.1
+        y: 402.5
+    opening:
+    - 87.5
+    - 31.5
+    outer:
+    - 428.2
+    - 428.2
+    panel: 3.0
+    pitch:
+    - 146.25
+    - 52.28333333333333
+    plates:
+    -   holes:
+        -   - 21.6
+            - 59.9
+        -   - 21.6
+            - 101.4
+        m6:
+        - 6.0
+        - 80.65
+        part: plywood_double_m6
+        side: left
+    -   holes:
+        -   - 21.6
+            - 332.1
+        -   - 21.6
+            - 373.6
+        m6:
+        - 6.0
+        - 352.85
+        part: plywood_double_m6
+        side: left
+    -   holes:
+        -   - 403.4
+            - 59.9
+        -   - 403.4
+            - 101.4
+        m6:
+        - 419.0
+        - 80.65
+        part: plywood_double_m6
+        side: right
+    -   holes:
+        -   - 403.4
+            - 332.1
+        -   - 403.4
+            - 373.6
+        m6:
+        - 419.0
+        - 352.85
+        part: plywood_double_m6
+        side: right
+    -   holes:
+        -   - 202.9
+            - 25.6
+        -   - 222.1
+            - 25.6
+        m6:
+        - 212.5
+        - 6.0
+        part: plywood_seam_top_m6
+        side: top
+    -   holes:
+        -   - 202.9
+            - 402.5
+        -   - 222.1
+            - 402.5
+        m6:
+        - 212.5
+        - 419.0
+        part: plywood_seam_bottom_m6
+        side: bottom
+    relief: 2.0999999999999996
+    row_gap: 10.0
+    row_gaps:
+    - 10.0
+    - 26.175
+    - 26.175
+    - 26.175
+    - 26.175
+    - 10.0
+    row_tops:
+    - 39.9
+    - 81.4
+    - 139.075
+    - 196.75
+    - 254.425
+    - 312.1
+    - 353.6
+    runner_extension: 0
+    screw_extension: 0
+    settings:
+        across: 1.5
+        bin: '209'
+        clearance: 0.5
+        columns: 3
+        corner: 0.5
+        height: 400.0
+        name: Bench 3 by 7
+        rows: 7
+        shape: square
+        vertical: 2.5
+        width: 400.0
+    stock: 12
+    upright_pitch: 41.5
+product_name: Bench 3 by 7
+row: 7
+style: ai_version_9
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: organization
+taxonomy_2_capital: Organization
+taxonomy_2_first_letter: o
+taxonomy_2_first_letter_upper: O
+taxonomy_2_length_1: o
+taxonomy_2_length_2: or
+taxonomy_2_length_3: org
+taxonomy_2_length_4: orga
+taxonomy_2_length_5: organ
+taxonomy_2_upper: ORGANIZATION
+taxonomy_2_upper_length_1: O
+taxonomy_2_upper_length_2: OR
+taxonomy_2_upper_length_3: ORG
+taxonomy_2_upper_length_4: ORGA
+taxonomy_2_upper_length_5: ORGAN
+taxonomy_3: storage
+taxonomy_3_capital: Storage
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: st
+taxonomy_3_length_3: sto
+taxonomy_3_length_4: stor
+taxonomy_3_length_5: stora
+taxonomy_3_upper: STORAGE
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: ST
+taxonomy_3_upper_length_3: STO
+taxonomy_3_upper_length_4: STOR
+taxonomy_3_upper_length_5: STORA
+taxonomy_4: drawer_unit
+taxonomy_4_capital: Drawer Unit
+taxonomy_4_first_letter: d
+taxonomy_4_first_letter_upper: D
+taxonomy_4_length_1: d
+taxonomy_4_length_2: dr
+taxonomy_4_length_3: dra
+taxonomy_4_length_4: draw
+taxonomy_4_length_5: drawe
+taxonomy_4_upper: DRAWER_UNIT
+taxonomy_4_upper_length_1: D
+taxonomy_4_upper_length_2: DR
+taxonomy_4_upper_length_3: DRA
+taxonomy_4_upper_length_4: DRAW
+taxonomy_4_upper_length_5: DRAWE
+taxonomy_5: laser_array
+taxonomy_5_capital: Laser Array
+taxonomy_5_first_letter: l
+taxonomy_5_first_letter_upper: L
+taxonomy_5_length_1: l
+taxonomy_5_length_2: la
+taxonomy_5_length_3: las
+taxonomy_5_length_4: lase
+taxonomy_5_length_5: laser
+taxonomy_5_upper: LASER_ARRAY
+taxonomy_5_upper_length_1: L
+taxonomy_5_upper_length_2: LA
+taxonomy_5_upper_length_3: LAS
+taxonomy_5_upper_length_4: LASE
+taxonomy_5_upper_length_5: LASER
+taxonomy_6: bench_3_by_7
+taxonomy_6_capital: Bench 3 By 7
+taxonomy_6_first_letter: b
+taxonomy_6_first_letter_upper: B
+taxonomy_6_length_1: b
+taxonomy_6_length_2: be
+taxonomy_6_length_3: ben
+taxonomy_6_length_4: benc
+taxonomy_6_length_5: bench
+taxonomy_6_upper: BENCH_3_BY_7
+taxonomy_6_upper_length_1: B
+taxonomy_6_upper_length_2: BE
+taxonomy_6_upper_length_3: BEN
+taxonomy_6_upper_length_4: BENC
+taxonomy_6_upper_length_5: BENCH
+taxonomy_7: v9
+taxonomy_7_capital: V9
+taxonomy_7_first_letter: v
+taxonomy_7_first_letter_upper: V
+taxonomy_7_length_1: v
+taxonomy_7_length_2: v9
+taxonomy_7_length_3: v9
+taxonomy_7_length_4: v9
+taxonomy_7_length_5: v9
+taxonomy_7_upper: V9
+taxonomy_7_upper_length_1: V
+taxonomy_7_upper_length_2: V9
+taxonomy_7_upper_length_3: V9
+taxonomy_7_upper_length_4: V9
+taxonomy_7_upper_length_5: V9
+taxonomy_8: ''
+taxonomy_9: ''
+variant: laser-bench_3_by_7
+version: 9

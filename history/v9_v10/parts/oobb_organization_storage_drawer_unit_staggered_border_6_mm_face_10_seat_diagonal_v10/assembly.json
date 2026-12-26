@@ -1,0 +1,65 @@
+{
+  "face_mm": 6.0,
+  "beam_span_mm": 197.0,
+  "kind": "border",
+  "column_gap_mm": 5.0,
+  "material_interval_mm": 3.0,
+  "supports": false,
+  "bom": {
+    "3dpr": 1
+  },
+  "plate_positions_mm": {
+    "3dpr": [
+      5.56446,
+      5.56446
+    ]
+  },
+  "copies": 5,
+  "seats_mm": [
+    [
+      1.5,
+      0.0
+    ],
+    [
+      1.5,
+      35.5
+    ],
+    [
+      1.5,
+      71.0
+    ],
+    [
+      1.5,
+      106.5
+    ],
+    [
+      1.5,
+      142.0
+    ],
+    [
+      1.5,
+      177.5
+    ],
+    [
+      1.5,
+      213.0
+    ],
+    [
+      1.5,
+      248.5
+    ],
+    [
+      1.5,
+      284.0
+    ],
+    [
+      1.5,
+      319.5
+    ]
+  ],
+  "hole_mm": 5.6,
+  "angle_deg": 45,
+  "row_pitch_mm": 35.5,
+  "repeat_mm": null,
+  "part_height_mm": 3.0
+}

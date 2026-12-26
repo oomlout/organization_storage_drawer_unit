@@ -1,0 +1,195 @@
+container: packaging_takeaway_container_rectangle_550_ml_capacity_108_mm_width_86_mm_height_95_mm_depth_tamper_evident_systempak_214
+container_dimensions_mm:
+  across: 86
+  depth: 108
+  height: 95
+module:
+  above: 3.0
+  collar_height: 8.7
+  column_gap: 3.0
+  face:
+    bed_exclusion:
+    - 18.0
+    - 28.0
+    bed_height: 256.0
+    bed_margin: 2.0
+    bed_width: 256.0
+    catch_tab_height: 2.5
+    catch_tab_width: 56.0
+    container_clearance: 1.5
+    corner_hole_inset: 5.0
+    corner_hole_size: m3
+    depth_clearance: 1.5
+    depth_lip: 12.0
+    drawer_border_edge: 10.5
+    floor_support_projection: 12.0
+    floor_support_tab_width: 15.0
+    floor_support_thickness: 2.0
+    floor_support_tip_chamfer: 0.75
+    inset_lip: 5.5
+    lip_cutout_radius: 1.0
+    middle_stop_thickness: 3.0
+    middle_stop_width: 19.0
+    opening_height_extra: 1.0
+    outer_mount_offset: 0.9
+    outer_radius: 2.4
+    row_spacing_extra: 1.0
+    thickness_wall: 3.0
+  files:
+    A: 3dpr_top_a
+    B: 3dpr_top_b
+    base_A: 3dpr_base_a
+    base_B: 3dpr_base_b
+    middle_A: 3dpr_middle_a
+    middle_B: 3dpr_middle_b
+  gauge:
+    height: 20.0
+    label_depth: 0.3
+    label_size: 3.0
+    pitch: 15.0
+    widths:
+    - 5.2
+    - 5.3
+    - 5.4
+    - 5.5
+    - 5.6
+    - 5.7
+    - 5.8
+  gauge_file: square_fit_gauge
+  hole_allowance_per_side: 0.2
+  interface: transition
+  laser_hole: 5.2
+  levels:
+  - top
+  - middle
+  - base
+  open_body_width: 76.4
+  open_height: 93.0
+  open_rim_width: 86
+  panel: 3.0
+  reference_height: 26
+  right_rows: 3
+  rim_chamfer: 0.55
+  row_gap: 7.0
+  seam: 0.2
+  seat_below_lip: 8.0
+  shift: 1.5
+  sku: '214'
+  span: 3
+  top: 3.0
+  vertical_lap_outset: 3.6
+oobb_details:
+  container: packaging_takeaway_container_rectangle_550_ml_capacity_108_mm_width_86_mm_height_95_mm_depth_tamper_evident_systempak_214
+  container_dimensions_mm:
+    across: 86
+    depth: 108
+    height: 95
+  module:
+    above: 3.0
+    collar_height: 8.7
+    column_gap: 3.0
+    face:
+      bed_exclusion:
+      - 18.0
+      - 28.0
+      bed_height: 256.0
+      bed_margin: 2.0
+      bed_width: 256.0
+      catch_tab_height: 2.5
+      catch_tab_width: 56.0
+      container_clearance: 1.5
+      corner_hole_inset: 5.0
+      corner_hole_size: m3
+      depth_clearance: 1.5
+      depth_lip: 12.0
+      drawer_border_edge: 10.5
+      floor_support_projection: 12.0
+      floor_support_tab_width: 15.0
+      floor_support_thickness: 2.0
+      floor_support_tip_chamfer: 0.75
+      inset_lip: 5.5
+      lip_cutout_radius: 1.0
+      middle_stop_thickness: 3.0
+      middle_stop_width: 19.0
+      opening_height_extra: 1.0
+      outer_mount_offset: 0.9
+      outer_radius: 2.4
+      row_spacing_extra: 1.0
+      thickness_wall: 3.0
+    files:
+      A: 3dpr_top_a
+      B: 3dpr_top_b
+      base_A: 3dpr_base_a
+      base_B: 3dpr_base_b
+      middle_A: 3dpr_middle_a
+      middle_B: 3dpr_middle_b
+    gauge:
+      height: 20.0
+      label_depth: 0.3
+      label_size: 3.0
+      pitch: 15.0
+      widths:
+      - 5.2
+      - 5.3
+      - 5.4
+      - 5.5
+      - 5.6
+      - 5.7
+      - 5.8
+    gauge_file: square_fit_gauge
+    hole_allowance_per_side: 0.2
+    interface: transition
+    laser_hole: 5.2
+    levels:
+    - top
+    - middle
+    - base
+    open_body_width: 76.4
+    open_height: 93.0
+    open_rim_width: 86
+    panel: 3.0
+    reference_height: 26
+    right_rows: 3
+    rim_chamfer: 0.55
+    row_gap: 7.0
+    seam: 0.2
+    seat_below_lip: 8.0
+    shift: 1.5
+    sku: '214'
+    span: 3
+    top: 3.0
+    vertical_lap_outset: 3.6
+  part_role: printed_module
+  product_name: Systempak 214 transition from the 209/213 grid to single-drawer tiles
+  reference_frame: 2x7
+  style: ai_version_9
+  taxonomy_1: oobb
+  taxonomy_2: organization
+  taxonomy_3: storage
+  taxonomy_4: drawer_unit
+  taxonomy_5: systempak_214_550_ml
+  taxonomy_6: transition_face
+  taxonomy_7: v9
+  variant: tile-214-transition
+  version: 9
+part_role: printed_module
+product_name: Systempak 214 transition from the 209/213 grid to single-drawer tiles
+reference_frame: 2x7
+style: ai_version_9
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: organization
+taxonomy_3: storage
+taxonomy_4: drawer_unit
+taxonomy_5: systempak_214_550_ml
+taxonomy_6: transition_face
+taxonomy_7: v9
+taxonomy_8: ''
+taxonomy_9: ''
+variant: tile-214-transition
+version: 9

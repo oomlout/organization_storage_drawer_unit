@@ -1,0 +1,234 @@
+bip_39_2_word_array:
+- saddle
+- glow
+bip_39_2_word_no_space: saddleglow
+bip_39_2_word_space: saddle glow
+bip_39_2_word_underscore: saddle_glow
+bip_39_3_word_array:
+- saddle
+- glow
+- muscle
+bip_39_3_word_no_space: saddleglowmuscle
+bip_39_3_word_space: saddle glow muscle
+bip_39_3_word_underscore: saddle_glow_muscle
+bip_39_4_word_array:
+- saddle
+- glow
+- muscle
+- trumpet
+bip_39_4_word_no_space: saddleglowmuscletrumpet
+bip_39_4_word_space: saddle glow muscle trumpet
+bip_39_4_word_underscore: saddle_glow_muscle_trumpet
+bip_39_full_array:
+- saddle
+- glow
+- muscle
+- trumpet
+- mind
+- vibrant
+- match
+- eight
+- old
+- hedgehog
+- essay
+- victory
+bip_39_full_no_space: saddleglowmuscletrumpetmindvibrantmatcheightoldhedgehogessayvictory
+bip_39_full_space: saddle glow muscle trumpet mind vibrant match eight old hedgehog
+    essay victory
+bip_39_full_underscore: saddle_glow_muscle_trumpet_mind_vibrant_match_eight_old_hedgehog_essay_victory
+directory: parts/oobb_organization_storage_drawer_unit_wrap_hardware_mount_side_v210
+id: oobb_organization_storage_drawer_unit_wrap_hardware_mount_side_v210
+id_no_class: oobb_organization_storage_drawer_unit_wrap_hardware_mount_side_v210
+id_no_size: oobb_organization_storage_drawer_unit_wrap_hardware_mount_side_v210
+id_no_type: oobb_organization_storage_drawer_unit_wrap_hardware_mount_side_v210
+kind: mount_side
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_organization_storage_drawer_unit_wrap_hardware_mount_side_v210
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_organization_storage_drawer_unit_wrap_hardware_mount_side_v210
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_organization_storage_drawer_unit_wrap_hardware_mount_side_v210
+md5: bdcc7a4674c8cfe6e232379a0d5134f9
+md5_10: bdcc7a4674
+md5_10_upper: BDCC7A4674
+md5_5: bdcc7
+md5_5_upper: BDCC7
+md5_6: bdcc7a
+md5_6_alpha: 7elq2b
+md5_6_alpha_legacy: 7elq2
+md5_6_alpha_upper: 7ELQ2B
+md5_6_upper: BDCC7A
+name: Oobb Organization Storage Drawer Unit Wrap Hardware Mount Side V210
+name_no_class: Oobb Organization Storage Drawer Unit Wrap Hardware Mount Side V210
+name_no_size: Oobb Organization Storage Drawer Unit Wrap Hardware Mount Side V210
+name_no_type: Oobb Organization Storage Drawer Unit Wrap Hardware Mount Side V210
+oobb_details:
+    kind: mount_side
+    part_role: wrap_hardware
+    product_name: "V210 \xB7 mount side"
+    reach: 25
+    shift: 0
+    style: ai_version_210
+    taxonomy_1: oobb
+    taxonomy_2: organization
+    taxonomy_3: storage
+    taxonomy_4: drawer_unit
+    taxonomy_5: wrap_hardware
+    taxonomy_6: mount_side
+    taxonomy_7: v210
+    variant: wrap-mount_side
+    version: 210
+    wrap:
+        bottom_margin: 14.5
+        corner_end: 43.6
+        corner_gap: 0.9
+        corner_hole_offset: 30
+        corner_id: oobb_part_organize_shelf_bracket_corner_l_12_mm_stock_m6_long_30_mm_offset_19_mm_depth
+        cross_dowel_z: 16
+        flange: 6
+        pilot_depth_position: 14
+        pilot_diameter: 4.5
+        return_half_width: 10
+        screw_length: 25
+        shelf_repository: oomlout_oobb_part_organize_shelf_unit_version_5
+        side_margin: 25
+        stock: 12
+        top_margin: 14.5
+        wing: 4
+        wing_clearance: 0.25
+oomp_key: oomp_oobb_organization_storage_drawer_unit_wrap_hardware_mount_side_v210
+part_role: wrap_hardware
+product_name: "V210 \xB7 mount side"
+reach: 25
+shift: 0
+style: ai_version_210
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: organization
+taxonomy_2_capital: Organization
+taxonomy_2_first_letter: o
+taxonomy_2_first_letter_upper: O
+taxonomy_2_length_1: o
+taxonomy_2_length_2: or
+taxonomy_2_length_3: org
+taxonomy_2_length_4: orga
+taxonomy_2_length_5: organ
+taxonomy_2_upper: ORGANIZATION
+taxonomy_2_upper_length_1: O
+taxonomy_2_upper_length_2: OR
+taxonomy_2_upper_length_3: ORG
+taxonomy_2_upper_length_4: ORGA
+taxonomy_2_upper_length_5: ORGAN
+taxonomy_3: storage
+taxonomy_3_capital: Storage
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: st
+taxonomy_3_length_3: sto
+taxonomy_3_length_4: stor
+taxonomy_3_length_5: stora
+taxonomy_3_upper: STORAGE
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: ST
+taxonomy_3_upper_length_3: STO
+taxonomy_3_upper_length_4: STOR
+taxonomy_3_upper_length_5: STORA
+taxonomy_4: drawer_unit
+taxonomy_4_capital: Drawer Unit
+taxonomy_4_first_letter: d
+taxonomy_4_first_letter_upper: D
+taxonomy_4_length_1: d
+taxonomy_4_length_2: dr
+taxonomy_4_length_3: dra
+taxonomy_4_length_4: draw
+taxonomy_4_length_5: drawe
+taxonomy_4_upper: DRAWER_UNIT
+taxonomy_4_upper_length_1: D
+taxonomy_4_upper_length_2: DR
+taxonomy_4_upper_length_3: DRA
+taxonomy_4_upper_length_4: DRAW
+taxonomy_4_upper_length_5: DRAWE
+taxonomy_5: wrap_hardware
+taxonomy_5_capital: Wrap Hardware
+taxonomy_5_first_letter: w
+taxonomy_5_first_letter_upper: W
+taxonomy_5_length_1: w
+taxonomy_5_length_2: wr
+taxonomy_5_length_3: wra
+taxonomy_5_length_4: wrap
+taxonomy_5_length_5: wrap_
+taxonomy_5_upper: WRAP_HARDWARE
+taxonomy_5_upper_length_1: W
+taxonomy_5_upper_length_2: WR
+taxonomy_5_upper_length_3: WRA
+taxonomy_5_upper_length_4: WRAP
+taxonomy_5_upper_length_5: WRAP_
+taxonomy_6: mount_side
+taxonomy_6_capital: Mount Side
+taxonomy_6_first_letter: m
+taxonomy_6_first_letter_upper: M
+taxonomy_6_length_1: m
+taxonomy_6_length_2: mo
+taxonomy_6_length_3: mou
+taxonomy_6_length_4: moun
+taxonomy_6_length_5: mount
+taxonomy_6_upper: MOUNT_SIDE
+taxonomy_6_upper_length_1: M
+taxonomy_6_upper_length_2: MO
+taxonomy_6_upper_length_3: MOU
+taxonomy_6_upper_length_4: MOUN
+taxonomy_6_upper_length_5: MOUNT
+taxonomy_7: v210
+taxonomy_7_capital: V210
+taxonomy_7_first_letter: v
+taxonomy_7_first_letter_upper: V
+taxonomy_7_length_1: v
+taxonomy_7_length_2: v2
+taxonomy_7_length_3: v21
+taxonomy_7_length_4: v210
+taxonomy_7_length_5: v210
+taxonomy_7_upper: V210
+taxonomy_7_upper_length_1: V
+taxonomy_7_upper_length_2: V2
+taxonomy_7_upper_length_3: V21
+taxonomy_7_upper_length_4: V210
+taxonomy_7_upper_length_5: V210
+taxonomy_8: ''
+taxonomy_9: ''
+variant: wrap-mount_side
+version: 210
+wrap:
+    bottom_margin: 14.5
+    corner_end: 43.6
+    corner_gap: 0.9
+    corner_hole_offset: 30
+    corner_id: oobb_part_organize_shelf_bracket_corner_l_12_mm_stock_m6_long_30_mm_offset_19_mm_depth
+    cross_dowel_z: 16
+    flange: 6
+    pilot_depth_position: 14
+    pilot_diameter: 4.5
+    return_half_width: 10
+    screw_length: 25
+    shelf_repository: oomlout_oobb_part_organize_shelf_unit_version_5
+    side_margin: 25
+    stock: 12
+    top_margin: 14.5
+    wing: 4
+    wing_clearance: 0.25

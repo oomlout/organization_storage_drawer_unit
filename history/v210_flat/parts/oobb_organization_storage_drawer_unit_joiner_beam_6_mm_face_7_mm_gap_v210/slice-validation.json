@@ -1,0 +1,9 @@
+{
+  "project_sha256": "6f87eb606ec969ffcf44d6e81a23c6352a8058bd05fd2dfddac5102d236462f9",
+  "sliced_plates": 1,
+  "sliced_objects": 1,
+  "checked_filament_slots": [
+    1
+  ],
+  "warnings": {}
+}

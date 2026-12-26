@@ -1,0 +1,15 @@
+{
+  "meshes": true,
+  "size_mm": [
+    13.4,
+    13.4,
+    11.6
+  ],
+  "bodies": 1,
+  "stem_mm": 2.3,
+  "cover_mm": 13.4,
+  "free_slot_mm": 2.4,
+  "arm_spread_per_side_mm": -0.05,
+  "clearance_at_target_mm": 0.5,
+  "stack_height_mm": 58.0
+}

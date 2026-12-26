@@ -1,0 +1,85 @@
+{
+  "panel_mm": 3.0,
+  "spacer_mm": 3.0,
+  "stack_mm": 6.0,
+  "beam_span_mm": 197.0,
+  "assembled_depth_mm": 209.0,
+  "checked_ends_per_frame": 42,
+  "stem_width_mm": 2.6,
+  "clip_tip_to_cap_roof_mm": 0.2,
+  "seated_hook_overlap_per_side_mm": 1.301,
+  "screw_past_nut_mm": 2.05,
+  "trial": {
+    "plates": [
+      {
+        "plate": 1,
+        "colour": "Black",
+        "filament_slot": 1,
+        "pieces": {
+          "beam_adapter_6mm_to_3mm": 2,
+          "front_plug_6mm_beam": 2
+        }
+      }
+    ],
+    "slice": {
+      "project_sha256": "2fef97888ccaddf5ef665930aaa776c008d6c3580f02f5386aae6b6601a14dda",
+      "sliced_plates": 1,
+      "sliced_objects": 4,
+      "checked_filament_slots": [
+        1
+      ],
+      "warnings": {}
+    }
+  },
+  "kit": {
+    "plates": [
+      {
+        "plate": 1,
+        "colour": "Yellow",
+        "filament_slot": 3,
+        "pieces": {
+          "beam_adapter_6mm_to_3mm": 306
+        }
+      },
+      {
+        "plate": 2,
+        "colour": "Black",
+        "filament_slot": 1,
+        "pieces": {
+          "front_plug_6mm_beam": 306
+        }
+      }
+    ],
+    "slice": {
+      "project_sha256": "9abc87735b202074b49a0e46f9cfafd67ffb8cbd52919822f34ce752d7c8052c",
+      "sliced_plates": 2,
+      "sliced_objects": 612,
+      "checked_filament_slots": [
+        1,
+        3
+      ],
+      "warnings": {}
+    }
+  },
+  "screw_kit": {
+    "plates": [
+      {
+        "plate": 1,
+        "colour": "Yellow",
+        "filament_slot": 3,
+        "pieces": {
+          "beam_adapter_6mm_to_3mm": 72
+        }
+      }
+    ],
+    "slice": {
+      "project_sha256": "94eaa220f9b6340d2f171695065374de0e6c2a5d6eb501e1f81b707cc39c915c",
+      "sliced_plates": 1,
+      "sliced_objects": 72,
+      "checked_filament_slots": [
+        3
+      ],
+      "warnings": {}
+    }
+  }
+}

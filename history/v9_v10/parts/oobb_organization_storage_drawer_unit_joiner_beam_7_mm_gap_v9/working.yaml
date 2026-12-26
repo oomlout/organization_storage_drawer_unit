@@ -1,0 +1,202 @@
+beam:
+    extension_mm: 5.2
+    gap_mm: 7
+    runner_mm: 13.2
+bip_39_2_word_array:
+- board
+- floor
+bip_39_2_word_no_space: boardfloor
+bip_39_2_word_space: board floor
+bip_39_2_word_underscore: board_floor
+bip_39_3_word_array:
+- board
+- floor
+- rhythm
+bip_39_3_word_no_space: boardfloorrhythm
+bip_39_3_word_space: board floor rhythm
+bip_39_3_word_underscore: board_floor_rhythm
+bip_39_4_word_array:
+- board
+- floor
+- rhythm
+- profit
+bip_39_4_word_no_space: boardfloorrhythmprofit
+bip_39_4_word_space: board floor rhythm profit
+bip_39_4_word_underscore: board_floor_rhythm_profit
+bip_39_full_array:
+- board
+- floor
+- rhythm
+- profit
+- reform
+- crowd
+- cloud
+- alpha
+- assist
+- bridge
+- capable
+- hair
+bip_39_full_no_space: boardfloorrhythmprofitreformcrowdcloudalphaassistbridgecapablehair
+bip_39_full_space: board floor rhythm profit reform crowd cloud alpha assist bridge
+    capable hair
+bip_39_full_underscore: board_floor_rhythm_profit_reform_crowd_cloud_alpha_assist_bridge_capable_hair
+directory: parts/oobb_organization_storage_drawer_unit_joiner_beam_7_mm_gap_v9
+id: oobb_organization_storage_drawer_unit_joiner_beam_7_mm_gap_v9
+id_no_class: oobb_organization_storage_drawer_unit_joiner_beam_7_mm_gap_v9
+id_no_size: oobb_organization_storage_drawer_unit_joiner_beam_7_mm_gap_v9
+id_no_type: oobb_organization_storage_drawer_unit_joiner_beam_7_mm_gap_v9
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_organization_storage_drawer_unit_joiner_beam_7_mm_gap_v9
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_organization_storage_drawer_unit_joiner_beam_7_mm_gap_v9
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_organization_storage_drawer_unit_joiner_beam_7_mm_gap_v9
+md5: 18ab2ee355eb44688af8380dc37887b4
+md5_10: 18ab2ee355
+md5_10_upper: 18AB2EE355
+md5_5: 18ab2
+md5_5_upper: 18AB2
+md5_6: 18ab2e
+md5_6_alpha: ynfyuq
+md5_6_alpha_legacy: ynfy
+md5_6_alpha_upper: YNFYUQ
+md5_6_upper: 18AB2E
+name: Oobb Organization Storage Drawer Unit Joiner Beam 7 Mm Gap V9
+name_no_class: Oobb Organization Storage Drawer Unit Joiner Beam 7 Mm Gap V9
+name_no_size: Oobb Organization Storage Drawer Unit Joiner Beam 7 Mm Gap V9
+name_no_type: Oobb Organization Storage Drawer Unit Joiner Beam 7 Mm Gap V9
+oobb_details:
+    beam:
+        extension_mm: 5.2
+        gap_mm: 7
+        runner_mm: 13.2
+    part_role: joiner_beam
+    product_name: V9 shared snap beam for a 7 mm column gap
+    reference_frame: 2x7
+    style: ai_version_9
+    taxonomy_1: oobb
+    taxonomy_2: organization
+    taxonomy_3: storage
+    taxonomy_4: drawer_unit
+    taxonomy_5: joiner_beam
+    taxonomy_6: 7_mm_gap
+    taxonomy_7: v9
+    variant: joiner-beam-7
+    version: 9
+oomp_key: oomp_oobb_organization_storage_drawer_unit_joiner_beam_7_mm_gap_v9
+part_role: joiner_beam
+product_name: V9 shared snap beam for a 7 mm column gap
+reference_frame: 2x7
+style: ai_version_9
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: organization
+taxonomy_2_capital: Organization
+taxonomy_2_first_letter: o
+taxonomy_2_first_letter_upper: O
+taxonomy_2_length_1: o
+taxonomy_2_length_2: or
+taxonomy_2_length_3: org
+taxonomy_2_length_4: orga
+taxonomy_2_length_5: organ
+taxonomy_2_upper: ORGANIZATION
+taxonomy_2_upper_length_1: O
+taxonomy_2_upper_length_2: OR
+taxonomy_2_upper_length_3: ORG
+taxonomy_2_upper_length_4: ORGA
+taxonomy_2_upper_length_5: ORGAN
+taxonomy_3: storage
+taxonomy_3_capital: Storage
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: st
+taxonomy_3_length_3: sto
+taxonomy_3_length_4: stor
+taxonomy_3_length_5: stora
+taxonomy_3_upper: STORAGE
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: ST
+taxonomy_3_upper_length_3: STO
+taxonomy_3_upper_length_4: STOR
+taxonomy_3_upper_length_5: STORA
+taxonomy_4: drawer_unit
+taxonomy_4_capital: Drawer Unit
+taxonomy_4_first_letter: d
+taxonomy_4_first_letter_upper: D
+taxonomy_4_length_1: d
+taxonomy_4_length_2: dr
+taxonomy_4_length_3: dra
+taxonomy_4_length_4: draw
+taxonomy_4_length_5: drawe
+taxonomy_4_upper: DRAWER_UNIT
+taxonomy_4_upper_length_1: D
+taxonomy_4_upper_length_2: DR
+taxonomy_4_upper_length_3: DRA
+taxonomy_4_upper_length_4: DRAW
+taxonomy_4_upper_length_5: DRAWE
+taxonomy_5: joiner_beam
+taxonomy_5_capital: Joiner Beam
+taxonomy_5_first_letter: j
+taxonomy_5_first_letter_upper: J
+taxonomy_5_length_1: j
+taxonomy_5_length_2: jo
+taxonomy_5_length_3: joi
+taxonomy_5_length_4: join
+taxonomy_5_length_5: joine
+taxonomy_5_upper: JOINER_BEAM
+taxonomy_5_upper_length_1: J
+taxonomy_5_upper_length_2: JO
+taxonomy_5_upper_length_3: JOI
+taxonomy_5_upper_length_4: JOIN
+taxonomy_5_upper_length_5: JOINE
+taxonomy_6: 7_mm_gap
+taxonomy_6_capital: 7 mm Gap
+taxonomy_6_first_letter: '7'
+taxonomy_6_first_letter_upper: '7'
+taxonomy_6_length_1: '7'
+taxonomy_6_length_2: '7_'
+taxonomy_6_length_3: 7_m
+taxonomy_6_length_4: 7_mm
+taxonomy_6_length_5: 7_mm_
+taxonomy_6_upper: 7_MM_GAP
+taxonomy_6_upper_length_1: '7'
+taxonomy_6_upper_length_2: '7_'
+taxonomy_6_upper_length_3: 7_M
+taxonomy_6_upper_length_4: 7_MM
+taxonomy_6_upper_length_5: 7_MM_
+taxonomy_7: v9
+taxonomy_7_capital: V9
+taxonomy_7_first_letter: v
+taxonomy_7_first_letter_upper: V
+taxonomy_7_length_1: v
+taxonomy_7_length_2: v9
+taxonomy_7_length_3: v9
+taxonomy_7_length_4: v9
+taxonomy_7_length_5: v9
+taxonomy_7_upper: V9
+taxonomy_7_upper_length_1: V
+taxonomy_7_upper_length_2: V9
+taxonomy_7_upper_length_3: V9
+taxonomy_7_upper_length_4: V9
+taxonomy_7_upper_length_5: V9
+taxonomy_8: ''
+taxonomy_9: ''
+variant: joiner-beam-7
+version: 9

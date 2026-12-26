@@ -1,110 +1,164 @@
-"""The active V9 manufacturing catalogue. Dimensions in mm, grids per face."""
+"""V210 parts only. The shared beam interface is a parameter set, never a frame SKU."""
 from copy import deepcopy
 from pathlib import Path
 
 import yaml
 from oomp_populate_helper import build_oomp_id, write_extras
 
-PROFILE = Path(__file__).with_name("v9_profile.yaml")
-CONTAINER = "packaging_takeaway_container_rectangle_100_ml_capacity_109_mm_width_86_mm_height_29_mm_depth_tamper_evident_systempak_209"
-# Layout keys are command-line selectors. Give each additional family unique keys.
-TRAYS = {
-    "systempak_209_100_ml": {
-        "name": "Systempak 209", "capacity_ml": 100, "container": CONTAINER,
-        "short": "rectangle_100_ml_tamper_evident_systempak_209",
-        "dimensions_mm": {"across": 86, "height": 26, "depth": 109},
-        "layouts": {
-            "1x1": {"grid": (1, 1), "mounts": "top_braces"},
-            "2x2": {"grid": (2, 2), "mounts": "top_braces"},
-            "2x7": {"grid": (2, 7), "mounts": "four_corner_replacements", "featured": True},
-        },
-    },
-}
-JOINER = "joiners"
-CLIP_STRIP = "front-clip-strip"
-WIDE_CLIP_STRIP = "front-clip-strip-wide"
-PLYWOOD_JOINT = "plywood-joint"
+PROFILE = Path(__file__).with_name("v210_profile.yaml")
+LASER_CAP = "front_plug_square_laser_3mm"
 JOINT_PLATE_MM = 3.0
-JOINER_REFERENCE = "2x2"
-CABINET = "cabinet-3x3"
-ARRAY = "array-3x3"
-ARRAY_DESIGN = dict(host="2x7", units_across=3, units_high=3, runner_mm=2, runner_width_mm=15)
-CABINET_DESIGN = dict(ARRAY_DESIGN, plywood_mm=12, cap_overhang_mm=0, side_gap_mm=0, top_gap_mm=0.6)
+LASER_ARRAYS = "laser-arrays"
+JOINER_BEAMS = "joiner-beams"
+BEAM_GROUPS = (JOINER_BEAMS,"joiner-beams-3mm","joiner-beams-6mm")
+STAGGERED = ("v210","v210-6mm","v210-plugs","v210-panels")
+
+
+def beam_interface(profile=None):
+    if profile is None:
+        profile = yaml.safe_load(PROFILE.read_text(encoding="utf8"))
+    return dict(deepcopy(profile["components"]),
+                frame_definition=dict(profile["face"],face_edge_y=2),
+                container_dimensions_mm=profile["beam_datum"],
+                laser_cap=dict(profile["laser_cap"],component=LASER_CAP))
+
+
+def beam_span(profile, face):
+    original = profile["beam_adapter"]
+    return original["original_span_mm"] + 2*(original["original_panel_mm"]-face)
 
 
 def get_current_options():
-    profile = yaml.safe_load(PROFILE.read_text(encoding="utf-8"))
-    common = dict(style="ai_version_9", version=9, taxonomy_1="oobb",
-                  taxonomy_2="organization", taxonomy_3="storage", taxonomy_4="drawer_unit")
+    from drawer_layout import BINS, records, joiner_choice
+    profile = yaml.safe_load(PROFILE.read_text(encoding="utf8"))
+    common = dict(style="ai_version_210",version=210,taxonomy_1="oobb",
+                  taxonomy_2="organization",taxonomy_3="storage",taxonomy_4="drawer_unit")
     parts = []
-    hosts = []
-    for family, tray in TRAYS.items():
-        for variant, layout in tray["layouts"].items():
-            cols, rows = layout["grid"]
-            if layout["mounts"] not in {"top_braces", "four_corner_replacements"}:
-                raise ValueError(f"Unknown mount layout for {variant}")
-            compact = layout["mounts"] == "top_braces"
-            frame = dict(deepcopy(profile["components"]), **common, variant=variant,
-                         container=tray["container"], container_short=tray["short"],
-                         taxonomy_5=family, taxonomy_6=f"{cols}_column", taxonomy_7=f"{rows}_row",
-                         taxonomy_8="v9", column=cols, row=rows, part_role="frame", drawer_sides=2,
-                         drawer_count=2*cols*rows, drawer_capacity_ml=tray["capacity_ml"],
-                         tray_name=tray["name"], featured=layout.get("featured", False),
-                         record_type="printed_drawer_unit", product_name=f"V9 {cols}x{rows} {tray['name']} drawer unit",
-                         frame_definition=dict(profile["face"], face_edge_y=20 if compact else 2),
-                         container_dimensions_mm=deepcopy(tray["dimensions_mm"]), frame_mount_layout=layout["mounts"],
-                         snap_beam_count=(cols+1)*rows-(2 if compact else 4),
-                         screw_beam_count=cols+3 if compact else 4)
-            if compact:
-                frame["face_stop_profile"] = "inside_flat"
-            if family == "systempak_209_100_ml":
-                hosts.append(variant)
-            parts.append(frame)
-    selectors = [p["variant"] for p in parts] + [JOINER, PLYWOOD_JOINT, ARRAY, CABINET, CLIP_STRIP, WIDE_CLIP_STRIP]
-    if len(set(selectors)) != len(selectors) or len({record_id(p) for p in parts}) != len(parts):
-        raise ValueError("Each layout needs a unique selector and a unique catalogue ID")
-    ref = next(p for p in parts if p["variant"] == JOINER_REFERENCE)
-    snap_hosts = [p["variant"] for p in parts if p["variant"] in hosts and p["snap_beam_count"]]
-    for selector, suffix, title in [
-        (CLIP_STRIP, "", "V9 front clip wedge test strip"),
-        (WIDE_CLIP_STRIP, "_wide", "V9 front clip wedge test strip, 2.90 to 3.30 mm"),
-    ]:
-        parts.append(dict(deepcopy(profile["components"]), **common, variant=selector,
-                          part_role="calibration", taxonomy_5=ref["taxonomy_5"],
-                          taxonomy_6="front_clip_test_strip" + suffix, taxonomy_7="v9",
-                          product_name=title, strip=profile["front_clip_strip" + suffix],
-                          compatible_frames=list(snap_hosts)))
-    for selector, taxonomy, name in [
-        (JOINER, "joiners", "Corner screw-beam joining brackets"),
-        (PLYWOOD_JOINT, "plywood_joint", "Corner screw-beam to plywood joint"),
-    ]:
-        parts.append(dict(common, part_role="accessory", variant=selector, taxonomy_5=ref["taxonomy_5"],
-                          taxonomy_6=taxonomy, taxonomy_7="v9", product_name=name,
-                          reference_frame=JOINER_REFERENCE, compatible_frames=list(hosts)))
-    host = next(p for p in parts if p["variant"] == CABINET_DESIGN["host"])
-    parts.append(dict(common, part_role="array", variant=ARRAY, taxonomy_5=host["taxonomy_5"],
-                      taxonomy_6="2x7_array", taxonomy_7="3_by_3", taxonomy_8="v9",
-                      product_name="Three by three drawer array", array=deepcopy(ARRAY_DESIGN)))
-    parts.append(dict(common, part_role="cabinet", variant=CABINET, taxonomy_5=host["taxonomy_5"],
-                      taxonomy_6="2x7_array", taxonomy_7="3_by_3_plywood_cabinet", taxonomy_8="v9",
-                      product_name="Three by three 2x7 drawer cabinet", cabinet=deepcopy(CABINET_DESIGN)))
+    limits = profile["joiner_beams"]
+    defaults = {}
+    ref = beam_interface(profile)
+    for face in (ref["panel_thickness"],profile["beam_adapter"]["original_panel_mm"]):
+        span = beam_span(profile,face)
+        for gap in range(limits["min_gap"],limits["max_gap"]+1):
+            default = gap == profile["staggered"]["column_gap"]
+            if face == 6 and not default:
+                continue
+            # Preserve the original 3 mm face selectors for the laser planner.
+            variant = f"joiner-beam-{gap}" + ("" if face == 3 else f"-{face:g}mm")
+            name = f"V210 beam for {face:g} mm faces, {gap} mm gap, {span:g} mm span"
+            beam = dict(common,part_role="joiner_beam",kind="joiner_beam",variant=variant,
+                        taxonomy_5="joiner_beam",taxonomy_6=f"{face:g}_mm_face_{gap}_mm_gap",
+                        taxonomy_7="v210",face_mm=face,beam_span_mm=span,is_default=default,
+                        product_name=name + (" (default)" if default else ""),beam=joiner_choice(gap))
+            if face == profile["beam_adapter"]["original_panel_mm"]:
+                beam["original_beam"] = deepcopy(profile["beam_adapter"])
+            if default:
+                beam["taxonomy_8"] = "default"
+                defaults[face] = record_id(beam)
+            parts.append(beam)
+    for option in staggered_options(profile,ref,BINS):
+        if option["kind"] == "panel":
+            option["joiner_beam_id"] = defaults[option["module"]["panel"]]
+        parts.append(option)
+    from modular_layout import hardware
+    from part_details import load_definitions
+    for item in hardware(profile):
+        parts.append(item)
+    parts = load_definitions(PROFILE.parent,parts,profile)
+    for option in records():
+        parts.append(option)
+    if any(p["version"] != 210 or p["taxonomy_7"] != "v210" for p in parts):
+        raise ValueError("Only V210 records can enter production")
+    if len({p["variant"] for p in parts}) != len(parts) or len({record_id(p) for p in parts}) != len(parts):
+        raise ValueError("Duplicate V210 part")
     return parts
+
+
+def staggered_options(profile,ref,bins):
+    """One constant-thickness part per ID. Keep old frames and laser layouts independent."""
+    from math import sqrt, floor
+    cfg = profile["staggered"]
+    tile = profile["printed_tile"]
+    tall = profile["tall_tiles"]
+    face = dict(profile["face"],thickness_wall=cfg["column_gap"],catch_tab_height=tall["catch_tab_height"])
+    row = ref["container_dimensions_mm"]["height"]+face["container_clearance"]+face["opening_height_extra"]+tile["row_gap"]
+    usable = min(face["bed_width"],face["bed_height"])-2*cfg["bed_margin"]
+    pad = cfg["pad_width"]
+    upright = 1+floor((usable-pad)/row)
+    diagonal = 1+floor((sqrt(2)*usable-2*pad)/row)
+    options = []
+    for panel in (profile["beam_adapter"]["original_panel_mm"],):
+        prefix = f"v210-{panel:g}mm"
+        size = f"{panel:g}_mm_face"
+        dims = dict(cfg, panel=panel, lap_depth=panel/2, row=row, face=face,
+                    hole=round(ref["receiver_hole_width"]+2*tile["hole_allowance_per_side"],4),
+                    top=tile["top"], seam=tile["seam"], shift=ref["side_runner"]["offset_x"],
+                    cy=tile["top"]+face["depth_lip"]+tile["seat_below_lip"],
+                    span=beam_span(profile,panel))
+        base = dict(style="ai_version_210",version=210,part_role="staggered",
+                    taxonomy_1="oobb",taxonomy_2="organization",taxonomy_3="storage",taxonomy_4="drawer_unit",
+                    module=dims)
+        if panel==6:
+            base["original_beam"]={k:profile["beam_adapter"][k] for k in ("original_span_mm","original_panel_mm","stem_width_mm")}
+        def item(kind,slug,family,detail,title,**values):
+            return dict(base,kind=kind,variant=prefix+"-"+slug,taxonomy_5=family,taxonomy_6=detail,
+                        taxonomy_7="v210",product_name=f"{title} ({panel:g} mm face)",**values)
+        nominal = ref["front_plug"]["stem_width"]
+        samples = []
+        for step in range(-cfg["plug_steps"],cfg["plug_steps"]+1):
+            delta = round(step*cfg["plug_step"],2)
+            stem = round(nominal+delta,2)
+            sign = "plus" if step>0 else "minus"
+            suffix = f"_{sign}_{abs(delta):.1f}_mm_{stem:.1f}_mm_stem".replace(".","_") if step else ""
+            sample = item("plug","plug"+suffix,"staggered_plug",size+suffix,
+                          f"Flat cover plug, {stem:.1f} mm stem",delta_mm=delta,stem_mm=stem)
+            options.append(sample)
+            samples.append(dict(id=record_id(sample),stem_mm=stem,delta_mm=delta))
+        options.append(item("fit_set","plug-set","staggered_plug_fit_set",size,"Plug fit set",samples=samples))
+        options.append(item("spacer","spacer","staggered_edge_spacer",size,"Edge spacer",seats=1,angle=0))
+        for count,angle,style in ((2,0,"pair"),(4,0,"two_short"),(6,0,"two_tall"),
+                                  (upright,0,"vertical"),(diagonal,45,"diagonal")):
+            options.append(item("border","border-"+style,"staggered_border",f"{size}_{count}_seat_{style}",
+                                f"{count}-seat border, {style.replace('_',' ')}",seats=count,angle=angle))
+        for sku,rows,bays in (("209",2,2),("213",2,1),("214",3,1)):
+            bin = bins[sku]
+            w = bin["across"]+face["container_clearance"]
+            h = bin["height"]+face["container_clearance"]+face["opening_height_extra"]
+            body = bin["height"]-tall["lid_height"]
+            if sku=="209":
+                h = face["depth_lip"]-tall["collar_height"]+body+cfg["floor_clearance"]
+            spec = dict(dims,sku=sku,rows=rows,opening=[w,h],repeat=[w+cfg["column_gap"],rows*row],
+                        opening_tops=[tile["top"]+i*row for i in range(bays)],
+                        open_height=body,open_rim_width=bin["across"],collar_height=tall["collar_height"],
+                        rim_chamfer=tall["rim_chamfer"],open_body_width=cfg["body_width_209"] if sku=="209" else tall["open_body_width"])
+            opt = item("panel",sku,f"systempak_{sku}_{bin['capacity_ml']}_ml","staggered_"+size,
+                       f"Systempak {sku} staggered panel",container=bin["container"])
+            opt["module"]=spec
+            options.append(opt)
+    return options
 
 
 def selected_options(part=None):
     options = get_current_options()
-    if part is None:
+    if part in (None,"v210"):
         return options
-    if part not in {opt["variant"] for opt in options}:
-        raise ValueError(f"Unknown V9 part {part!r}")
-    wanted = {part}
-    if part in (JOINER, PLYWOOD_JOINT):
-        wanted.update(next(o["compatible_frames"] for o in options if o["variant"] == JOINER))
-    if part == ARRAY:
-        wanted.add(ARRAY_DESIGN["host"])
-    if part == CABINET:
-        wanted.add(CABINET_DESIGN["host"])
-    return [o for o in options if o["variant"] in wanted]
+    if part in ("wrap-hardware","wraps"):
+        return [o for o in options if o["part_role"]==("wrap_hardware" if part=="wrap-hardware" else "modular_wrap")]
+    if part in STAGGERED:
+        v210 = [o for o in options if o["part_role"]=="staggered"]
+        if part in ("v210-panels","v210-plugs"):
+            return [o for o in v210 if (o["kind"] in ("plug","fit_set"))==(part=="v210-plugs")]
+        return [o for o in options if o["variant"].startswith(part+"-") or
+                (o.get("is_default") and part==f"v210-{o['face_mm']:g}mm")]
+    if part == LASER_ARRAYS:
+        return [opt for opt in options if opt["part_role"] == "laser_array"]
+    if part in BEAM_GROUPS:
+        return [o for o in options if o["part_role"] == "joiner_beam" and
+                part in (JOINER_BEAMS, f"joiner-beams-{o['face_mm']:g}mm")]
+    matches = [o for o in options if o["variant"] == part]
+    if not matches:
+        raise ValueError(f"Unknown V210 part {part!r}")
+    return matches
 
 
 def record_id(option):
@@ -112,6 +166,7 @@ def record_id(option):
 
 
 def main(part=None, **kwargs):
-    records = [dict(option, oobb_details=deepcopy(option))
-               for option in selected_options(part)]
+    records = []
+    for option in selected_options(part):
+        records.append(dict(option, oobb_details=deepcopy(option)))
     write_extras(records)

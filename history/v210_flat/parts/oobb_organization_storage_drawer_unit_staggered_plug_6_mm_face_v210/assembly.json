@@ -1,0 +1,22 @@
+{
+  "face_mm": 6.0,
+  "beam_span_mm": 197.0,
+  "kind": "plug",
+  "column_gap_mm": 3.0,
+  "material_interval_mm": 3.0,
+  "supports": false,
+  "bom": {
+    "3dpr": 1
+  },
+  "plate_positions_mm": {
+    "3dpr": [
+      121.3,
+      121.3
+    ]
+  },
+  "copies": 5,
+  "stem_mm": 2.6,
+  "delta_mm": 0.0,
+  "cover_mm": 13.4,
+  "part_height_mm": 14.6
+}

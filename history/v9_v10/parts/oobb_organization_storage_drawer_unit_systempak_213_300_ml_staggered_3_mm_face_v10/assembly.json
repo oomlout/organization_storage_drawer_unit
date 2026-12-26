@@ -1,0 +1,44 @@
+{
+  "face_mm": 3.0,
+  "beam_span_mm": 203.0,
+  "kind": "panel",
+  "column_gap_mm": 5.0,
+  "material_interval_mm": 1.5,
+  "supports": false,
+  "bom": {
+    "3dpr": 1
+  },
+  "plate_positions_mm": {
+    "3dpr": [
+      75.05,
+      88.8
+    ]
+  },
+  "copies": 5,
+  "seats_mm": [
+    [
+      1.5,
+      23.0
+    ],
+    [
+      1.5,
+      58.5
+    ],
+    [
+      94.0,
+      23.0
+    ],
+    [
+      94.0,
+      58.5
+    ]
+  ],
+  "hole_mm": 5.6,
+  "angle_deg": 0,
+  "row_pitch_mm": 35.5,
+  "repeat_mm": [
+    92.5,
+    71.0
+  ],
+  "part_height_mm": 1.5
+}

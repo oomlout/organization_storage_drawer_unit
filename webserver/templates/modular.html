@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Drawer workshop · OOBB</title>
+<link rel="stylesheet" href="/static/modular.css"></head>
+<body>
+<header><div class="brand"><svg viewBox="0 0 36 36" width="34" aria-hidden="true"><rect width="36" height="36" rx="7" fill="#03b4b9"/><path d="M6 7h24v9H6zM6 20h24v9H6z" fill="#112f37"/><path d="M14 10h8m-8 13h8" stroke="white" stroke-width="2"/></svg>OOBB <span>Drawer workshop</span></div>
+<nav><a aria-current="page" href="/planner/">Layered modules</a><a href="/planner/laser">Laser cut</a></nav></header>
+<main>
+<section class="top"><div><label for="saved">V210 &nbsp; / &nbsp; DOUBLE-SIDED STORAGE</label><h1>Plan a drawer unit</h1></div>
+<select id="saved" aria-label="Open saved setup"><option value="">New setup</option></select></section>
+<div class="grid">
+<aside>
+<form id="builder">
+<label for="name">Setup name</label><input id="name" name="name" maxlength="40" required autocomplete="off">
+<label for="bin">Systempak pot</label><select name="bin" id="bin">
+<option value="214">214 &nbsp;·&nbsp; 550 ml</option><option value="213">213 &nbsp;·&nbsp; 300 ml</option><option value="209">209 &nbsp;·&nbsp; 100 ml</option></select>
+<div class="pair"><div><label for="columns">Width</label><input type="number" min="1" max="24" required id="columns" name="columns"></div><div><label for="rows">Height</label><input type="number" min="1" max="24" id="rows" name="rows" required></div></div>
+<p id="hint">Enter drawer counts for one face.</p>
+<div class="rule"></div>
+<div class="profile"><strong>6 mm face</strong><span>12 mm plywood</span></div>
+<div class="band"><i></i><i></i><i></i><i></i><i></i></div>
+<p>3 mm sheets &nbsp;·&nbsp; Teal PLA 2 / Black PETG 4</p>
+<p>Colour shows placement. Either material fits either depth.</p>
+<button type="submit" id="build">Save &amp; build files <b>↗</b></button>
+<div id="message" role="status" aria-live="polite"></div>
+</form>
+<section class="profileInfo"><h3>Print quantities</h3><div id="bom"></div></section>
+</aside>
+<section class="display">
+<div class="stats" id="stats"></div>
+<section class="stage">
+<div class="bar"><div id="tabs"><button data-view="layout" class="selected">Front</button><button data-view="studio">Assembled</button><button data-view="exploded">Exploded</button><button data-view="cuts">Cut sheet</button></div><button id="zoom" aria-label="Enlarge view">⤢</button></div>
+<div id="visual"></div>
+<div class="legend" id="legend"><span>Teal PLA</span><span>Black PETG</span><span>Wrap fixing</span></div>
+</section>
+<div class="foot"><h2>Plywood cuts</h2><span>Finished sizes · mm</span></div>
+<div id="cuts"></div>
+<p id="trim"></p>
+</section>
+</div>
+<section id="library" hidden><div class="foot"><h2>Build files</h2><span id="filecount"></span></div><div id="primary"></div><details><summary>Print projects, CAD and build records</summary><div id="links"></div></details></section>
+</main>
+<dialog id="modal"><button id="close" aria-label="Close">×</button><div id="large"></div></dialog>
+<script id="data" type="application/json">{{dict(defaults=defaults,designs=designs)|tojson}}</script>
+<script src="/static/modular.js"></script></body></html>

@@ -1,0 +1,142 @@
+{
+  "above": 3.0,
+  "collar_height": 8.7,
+  "column_gap": 3.0,
+  "face": {
+    "bed_exclusion": [
+      18.0,
+      28.0
+    ],
+    "bed_height": 256.0,
+    "bed_margin": 2.0,
+    "bed_width": 256.0,
+    "catch_tab_height": 2.5,
+    "catch_tab_width": 56.0,
+    "container_clearance": 1.5,
+    "corner_hole_inset": 5.0,
+    "corner_hole_size": "m3",
+    "depth_clearance": 1.5,
+    "depth_lip": 12.0,
+    "drawer_border_edge": 10.5,
+    "floor_support_projection": 12.0,
+    "floor_support_tab_width": 15.0,
+    "floor_support_thickness": 2.0,
+    "floor_support_tip_chamfer": 0.75,
+    "inset_lip": 5.5,
+    "lip_cutout_radius": 1.0,
+    "middle_stop_thickness": 3.0,
+    "middle_stop_width": 19.0,
+    "opening_height_extra": 1.0,
+    "outer_mount_offset": 0.9,
+    "outer_radius": 2.4,
+    "row_spacing_extra": 1.0,
+    "thickness_wall": 3.0
+  },
+  "files": {
+    "A": "3dpr_a",
+    "B": "3dpr_b"
+  },
+  "gauge": {
+    "height": 20.0,
+    "label_depth": 0.3,
+    "label_size": 3.0,
+    "pitch": 15.0,
+    "widths": [
+      5.2,
+      5.3,
+      5.4,
+      5.5,
+      5.6,
+      5.7,
+      5.8
+    ]
+  },
+  "gauge_file": "square_fit_gauge",
+  "hole_allowance_per_side": 0.2,
+  "interface": "regular",
+  "laser_hole": 5.2,
+  "levels": [
+    "full"
+  ],
+  "open_body_width": 76.4,
+  "open_height": 93.0,
+  "open_rim_width": 86,
+  "panel": 6.0,
+  "reference_height": 26,
+  "rim_chamfer": 0.55,
+  "row_gap": 7.0,
+  "rows_per_tile": 3,
+  "seam": 0.2,
+  "seat_below_lip": 8.0,
+  "shift": 1.5,
+  "sku": "214",
+  "span": 3,
+  "top": 3.0,
+  "vertical_lap_outset": 3.6,
+  "level": "full",
+  "opening_tops": [
+    3.0
+  ],
+  "stack_height": 106.5,
+  "hole": 5.6,
+  "lap_reach": 5.6,
+  "pitch": [
+    90.5,
+    35.5
+  ],
+  "repeat": [
+    90.5,
+    106.5
+  ],
+  "grid": [
+    1,
+    1
+  ],
+  "opening": [
+    87.5,
+    97.5
+  ],
+  "lap_width": 14.0,
+  "lap_depth": 3.0,
+  "receivers": {
+    "left": [
+      1.5,
+      23.0
+    ],
+    "right": [
+      92.0,
+      23.0
+    ],
+    "top": [
+      1.5,
+      -12.5
+    ],
+    "bottom": [
+      1.5,
+      94.0
+    ]
+  },
+  "beam_frame": "oobb_organization_storage_drawer_unit_systempak_209_100_ml_2_column_7_row_v9",
+  "supports": false,
+  "plate_positions_mm": {
+    "3dpr_a": [
+      129.75,
+      65.75
+    ],
+    "3dpr_b": [
+      21.75,
+      65.75
+    ]
+  },
+  "bom": {
+    "3dpr_a": 1,
+    "3dpr_b": 1
+  },
+  "beam_span_mm": 197.0,
+  "joiner_beam": "joiner_beam_3mm_gap_6mm_face",
+  "cap": "front_plug_6mm_beam",
+  "example_per_face": {
+    "tile_214_regular_a": 2,
+    "tile_214_regular_b": 2
+  }
+}

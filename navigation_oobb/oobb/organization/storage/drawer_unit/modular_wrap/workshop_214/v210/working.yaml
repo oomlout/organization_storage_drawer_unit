@@ -1,0 +1,2078 @@
+bip_39_2_word_array:
+- poverty
+- jungle
+bip_39_2_word_no_space: povertyjungle
+bip_39_2_word_space: poverty jungle
+bip_39_2_word_underscore: poverty_jungle
+bip_39_3_word_array:
+- poverty
+- jungle
+- pool
+bip_39_3_word_no_space: povertyjunglepool
+bip_39_3_word_space: poverty jungle pool
+bip_39_3_word_underscore: poverty_jungle_pool
+bip_39_4_word_array:
+- poverty
+- jungle
+- pool
+- food
+bip_39_4_word_no_space: povertyjunglepoolfood
+bip_39_4_word_space: poverty jungle pool food
+bip_39_4_word_underscore: poverty_jungle_pool_food
+bip_39_full_array:
+- poverty
+- jungle
+- pool
+- food
+- bless
+- gorilla
+- rabbit
+- cheap
+- birth
+- hammer
+- blue
+- suggest
+bip_39_full_no_space: povertyjunglepoolfoodblessgorillarabbitcheapbirthhammerbluesuggest
+bip_39_full_space: poverty jungle pool food bless gorilla rabbit cheap birth hammer
+    blue suggest
+bip_39_full_underscore: poverty_jungle_pool_food_bless_gorilla_rabbit_cheap_birth_hammer_blue_suggest
+catalog:
+    corner_l: oobb_organization_storage_drawer_unit_wrap_hardware_corner_l_v210
+    corner_l_mirror: oobb_organization_storage_drawer_unit_wrap_hardware_corner_l_mirror_v210
+    edge_10: oobb_organization_storage_drawer_unit_staggered_border_6_mm_face_10_seat_diagonal_v210
+    edge_2: oobb_organization_storage_drawer_unit_staggered_border_6_mm_face_2_seat_pair_v210
+    edge_6: oobb_organization_storage_drawer_unit_staggered_border_6_mm_face_6_seat_two_tall_v210
+    mount_bottom: oobb_organization_storage_drawer_unit_wrap_hardware_mount_bottom_v210
+    mount_side: oobb_organization_storage_drawer_unit_wrap_hardware_mount_side_v210
+    mount_top: oobb_organization_storage_drawer_unit_wrap_hardware_mount_top_v210
+    mount_top_rear: oobb_organization_storage_drawer_unit_wrap_hardware_mount_top_rear_v210
+    panel: oobb_organization_storage_drawer_unit_systempak_214_550_ml_staggered_6_mm_face_v210
+    plug: oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_v210
+    screw_beam: oobb_organization_storage_drawer_unit_wrap_hardware_screw_beam_v210
+    snap_beam: oobb_organization_storage_drawer_unit_joiner_beam_6_mm_face_3_mm_gap_v210_default
+container: packaging_takeaway_container_rectangle_550_ml_capacity_108_mm_width_86_mm_height_95_mm_depth_tamper_evident_systempak_214
+directory: parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210
+id: oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210
+id_no_class: oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210
+id_no_size: oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210
+id_no_type: oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210
+kind: modular_wrap
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210
+md5: a90f22a02d617ac96c093716ad10616c
+md5_10: a90f22a02d
+md5_10_upper: A90F22A02D
+md5_5: a90f2
+md5_5_upper: A90F2
+md5_6: a90f22
+md5_6_alpha: 6lgyqg
+md5_6_alpha_legacy: 6lgyq
+md5_6_alpha_upper: 6LGYQG
+md5_6_upper: A90F22
+name: Oobb Organization Storage Drawer Unit Modular Wrap Workshop 214 V210
+name_no_class: Oobb Organization Storage Drawer Unit Modular Wrap Workshop 214 V210
+name_no_size: Oobb Organization Storage Drawer Unit Modular Wrap Workshop 214 V210
+name_no_type: Oobb Organization Storage Drawer Unit Modular Wrap Workshop 214 V210
+oobb_details:
+    catalog:
+        corner_l: oobb_organization_storage_drawer_unit_wrap_hardware_corner_l_v210
+        corner_l_mirror: oobb_organization_storage_drawer_unit_wrap_hardware_corner_l_mirror_v210
+        edge_10: oobb_organization_storage_drawer_unit_staggered_border_6_mm_face_10_seat_diagonal_v210
+        edge_2: oobb_organization_storage_drawer_unit_staggered_border_6_mm_face_2_seat_pair_v210
+        edge_6: oobb_organization_storage_drawer_unit_staggered_border_6_mm_face_6_seat_two_tall_v210
+        mount_bottom: oobb_organization_storage_drawer_unit_wrap_hardware_mount_bottom_v210
+        mount_side: oobb_organization_storage_drawer_unit_wrap_hardware_mount_side_v210
+        mount_top: oobb_organization_storage_drawer_unit_wrap_hardware_mount_top_v210
+        mount_top_rear: oobb_organization_storage_drawer_unit_wrap_hardware_mount_top_rear_v210
+        panel: oobb_organization_storage_drawer_unit_systempak_214_550_ml_staggered_6_mm_face_v210
+        plug: oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_v210
+        screw_beam: oobb_organization_storage_drawer_unit_wrap_hardware_screw_beam_v210
+        snap_beam: oobb_organization_storage_drawer_unit_joiner_beam_6_mm_face_3_mm_gap_v210_default
+    container: packaging_takeaway_container_rectangle_550_ml_capacity_108_mm_width_86_mm_height_95_mm_depth_tamper_evident_systempak_214
+    kind: modular_wrap
+    oobb_type: modular_wrap
+    part_role: modular_wrap
+    plan:
+        anchors:
+        -   along: 61.0
+            far: 195.0
+            near: 14
+            offset: 73.0
+            side: left
+            x: 25.0
+            y: 73.0
+        -   along: 167.5
+            far: 195.0
+            near: 14
+            offset: 179.5
+            side: left
+            x: 25.0
+            y: 179.5
+        -   along: 274.0
+            far: 195.0
+            near: 14
+            offset: 286.0
+            side: left
+            x: 25.0
+            y: 286.0
+        -   along: 380.5
+            far: 195.0
+            near: 14
+            offset: 392.5
+            side: left
+            x: 25.0
+            y: 392.5
+        -   along: 487.0
+            far: 195.0
+            near: 14
+            offset: 499.0
+            side: left
+            x: 25.0
+            y: 499.0
+        -   along: 593.5
+            far: 195.0
+            near: 14
+            offset: 605.5
+            side: left
+            x: 25.0
+            y: 605.5
+        -   along: 115.5
+            far: 195.0
+            near: 14
+            offset: 115.5
+            side: top
+            x: 115.5
+            y: 37.5
+        -   along: 115.5
+            far: 195.0
+            near: 14
+            offset: 115.5
+            side: bottom
+            x: 115.5
+            y: 641.0
+        -   along: 206.0
+            far: 195.0
+            near: 14
+            offset: 206.0
+            side: top
+            x: 206.0
+            y: 37.5
+        -   along: 206.0
+            far: 195.0
+            near: 14
+            offset: 206.0
+            side: bottom
+            x: 206.0
+            y: 641.0
+        -   along: 296.5
+            far: 195.0
+            near: 14
+            offset: 296.5
+            side: top
+            x: 296.5
+            y: 37.5
+        -   along: 296.5
+            far: 195.0
+            near: 14
+            offset: 296.5
+            side: bottom
+            x: 296.5
+            y: 641.0
+        -   along: 387.0
+            far: 195.0
+            near: 14
+            offset: 387.0
+            side: top
+            x: 387.0
+            y: 37.5
+        -   along: 387.0
+            far: 195.0
+            near: 14
+            offset: 387.0
+            side: bottom
+            x: 387.0
+            y: 641.0
+        -   along: 477.5
+            far: 195.0
+            near: 14
+            offset: 477.5
+            side: top
+            x: 477.5
+            y: 37.5
+        -   along: 477.5
+            far: 195.0
+            near: 14
+            offset: 477.5
+            side: bottom
+            x: 477.5
+            y: 641.0
+        -   along: 61.0
+            far: 195.0
+            near: 14
+            offset: 73.0
+            side: right
+            x: 568.0
+            y: 73.0
+        -   along: 167.5
+            far: 195.0
+            near: 14
+            offset: 179.5
+            side: right
+            x: 568.0
+            y: 179.5
+        -   along: 274.0
+            far: 195.0
+            near: 14
+            offset: 286.0
+            side: right
+            x: 568.0
+            y: 286.0
+        -   along: 380.5
+            far: 195.0
+            near: 14
+            offset: 392.5
+            side: right
+            x: 568.0
+            y: 392.5
+        -   along: 487.0
+            far: 195.0
+            near: 14
+            offset: 499.0
+            side: right
+            x: 568.0
+            y: 499.0
+        -   along: 593.5
+            far: 195.0
+            near: 14
+            offset: 605.5
+            side: right
+            x: 568.0
+            y: 605.5
+        boards:
+        -   cross:
+            - 36.0
+            - 557.0
+            cross_z: 16
+            depth: 209.0
+            height: 12
+            length: 593.0
+            pilot_z: 14
+            pilots:
+            - 115.5
+            - 206.0
+            - 296.5
+            - 387.0
+            - 477.5
+            side: top
+            thickness: 12
+            width: 593.0
+            x: 0
+            y: 0
+        -   cross:
+            - 24.0
+            - 620.0
+            cross_z: 16
+            depth: 209.0
+            height: 644.0
+            length: 644.0
+            pilot_z: 14
+            pilots:
+            - 61.0
+            - 167.5
+            - 274.0
+            - 380.5
+            - 487.0
+            - 593.5
+            side: right
+            thickness: 12
+            width: 12
+            x: 581.0
+            y: 12
+        -   cross:
+            - 36.0
+            - 557.0
+            cross_z: 16
+            depth: 209.0
+            height: 12
+            length: 593.0
+            pilot_z: 14
+            pilots:
+            - 115.5
+            - 206.0
+            - 296.5
+            - 387.0
+            - 477.5
+            side: bottom
+            thickness: 12
+            width: 593.0
+            x: 0
+            y: 656.0
+        -   cross:
+            - 24.0
+            - 620.0
+            cross_z: 16
+            depth: 209.0
+            height: 644.0
+            length: 644.0
+            pilot_z: 14
+            pilots:
+            - 61.0
+            - 167.5
+            - 274.0
+            - 380.5
+            - 487.0
+            - 593.5
+            side: left
+            thickness: 12
+            width: 12
+            x: 0
+            y: 12
+        bom:
+            corner_l: 4
+            corner_l_mirror: 4
+            edge_10: 4
+            edge_2: 4
+            edge_6: 4
+            mount_bottom: 10
+            mount_side: 24
+            mount_top: 5
+            mount_top_rear: 5
+            panel: 72
+            plug: 208
+            screw_beam: 22
+            snap_beam: 104
+        capacity_ml: 39600
+        count: 72
+        cy: 23.0
+        depth: 209.0
+        edges:
+        - 10
+        - 6
+        - 2
+        face: 6
+        grid:
+        - 6
+        - 6
+        hardware:
+            cross_dowels: 16
+            m3_nut: 44
+            m3x25: 44
+            m6x25: 16
+            wood_4x12: 44
+        height: 668.0
+        origin:
+        - 23.5
+        - 14.5
+        pitch: 35.5
+        rails:
+        -   i: 0
+            j: 0
+            side: null
+            x: 25.0
+            y: 37.5
+        -   i: 0
+            j: 1
+            side: left
+            x: 25.0
+            y: 73.0
+        -   i: 0
+            j: 2
+            side: null
+            x: 25.0
+            y: 108.5
+        -   i: 0
+            j: 3
+            side: null
+            x: 25.0
+            y: 144.0
+        -   i: 0
+            j: 4
+            side: left
+            x: 25.0
+            y: 179.5
+        -   i: 0
+            j: 5
+            side: null
+            x: 25.0
+            y: 215.0
+        -   i: 0
+            j: 6
+            side: null
+            x: 25.0
+            y: 250.5
+        -   i: 0
+            j: 7
+            side: left
+            x: 25.0
+            y: 286.0
+        -   i: 0
+            j: 8
+            side: null
+            x: 25.0
+            y: 321.5
+        -   i: 0
+            j: 9
+            side: null
+            x: 25.0
+            y: 357.0
+        -   i: 0
+            j: 10
+            side: left
+            x: 25.0
+            y: 392.5
+        -   i: 0
+            j: 11
+            side: null
+            x: 25.0
+            y: 428.0
+        -   i: 0
+            j: 12
+            side: null
+            x: 25.0
+            y: 463.5
+        -   i: 0
+            j: 13
+            side: left
+            x: 25.0
+            y: 499.0
+        -   i: 0
+            j: 14
+            side: null
+            x: 25.0
+            y: 534.5
+        -   i: 0
+            j: 15
+            side: null
+            x: 25.0
+            y: 570.0
+        -   i: 0
+            j: 16
+            side: left
+            x: 25.0
+            y: 605.5
+        -   i: 0
+            j: 17
+            side: null
+            x: 25.0
+            y: 641.0
+        -   i: 1
+            j: 0
+            side: top
+            x: 115.5
+            y: 37.5
+        -   i: 1
+            j: 1
+            side: null
+            x: 115.5
+            y: 73.0
+        -   i: 1
+            j: 2
+            side: null
+            x: 115.5
+            y: 108.5
+        -   i: 1
+            j: 3
+            side: null
+            x: 115.5
+            y: 144.0
+        -   i: 1
+            j: 4
+            side: null
+            x: 115.5
+            y: 179.5
+        -   i: 1
+            j: 5
+            side: null
+            x: 115.5
+            y: 215.0
+        -   i: 1
+            j: 6
+            side: null
+            x: 115.5
+            y: 250.5
+        -   i: 1
+            j: 7
+            side: null
+            x: 115.5
+            y: 286.0
+        -   i: 1
+            j: 8
+            side: null
+            x: 115.5
+            y: 321.5
+        -   i: 1
+            j: 9
+            side: null
+            x: 115.5
+            y: 357.0
+        -   i: 1
+            j: 10
+            side: null
+            x: 115.5
+            y: 392.5
+        -   i: 1
+            j: 11
+            side: null
+            x: 115.5
+            y: 428.0
+        -   i: 1
+            j: 12
+            side: null
+            x: 115.5
+            y: 463.5
+        -   i: 1
+            j: 13
+            side: null
+            x: 115.5
+            y: 499.0
+        -   i: 1
+            j: 14
+            side: null
+            x: 115.5
+            y: 534.5
+        -   i: 1
+            j: 15
+            side: null
+            x: 115.5
+            y: 570.0
+        -   i: 1
+            j: 16
+            side: null
+            x: 115.5
+            y: 605.5
+        -   i: 1
+            j: 17
+            side: bottom
+            x: 115.5
+            y: 641.0
+        -   i: 2
+            j: 0
+            side: top
+            x: 206.0
+            y: 37.5
+        -   i: 2
+            j: 1
+            side: null
+            x: 206.0
+            y: 73.0
+        -   i: 2
+            j: 2
+            side: null
+            x: 206.0
+            y: 108.5
+        -   i: 2
+            j: 3
+            side: null
+            x: 206.0
+            y: 144.0
+        -   i: 2
+            j: 4
+            side: null
+            x: 206.0
+            y: 179.5
+        -   i: 2
+            j: 5
+            side: null
+            x: 206.0
+            y: 215.0
+        -   i: 2
+            j: 6
+            side: null
+            x: 206.0
+            y: 250.5
+        -   i: 2
+            j: 7
+            side: null
+            x: 206.0
+            y: 286.0
+        -   i: 2
+            j: 8
+            side: null
+            x: 206.0
+            y: 321.5
+        -   i: 2
+            j: 9
+            side: null
+            x: 206.0
+            y: 357.0
+        -   i: 2
+            j: 10
+            side: null
+            x: 206.0
+            y: 392.5
+        -   i: 2
+            j: 11
+            side: null
+            x: 206.0
+            y: 428.0
+        -   i: 2
+            j: 12
+            side: null
+            x: 206.0
+            y: 463.5
+        -   i: 2
+            j: 13
+            side: null
+            x: 206.0
+            y: 499.0
+        -   i: 2
+            j: 14
+            side: null
+            x: 206.0
+            y: 534.5
+        -   i: 2
+            j: 15
+            side: null
+            x: 206.0
+            y: 570.0
+        -   i: 2
+            j: 16
+            side: null
+            x: 206.0
+            y: 605.5
+        -   i: 2
+            j: 17
+            side: bottom
+            x: 206.0
+            y: 641.0
+        -   i: 3
+            j: 0
+            side: top
+            x: 296.5
+            y: 37.5
+        -   i: 3
+            j: 1
+            side: null
+            x: 296.5
+            y: 73.0
+        -   i: 3
+            j: 2
+            side: null
+            x: 296.5
+            y: 108.5
+        -   i: 3
+            j: 3
+            side: null
+            x: 296.5
+            y: 144.0
+        -   i: 3
+            j: 4
+            side: null
+            x: 296.5
+            y: 179.5
+        -   i: 3
+            j: 5
+            side: null
+            x: 296.5
+            y: 215.0
+        -   i: 3
+            j: 6
+            side: null
+            x: 296.5
+            y: 250.5
+        -   i: 3
+            j: 7
+            side: null
+            x: 296.5
+            y: 286.0
+        -   i: 3
+            j: 8
+            side: null
+            x: 296.5
+            y: 321.5
+        -   i: 3
+            j: 9
+            side: null
+            x: 296.5
+            y: 357.0
+        -   i: 3
+            j: 10
+            side: null
+            x: 296.5
+            y: 392.5
+        -   i: 3
+            j: 11
+            side: null
+            x: 296.5
+            y: 428.0
+        -   i: 3
+            j: 12
+            side: null
+            x: 296.5
+            y: 463.5
+        -   i: 3
+            j: 13
+            side: null
+            x: 296.5
+            y: 499.0
+        -   i: 3
+            j: 14
+            side: null
+            x: 296.5
+            y: 534.5
+        -   i: 3
+            j: 15
+            side: null
+            x: 296.5
+            y: 570.0
+        -   i: 3
+            j: 16
+            side: null
+            x: 296.5
+            y: 605.5
+        -   i: 3
+            j: 17
+            side: bottom
+            x: 296.5
+            y: 641.0
+        -   i: 4
+            j: 0
+            side: top
+            x: 387.0
+            y: 37.5
+        -   i: 4
+            j: 1
+            side: null
+            x: 387.0
+            y: 73.0
+        -   i: 4
+            j: 2
+            side: null
+            x: 387.0
+            y: 108.5
+        -   i: 4
+            j: 3
+            side: null
+            x: 387.0
+            y: 144.0
+        -   i: 4
+            j: 4
+            side: null
+            x: 387.0
+            y: 179.5
+        -   i: 4
+            j: 5
+            side: null
+            x: 387.0
+            y: 215.0
+        -   i: 4
+            j: 6
+            side: null
+            x: 387.0
+            y: 250.5
+        -   i: 4
+            j: 7
+            side: null
+            x: 387.0
+            y: 286.0
+        -   i: 4
+            j: 8
+            side: null
+            x: 387.0
+            y: 321.5
+        -   i: 4
+            j: 9
+            side: null
+            x: 387.0
+            y: 357.0
+        -   i: 4
+            j: 10
+            side: null
+            x: 387.0
+            y: 392.5
+        -   i: 4
+            j: 11
+            side: null
+            x: 387.0
+            y: 428.0
+        -   i: 4
+            j: 12
+            side: null
+            x: 387.0
+            y: 463.5
+        -   i: 4
+            j: 13
+            side: null
+            x: 387.0
+            y: 499.0
+        -   i: 4
+            j: 14
+            side: null
+            x: 387.0
+            y: 534.5
+        -   i: 4
+            j: 15
+            side: null
+            x: 387.0
+            y: 570.0
+        -   i: 4
+            j: 16
+            side: null
+            x: 387.0
+            y: 605.5
+        -   i: 4
+            j: 17
+            side: bottom
+            x: 387.0
+            y: 641.0
+        -   i: 5
+            j: 0
+            side: top
+            x: 477.5
+            y: 37.5
+        -   i: 5
+            j: 1
+            side: null
+            x: 477.5
+            y: 73.0
+        -   i: 5
+            j: 2
+            side: null
+            x: 477.5
+            y: 108.5
+        -   i: 5
+            j: 3
+            side: null
+            x: 477.5
+            y: 144.0
+        -   i: 5
+            j: 4
+            side: null
+            x: 477.5
+            y: 179.5
+        -   i: 5
+            j: 5
+            side: null
+            x: 477.5
+            y: 215.0
+        -   i: 5
+            j: 6
+            side: null
+            x: 477.5
+            y: 250.5
+        -   i: 5
+            j: 7
+            side: null
+            x: 477.5
+            y: 286.0
+        -   i: 5
+            j: 8
+            side: null
+            x: 477.5
+            y: 321.5
+        -   i: 5
+            j: 9
+            side: null
+            x: 477.5
+            y: 357.0
+        -   i: 5
+            j: 10
+            side: null
+            x: 477.5
+            y: 392.5
+        -   i: 5
+            j: 11
+            side: null
+            x: 477.5
+            y: 428.0
+        -   i: 5
+            j: 12
+            side: null
+            x: 477.5
+            y: 463.5
+        -   i: 5
+            j: 13
+            side: null
+            x: 477.5
+            y: 499.0
+        -   i: 5
+            j: 14
+            side: null
+            x: 477.5
+            y: 534.5
+        -   i: 5
+            j: 15
+            side: null
+            x: 477.5
+            y: 570.0
+        -   i: 5
+            j: 16
+            side: null
+            x: 477.5
+            y: 605.5
+        -   i: 5
+            j: 17
+            side: bottom
+            x: 477.5
+            y: 641.0
+        -   i: 6
+            j: 0
+            side: null
+            x: 568.0
+            y: 37.5
+        -   i: 6
+            j: 1
+            side: right
+            x: 568.0
+            y: 73.0
+        -   i: 6
+            j: 2
+            side: null
+            x: 568.0
+            y: 108.5
+        -   i: 6
+            j: 3
+            side: null
+            x: 568.0
+            y: 144.0
+        -   i: 6
+            j: 4
+            side: right
+            x: 568.0
+            y: 179.5
+        -   i: 6
+            j: 5
+            side: null
+            x: 568.0
+            y: 215.0
+        -   i: 6
+            j: 6
+            side: null
+            x: 568.0
+            y: 250.5
+        -   i: 6
+            j: 7
+            side: right
+            x: 568.0
+            y: 286.0
+        -   i: 6
+            j: 8
+            side: null
+            x: 568.0
+            y: 321.5
+        -   i: 6
+            j: 9
+            side: null
+            x: 568.0
+            y: 357.0
+        -   i: 6
+            j: 10
+            side: right
+            x: 568.0
+            y: 392.5
+        -   i: 6
+            j: 11
+            side: null
+            x: 568.0
+            y: 428.0
+        -   i: 6
+            j: 12
+            side: null
+            x: 568.0
+            y: 463.5
+        -   i: 6
+            j: 13
+            side: right
+            x: 568.0
+            y: 499.0
+        -   i: 6
+            j: 14
+            side: null
+            x: 568.0
+            y: 534.5
+        -   i: 6
+            j: 15
+            side: null
+            x: 568.0
+            y: 570.0
+        -   i: 6
+            j: 16
+            side: right
+            x: 568.0
+            y: 605.5
+        -   i: 6
+            j: 17
+            side: null
+            x: 568.0
+            y: 641.0
+        repeat:
+        - 90.5
+        - 106.5
+        settings:
+            bin: '214'
+            columns: 6
+            name: Workshop 214
+            rows: 6
+        shift: 1.5
+        stock: 12
+        trim:
+            cut_y: 0.1
+            keys_per_panel: 2
+            panels: 12
+            projection: 7.6
+        width: 593.0
+    product_name: Workshop 214
+    run_scad: true
+    run_solidcraft: false
+    setup:
+        bin: '214'
+        columns: 6
+        name: Workshop 214
+        rows: 6
+    style: ai_version_210
+    taxonomy_1: oobb
+    taxonomy_2: organization
+    taxonomy_3: storage
+    taxonomy_4: drawer_unit
+    taxonomy_5: modular_wrap
+    taxonomy_6: workshop_214
+    taxonomy_7: v210
+    variant: wrap-workshop_214
+    version: 210
+oobb_type: modular_wrap
+oomp_key: oomp_oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210
+part_role: modular_wrap
+plan:
+    anchors:
+    -   along: 61.0
+        far: 195.0
+        near: 14
+        offset: 73.0
+        side: left
+        x: 25.0
+        y: 73.0
+    -   along: 167.5
+        far: 195.0
+        near: 14
+        offset: 179.5
+        side: left
+        x: 25.0
+        y: 179.5
+    -   along: 274.0
+        far: 195.0
+        near: 14
+        offset: 286.0
+        side: left
+        x: 25.0
+        y: 286.0
+    -   along: 380.5
+        far: 195.0
+        near: 14
+        offset: 392.5
+        side: left
+        x: 25.0
+        y: 392.5
+    -   along: 487.0
+        far: 195.0
+        near: 14
+        offset: 499.0
+        side: left
+        x: 25.0
+        y: 499.0
+    -   along: 593.5
+        far: 195.0
+        near: 14
+        offset: 605.5
+        side: left
+        x: 25.0
+        y: 605.5
+    -   along: 115.5
+        far: 195.0
+        near: 14
+        offset: 115.5
+        side: top
+        x: 115.5
+        y: 37.5
+    -   along: 115.5
+        far: 195.0
+        near: 14
+        offset: 115.5
+        side: bottom
+        x: 115.5
+        y: 641.0
+    -   along: 206.0
+        far: 195.0
+        near: 14
+        offset: 206.0
+        side: top
+        x: 206.0
+        y: 37.5
+    -   along: 206.0
+        far: 195.0
+        near: 14
+        offset: 206.0
+        side: bottom
+        x: 206.0
+        y: 641.0
+    -   along: 296.5
+        far: 195.0
+        near: 14
+        offset: 296.5
+        side: top
+        x: 296.5
+        y: 37.5
+    -   along: 296.5
+        far: 195.0
+        near: 14
+        offset: 296.5
+        side: bottom
+        x: 296.5
+        y: 641.0
+    -   along: 387.0
+        far: 195.0
+        near: 14
+        offset: 387.0
+        side: top
+        x: 387.0
+        y: 37.5
+    -   along: 387.0
+        far: 195.0
+        near: 14
+        offset: 387.0
+        side: bottom
+        x: 387.0
+        y: 641.0
+    -   along: 477.5
+        far: 195.0
+        near: 14
+        offset: 477.5
+        side: top
+        x: 477.5
+        y: 37.5
+    -   along: 477.5
+        far: 195.0
+        near: 14
+        offset: 477.5
+        side: bottom
+        x: 477.5
+        y: 641.0
+    -   along: 61.0
+        far: 195.0
+        near: 14
+        offset: 73.0
+        side: right
+        x: 568.0
+        y: 73.0
+    -   along: 167.5
+        far: 195.0
+        near: 14
+        offset: 179.5
+        side: right
+        x: 568.0
+        y: 179.5
+    -   along: 274.0
+        far: 195.0
+        near: 14
+        offset: 286.0
+        side: right
+        x: 568.0
+        y: 286.0
+    -   along: 380.5
+        far: 195.0
+        near: 14
+        offset: 392.5
+        side: right
+        x: 568.0
+        y: 392.5
+    -   along: 487.0
+        far: 195.0
+        near: 14
+        offset: 499.0
+        side: right
+        x: 568.0
+        y: 499.0
+    -   along: 593.5
+        far: 195.0
+        near: 14
+        offset: 605.5
+        side: right
+        x: 568.0
+        y: 605.5
+    boards:
+    -   cross:
+        - 36.0
+        - 557.0
+        cross_z: 16
+        depth: 209.0
+        height: 12
+        length: 593.0
+        pilot_z: 14
+        pilots:
+        - 115.5
+        - 206.0
+        - 296.5
+        - 387.0
+        - 477.5
+        side: top
+        thickness: 12
+        width: 593.0
+        x: 0
+        y: 0
+    -   cross:
+        - 24.0
+        - 620.0
+        cross_z: 16
+        depth: 209.0
+        height: 644.0
+        length: 644.0
+        pilot_z: 14
+        pilots:
+        - 61.0
+        - 167.5
+        - 274.0
+        - 380.5
+        - 487.0
+        - 593.5
+        side: right
+        thickness: 12
+        width: 12
+        x: 581.0
+        y: 12
+    -   cross:
+        - 36.0
+        - 557.0
+        cross_z: 16
+        depth: 209.0
+        height: 12
+        length: 593.0
+        pilot_z: 14
+        pilots:
+        - 115.5
+        - 206.0
+        - 296.5
+        - 387.0
+        - 477.5
+        side: bottom
+        thickness: 12
+        width: 593.0
+        x: 0
+        y: 656.0
+    -   cross:
+        - 24.0
+        - 620.0
+        cross_z: 16
+        depth: 209.0
+        height: 644.0
+        length: 644.0
+        pilot_z: 14
+        pilots:
+        - 61.0
+        - 167.5
+        - 274.0
+        - 380.5
+        - 487.0
+        - 593.5
+        side: left
+        thickness: 12
+        width: 12
+        x: 0
+        y: 12
+    bom:
+        corner_l: 4
+        corner_l_mirror: 4
+        edge_10: 4
+        edge_2: 4
+        edge_6: 4
+        mount_bottom: 10
+        mount_side: 24
+        mount_top: 5
+        mount_top_rear: 5
+        panel: 72
+        plug: 208
+        screw_beam: 22
+        snap_beam: 104
+    capacity_ml: 39600
+    count: 72
+    cy: 23.0
+    depth: 209.0
+    edges:
+    - 10
+    - 6
+    - 2
+    face: 6
+    grid:
+    - 6
+    - 6
+    hardware:
+        cross_dowels: 16
+        m3_nut: 44
+        m3x25: 44
+        m6x25: 16
+        wood_4x12: 44
+    height: 668.0
+    origin:
+    - 23.5
+    - 14.5
+    pitch: 35.5
+    rails:
+    -   i: 0
+        j: 0
+        side: null
+        x: 25.0
+        y: 37.5
+    -   i: 0
+        j: 1
+        side: left
+        x: 25.0
+        y: 73.0
+    -   i: 0
+        j: 2
+        side: null
+        x: 25.0
+        y: 108.5
+    -   i: 0
+        j: 3
+        side: null
+        x: 25.0
+        y: 144.0
+    -   i: 0
+        j: 4
+        side: left
+        x: 25.0
+        y: 179.5
+    -   i: 0
+        j: 5
+        side: null
+        x: 25.0
+        y: 215.0
+    -   i: 0
+        j: 6
+        side: null
+        x: 25.0
+        y: 250.5
+    -   i: 0
+        j: 7
+        side: left
+        x: 25.0
+        y: 286.0
+    -   i: 0
+        j: 8
+        side: null
+        x: 25.0
+        y: 321.5
+    -   i: 0
+        j: 9
+        side: null
+        x: 25.0
+        y: 357.0
+    -   i: 0
+        j: 10
+        side: left
+        x: 25.0
+        y: 392.5
+    -   i: 0
+        j: 11
+        side: null
+        x: 25.0
+        y: 428.0
+    -   i: 0
+        j: 12
+        side: null
+        x: 25.0
+        y: 463.5
+    -   i: 0
+        j: 13
+        side: left
+        x: 25.0
+        y: 499.0
+    -   i: 0
+        j: 14
+        side: null
+        x: 25.0
+        y: 534.5
+    -   i: 0
+        j: 15
+        side: null
+        x: 25.0
+        y: 570.0
+    -   i: 0
+        j: 16
+        side: left
+        x: 25.0
+        y: 605.5
+    -   i: 0
+        j: 17
+        side: null
+        x: 25.0
+        y: 641.0
+    -   i: 1
+        j: 0
+        side: top
+        x: 115.5
+        y: 37.5
+    -   i: 1
+        j: 1
+        side: null
+        x: 115.5
+        y: 73.0
+    -   i: 1
+        j: 2
+        side: null
+        x: 115.5
+        y: 108.5
+    -   i: 1
+        j: 3
+        side: null
+        x: 115.5
+        y: 144.0
+    -   i: 1
+        j: 4
+        side: null
+        x: 115.5
+        y: 179.5
+    -   i: 1
+        j: 5
+        side: null
+        x: 115.5
+        y: 215.0
+    -   i: 1
+        j: 6
+        side: null
+        x: 115.5
+        y: 250.5
+    -   i: 1
+        j: 7
+        side: null
+        x: 115.5
+        y: 286.0
+    -   i: 1
+        j: 8
+        side: null
+        x: 115.5
+        y: 321.5
+    -   i: 1
+        j: 9
+        side: null
+        x: 115.5
+        y: 357.0
+    -   i: 1
+        j: 10
+        side: null
+        x: 115.5
+        y: 392.5
+    -   i: 1
+        j: 11
+        side: null
+        x: 115.5
+        y: 428.0
+    -   i: 1
+        j: 12
+        side: null
+        x: 115.5
+        y: 463.5
+    -   i: 1
+        j: 13
+        side: null
+        x: 115.5
+        y: 499.0
+    -   i: 1
+        j: 14
+        side: null
+        x: 115.5
+        y: 534.5
+    -   i: 1
+        j: 15
+        side: null
+        x: 115.5
+        y: 570.0
+    -   i: 1
+        j: 16
+        side: null
+        x: 115.5
+        y: 605.5
+    -   i: 1
+        j: 17
+        side: bottom
+        x: 115.5
+        y: 641.0
+    -   i: 2
+        j: 0
+        side: top
+        x: 206.0
+        y: 37.5
+    -   i: 2
+        j: 1
+        side: null
+        x: 206.0
+        y: 73.0
+    -   i: 2
+        j: 2
+        side: null
+        x: 206.0
+        y: 108.5
+    -   i: 2
+        j: 3
+        side: null
+        x: 206.0
+        y: 144.0
+    -   i: 2
+        j: 4
+        side: null
+        x: 206.0
+        y: 179.5
+    -   i: 2
+        j: 5
+        side: null
+        x: 206.0
+        y: 215.0
+    -   i: 2
+        j: 6
+        side: null
+        x: 206.0
+        y: 250.5
+    -   i: 2
+        j: 7
+        side: null
+        x: 206.0
+        y: 286.0
+    -   i: 2
+        j: 8
+        side: null
+        x: 206.0
+        y: 321.5
+    -   i: 2
+        j: 9
+        side: null
+        x: 206.0
+        y: 357.0
+    -   i: 2
+        j: 10
+        side: null
+        x: 206.0
+        y: 392.5
+    -   i: 2
+        j: 11
+        side: null
+        x: 206.0
+        y: 428.0
+    -   i: 2
+        j: 12
+        side: null
+        x: 206.0
+        y: 463.5
+    -   i: 2
+        j: 13
+        side: null
+        x: 206.0
+        y: 499.0
+    -   i: 2
+        j: 14
+        side: null
+        x: 206.0
+        y: 534.5
+    -   i: 2
+        j: 15
+        side: null
+        x: 206.0
+        y: 570.0
+    -   i: 2
+        j: 16
+        side: null
+        x: 206.0
+        y: 605.5
+    -   i: 2
+        j: 17
+        side: bottom
+        x: 206.0
+        y: 641.0
+    -   i: 3
+        j: 0
+        side: top
+        x: 296.5
+        y: 37.5
+    -   i: 3
+        j: 1
+        side: null
+        x: 296.5
+        y: 73.0
+    -   i: 3
+        j: 2
+        side: null
+        x: 296.5
+        y: 108.5
+    -   i: 3
+        j: 3
+        side: null
+        x: 296.5
+        y: 144.0
+    -   i: 3
+        j: 4
+        side: null
+        x: 296.5
+        y: 179.5
+    -   i: 3
+        j: 5
+        side: null
+        x: 296.5
+        y: 215.0
+    -   i: 3
+        j: 6
+        side: null
+        x: 296.5
+        y: 250.5
+    -   i: 3
+        j: 7
+        side: null
+        x: 296.5
+        y: 286.0
+    -   i: 3
+        j: 8
+        side: null
+        x: 296.5
+        y: 321.5
+    -   i: 3
+        j: 9
+        side: null
+        x: 296.5
+        y: 357.0
+    -   i: 3
+        j: 10
+        side: null
+        x: 296.5
+        y: 392.5
+    -   i: 3
+        j: 11
+        side: null
+        x: 296.5
+        y: 428.0
+    -   i: 3
+        j: 12
+        side: null
+        x: 296.5
+        y: 463.5
+    -   i: 3
+        j: 13
+        side: null
+        x: 296.5
+        y: 499.0
+    -   i: 3
+        j: 14
+        side: null
+        x: 296.5
+        y: 534.5
+    -   i: 3
+        j: 15
+        side: null
+        x: 296.5
+        y: 570.0
+    -   i: 3
+        j: 16
+        side: null
+        x: 296.5
+        y: 605.5
+    -   i: 3
+        j: 17
+        side: bottom
+        x: 296.5
+        y: 641.0
+    -   i: 4
+        j: 0
+        side: top
+        x: 387.0
+        y: 37.5
+    -   i: 4
+        j: 1
+        side: null
+        x: 387.0
+        y: 73.0
+    -   i: 4
+        j: 2
+        side: null
+        x: 387.0
+        y: 108.5
+    -   i: 4
+        j: 3
+        side: null
+        x: 387.0
+        y: 144.0
+    -   i: 4
+        j: 4
+        side: null
+        x: 387.0
+        y: 179.5
+    -   i: 4
+        j: 5
+        side: null
+        x: 387.0
+        y: 215.0
+    -   i: 4
+        j: 6
+        side: null
+        x: 387.0
+        y: 250.5
+    -   i: 4
+        j: 7
+        side: null
+        x: 387.0
+        y: 286.0
+    -   i: 4
+        j: 8
+        side: null
+        x: 387.0
+        y: 321.5
+    -   i: 4
+        j: 9
+        side: null
+        x: 387.0
+        y: 357.0
+    -   i: 4
+        j: 10
+        side: null
+        x: 387.0
+        y: 392.5
+    -   i: 4
+        j: 11
+        side: null
+        x: 387.0
+        y: 428.0
+    -   i: 4
+        j: 12
+        side: null
+        x: 387.0
+        y: 463.5
+    -   i: 4
+        j: 13
+        side: null
+        x: 387.0
+        y: 499.0
+    -   i: 4
+        j: 14
+        side: null
+        x: 387.0
+        y: 534.5
+    -   i: 4
+        j: 15
+        side: null
+        x: 387.0
+        y: 570.0
+    -   i: 4
+        j: 16
+        side: null
+        x: 387.0
+        y: 605.5
+    -   i: 4
+        j: 17
+        side: bottom
+        x: 387.0
+        y: 641.0
+    -   i: 5
+        j: 0
+        side: top
+        x: 477.5
+        y: 37.5
+    -   i: 5
+        j: 1
+        side: null
+        x: 477.5
+        y: 73.0
+    -   i: 5
+        j: 2
+        side: null
+        x: 477.5
+        y: 108.5
+    -   i: 5
+        j: 3
+        side: null
+        x: 477.5
+        y: 144.0
+    -   i: 5
+        j: 4
+        side: null
+        x: 477.5
+        y: 179.5
+    -   i: 5
+        j: 5
+        side: null
+        x: 477.5
+        y: 215.0
+    -   i: 5
+        j: 6
+        side: null
+        x: 477.5
+        y: 250.5
+    -   i: 5
+        j: 7
+        side: null
+        x: 477.5
+        y: 286.0
+    -   i: 5
+        j: 8
+        side: null
+        x: 477.5
+        y: 321.5
+    -   i: 5
+        j: 9
+        side: null
+        x: 477.5
+        y: 357.0
+    -   i: 5
+        j: 10
+        side: null
+        x: 477.5
+        y: 392.5
+    -   i: 5
+        j: 11
+        side: null
+        x: 477.5
+        y: 428.0
+    -   i: 5
+        j: 12
+        side: null
+        x: 477.5
+        y: 463.5
+    -   i: 5
+        j: 13
+        side: null
+        x: 477.5
+        y: 499.0
+    -   i: 5
+        j: 14
+        side: null
+        x: 477.5
+        y: 534.5
+    -   i: 5
+        j: 15
+        side: null
+        x: 477.5
+        y: 570.0
+    -   i: 5
+        j: 16
+        side: null
+        x: 477.5
+        y: 605.5
+    -   i: 5
+        j: 17
+        side: bottom
+        x: 477.5
+        y: 641.0
+    -   i: 6
+        j: 0
+        side: null
+        x: 568.0
+        y: 37.5
+    -   i: 6
+        j: 1
+        side: right
+        x: 568.0
+        y: 73.0
+    -   i: 6
+        j: 2
+        side: null
+        x: 568.0
+        y: 108.5
+    -   i: 6
+        j: 3
+        side: null
+        x: 568.0
+        y: 144.0
+    -   i: 6
+        j: 4
+        side: right
+        x: 568.0
+        y: 179.5
+    -   i: 6
+        j: 5
+        side: null
+        x: 568.0
+        y: 215.0
+    -   i: 6
+        j: 6
+        side: null
+        x: 568.0
+        y: 250.5
+    -   i: 6
+        j: 7
+        side: right
+        x: 568.0
+        y: 286.0
+    -   i: 6
+        j: 8
+        side: null
+        x: 568.0
+        y: 321.5
+    -   i: 6
+        j: 9
+        side: null
+        x: 568.0
+        y: 357.0
+    -   i: 6
+        j: 10
+        side: right
+        x: 568.0
+        y: 392.5
+    -   i: 6
+        j: 11
+        side: null
+        x: 568.0
+        y: 428.0
+    -   i: 6
+        j: 12
+        side: null
+        x: 568.0
+        y: 463.5
+    -   i: 6
+        j: 13
+        side: right
+        x: 568.0
+        y: 499.0
+    -   i: 6
+        j: 14
+        side: null
+        x: 568.0
+        y: 534.5
+    -   i: 6
+        j: 15
+        side: null
+        x: 568.0
+        y: 570.0
+    -   i: 6
+        j: 16
+        side: right
+        x: 568.0
+        y: 605.5
+    -   i: 6
+        j: 17
+        side: null
+        x: 568.0
+        y: 641.0
+    repeat:
+    - 90.5
+    - 106.5
+    settings:
+        bin: '214'
+        columns: 6
+        name: Workshop 214
+        rows: 6
+    shift: 1.5
+    stock: 12
+    trim:
+        cut_y: 0.1
+        keys_per_panel: 2
+        panels: 12
+        projection: 7.6
+    width: 593.0
+product_name: Workshop 214
+run_scad: true
+run_solidcraft: false
+setup:
+    bin: '214'
+    columns: 6
+    name: Workshop 214
+    rows: 6
+style: ai_version_210
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: organization
+taxonomy_2_capital: Organization
+taxonomy_2_first_letter: o
+taxonomy_2_first_letter_upper: O
+taxonomy_2_length_1: o
+taxonomy_2_length_2: or
+taxonomy_2_length_3: org
+taxonomy_2_length_4: orga
+taxonomy_2_length_5: organ
+taxonomy_2_upper: ORGANIZATION
+taxonomy_2_upper_length_1: O
+taxonomy_2_upper_length_2: OR
+taxonomy_2_upper_length_3: ORG
+taxonomy_2_upper_length_4: ORGA
+taxonomy_2_upper_length_5: ORGAN
+taxonomy_3: storage
+taxonomy_3_capital: Storage
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: st
+taxonomy_3_length_3: sto
+taxonomy_3_length_4: stor
+taxonomy_3_length_5: stora
+taxonomy_3_upper: STORAGE
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: ST
+taxonomy_3_upper_length_3: STO
+taxonomy_3_upper_length_4: STOR
+taxonomy_3_upper_length_5: STORA
+taxonomy_4: drawer_unit
+taxonomy_4_capital: Drawer Unit
+taxonomy_4_first_letter: d
+taxonomy_4_first_letter_upper: D
+taxonomy_4_length_1: d
+taxonomy_4_length_2: dr
+taxonomy_4_length_3: dra
+taxonomy_4_length_4: draw
+taxonomy_4_length_5: drawe
+taxonomy_4_upper: DRAWER_UNIT
+taxonomy_4_upper_length_1: D
+taxonomy_4_upper_length_2: DR
+taxonomy_4_upper_length_3: DRA
+taxonomy_4_upper_length_4: DRAW
+taxonomy_4_upper_length_5: DRAWE
+taxonomy_5: modular_wrap
+taxonomy_5_capital: Modular Wrap
+taxonomy_5_first_letter: m
+taxonomy_5_first_letter_upper: M
+taxonomy_5_length_1: m
+taxonomy_5_length_2: mo
+taxonomy_5_length_3: mod
+taxonomy_5_length_4: modu
+taxonomy_5_length_5: modul
+taxonomy_5_upper: MODULAR_WRAP
+taxonomy_5_upper_length_1: M
+taxonomy_5_upper_length_2: MO
+taxonomy_5_upper_length_3: MOD
+taxonomy_5_upper_length_4: MODU
+taxonomy_5_upper_length_5: MODUL
+taxonomy_6: workshop_214
+taxonomy_6_capital: Workshop 214
+taxonomy_6_first_letter: w
+taxonomy_6_first_letter_upper: W
+taxonomy_6_length_1: w
+taxonomy_6_length_2: wo
+taxonomy_6_length_3: wor
+taxonomy_6_length_4: work
+taxonomy_6_length_5: works
+taxonomy_6_upper: WORKSHOP_214
+taxonomy_6_upper_length_1: W
+taxonomy_6_upper_length_2: WO
+taxonomy_6_upper_length_3: WOR
+taxonomy_6_upper_length_4: WORK
+taxonomy_6_upper_length_5: WORKS
+taxonomy_7: v210
+taxonomy_7_capital: V210
+taxonomy_7_first_letter: v
+taxonomy_7_first_letter_upper: V
+taxonomy_7_length_1: v
+taxonomy_7_length_2: v2
+taxonomy_7_length_3: v21
+taxonomy_7_length_4: v210
+taxonomy_7_length_5: v210
+taxonomy_7_upper: V210
+taxonomy_7_upper_length_1: V
+taxonomy_7_upper_length_2: V2
+taxonomy_7_upper_length_3: V21
+taxonomy_7_upper_length_4: V210
+taxonomy_7_upper_length_5: V210
+taxonomy_8: ''
+taxonomy_9: ''
+variant: wrap-workshop_214
+version: 210

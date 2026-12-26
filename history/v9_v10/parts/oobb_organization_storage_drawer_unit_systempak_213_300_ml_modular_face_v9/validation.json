@@ -1,0 +1,157 @@
+{
+  "meshes": true,
+  "lap_depth_mm": 1.5,
+  "stack_mm": 3.0,
+  "prints": {
+    "A": {
+      "size_mm": [
+        104.5,
+        89.0,
+        3.0
+      ],
+      "bodies": 1,
+      "square_sizes_mm": [
+        [
+          5.6,
+          5.6
+        ],
+        [
+          5.6,
+          5.6
+        ],
+        [
+          5.6,
+          5.6
+        ],
+        [
+          5.6,
+          5.6
+        ]
+      ],
+      "unsupported_area_mm2": 0.0,
+      "column_gap_mm": 3.0
+    },
+    "B": {
+      "size_mm": [
+        104.5,
+        89.0,
+        3.0
+      ],
+      "bodies": 1,
+      "square_sizes_mm": [
+        [
+          5.6,
+          5.6
+        ],
+        [
+          5.6,
+          5.6
+        ],
+        [
+          5.6,
+          5.6
+        ],
+        [
+          5.6,
+          5.6
+        ]
+      ],
+      "unsupported_area_mm2": 0.0,
+      "column_gap_mm": 3.0
+    }
+  },
+  "laser_target_mm": 5.2,
+  "print_cad_mm": 5.6,
+  "allowance_per_side_mm": 0.2,
+  "gauge": {
+    "square_sizes_mm": [
+      [
+        5.2,
+        5.2
+      ],
+      [
+        5.3,
+        5.3
+      ],
+      [
+        5.4,
+        5.4
+      ],
+      [
+        5.5,
+        5.5
+      ],
+      [
+        5.6,
+        5.6
+      ],
+      [
+        5.7,
+        5.7
+      ],
+      [
+        5.8,
+        5.8
+      ]
+    ],
+    "slice": {
+      "project_sha256": "a8c6c8a962b035b9ffa039f73d7871dd0223fc02c9d189c44e9c7d114326bbc1",
+      "sliced_plates": 1,
+      "sliced_objects": 2,
+      "checked_filament_slots": [
+        2
+      ],
+      "warnings": {}
+    }
+  },
+  "combined_stl": {
+    "bodies": 2,
+    "size_mm": [
+      212.5,
+      89.0,
+      3.0
+    ],
+    "minimum_gap_mm": 3.5
+  },
+  "beam_span_mm": 203.0,
+  "joiner_beam": "oobb_organization_storage_drawer_unit_joiner_beam_3_mm_gap_v9",
+  "column_gap_mm": 3.0,
+  "same_size": {
+    "tiles": 4,
+    "drawers_per_face": {
+      "213": 4
+    },
+    "shared_beams": 4,
+    "minimum_seam_mm": 0.2,
+    "installed_checks": 32,
+    "max_overlap_mm3": 0.0,
+    "tile_overlap_mm3": 0.0,
+    "cap_stems_checked": 8,
+    "open_drawer_sweeps": 8,
+    "passage_overlap_mm3": 0.0
+  },
+  "mixed": {
+    "tiles": 4,
+    "drawers_per_face": {
+      "209": 4,
+      "213": 2
+    },
+    "shared_beams": 4,
+    "minimum_seam_mm": 0.2,
+    "installed_checks": 32,
+    "max_overlap_mm3": 0.0,
+    "tile_overlap_mm3": 0.0,
+    "cap_stems_checked": 8,
+    "open_drawer_sweeps": 4,
+    "passage_overlap_mm3": 0.0
+  },
+  "mixed_slice": {
+    "project_sha256": "c6de7e030a3fe8121be3e8f678289879895e782b4c2c9bbab2b8d044b114de19",
+    "sliced_plates": 1,
+    "sliced_objects": 4,
+    "checked_filament_slots": [
+      2
+    ],
+    "warnings": {}
+  }
+}

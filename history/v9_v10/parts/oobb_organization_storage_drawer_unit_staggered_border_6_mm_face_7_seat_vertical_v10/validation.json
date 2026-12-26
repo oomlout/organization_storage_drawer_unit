@@ -1,0 +1,12 @@
+{
+  "meshes": true,
+  "size_mm": [
+    13.4,
+    226.4,
+    3.0
+  ],
+  "bodies": 1,
+  "square_count": 7,
+  "min_wall_mm": 2.4,
+  "stack_height_mm": 15.0
+}

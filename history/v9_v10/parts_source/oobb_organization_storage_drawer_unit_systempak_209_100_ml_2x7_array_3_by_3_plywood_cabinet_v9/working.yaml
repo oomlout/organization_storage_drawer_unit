@@ -1,0 +1,98 @@
+beam_adapter:
+  cap: front_plug_6mm_beam
+  corner_clearance_mm: 0.1
+  height_mm: 11.2
+  kit: working_beam_adapters_6mm.3mf
+  original_panel_mm: 6.0
+  original_span_mm: 197.0
+  screw_ends: 72
+  screw_kit: working_screw_beam_spacers_6mm.3mf
+  snap_ends: 306
+  spacer: beam_adapter_6mm_to_3mm
+  spacer_mm: 3.0
+  stem_width_mm: 2.6
+  trial: working_beam_adapter_trial.3mf
+  width_mm: 9.4
+cabinet:
+  cap_overhang_mm: 0
+  host: 2x7
+  plywood_mm: 12
+  runner_mm: 2
+  runner_width_mm: 15
+  side_gap_mm: 0
+  top_gap_mm: 0.6
+  units_across: 3
+  units_high: 3
+laser_cap:
+  component: front_plug_square_laser_3mm
+  count: 306
+  kit: working_caps_laser_3mm.3mf
+  max_receiver_interference_mm: 0.2
+  panel_thickness: 3.0
+  stem_width: 3.0
+oobb_details:
+  beam_adapter:
+    cap: front_plug_6mm_beam
+    corner_clearance_mm: 0.1
+    height_mm: 11.2
+    kit: working_beam_adapters_6mm.3mf
+    original_panel_mm: 6.0
+    original_span_mm: 197.0
+    screw_ends: 72
+    screw_kit: working_screw_beam_spacers_6mm.3mf
+    snap_ends: 306
+    spacer: beam_adapter_6mm_to_3mm
+    spacer_mm: 3.0
+    stem_width_mm: 2.6
+    trial: working_beam_adapter_trial.3mf
+    width_mm: 9.4
+  cabinet:
+    cap_overhang_mm: 0
+    host: 2x7
+    plywood_mm: 12
+    runner_mm: 2
+    runner_width_mm: 15
+    side_gap_mm: 0
+    top_gap_mm: 0.6
+    units_across: 3
+    units_high: 3
+  laser_cap:
+    component: front_plug_square_laser_3mm
+    count: 306
+    kit: working_caps_laser_3mm.3mf
+    max_receiver_interference_mm: 0.2
+    panel_thickness: 3.0
+    stem_width: 3.0
+  part_role: cabinet
+  product_name: Three by three 2x7 drawer cabinet
+  style: ai_version_9
+  taxonomy_1: oobb
+  taxonomy_2: organization
+  taxonomy_3: storage
+  taxonomy_4: drawer_unit
+  taxonomy_5: systempak_209_100_ml
+  taxonomy_6: 2x7_array
+  taxonomy_7: 3_by_3_plywood_cabinet
+  taxonomy_8: v9
+  variant: cabinet-3x3
+  version: 9
+part_role: cabinet
+product_name: Three by three 2x7 drawer cabinet
+style: ai_version_9
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: organization
+taxonomy_3: storage
+taxonomy_4: drawer_unit
+taxonomy_5: systempak_209_100_ml
+taxonomy_6: 2x7_array
+taxonomy_7: 3_by_3_plywood_cabinet
+taxonomy_8: v9
+taxonomy_9: ''
+variant: cabinet-3x3
+version: 9

@@ -1,0 +1,41 @@
+beam:
+  extension_mm: 5.2
+  gap_mm: 7
+  runner_mm: 13.2
+oobb_details:
+  beam:
+    extension_mm: 5.2
+    gap_mm: 7
+    runner_mm: 13.2
+  part_role: joiner_beam
+  product_name: V210 shared snap beam for a 7 mm column gap
+  style: ai_version_210
+  taxonomy_1: oobb
+  taxonomy_2: organization
+  taxonomy_3: storage
+  taxonomy_4: drawer_unit
+  taxonomy_5: joiner_beam
+  taxonomy_6: 7_mm_gap
+  taxonomy_7: v210
+  variant: joiner-beam-7
+  version: 210
+part_role: joiner_beam
+product_name: V210 shared snap beam for a 7 mm column gap
+style: ai_version_210
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: organization
+taxonomy_3: storage
+taxonomy_4: drawer_unit
+taxonomy_5: joiner_beam
+taxonomy_6: 7_mm_gap
+taxonomy_7: v210
+taxonomy_8: ''
+taxonomy_9: ''
+variant: joiner-beam-7
+version: 210

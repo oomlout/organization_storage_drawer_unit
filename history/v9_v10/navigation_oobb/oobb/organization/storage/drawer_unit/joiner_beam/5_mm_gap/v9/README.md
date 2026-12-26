@@ -1,0 +1,1 @@
+[Part files and assembly guide](../../../../../../../../parts/oobb_organization_storage_drawer_unit_joiner_beam_5_mm_gap_v9/README.md)

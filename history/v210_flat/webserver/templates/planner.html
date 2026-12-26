@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Array planner · OOBB</title>
+<link rel="stylesheet" href="/static/planner.css">
+</head>
+<body>
+<header><a href="/drawers" class="logo"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+<rect width="34" height="34" rx="8" fill="#00b1b7"/><path d="M7 8h20v7H7zM7 19h20v7H7z" fill="#122828"/><path d="M14 9h6m-6 11h6" stroke="white" stroke-width="2"/></svg>OOBB</a><span class="crumb">/</span> Array planner
+<select id="saved" aria-label="Open saved array"><option value="">Saved arrays</option></select></header>
+<main>
+<aside>
+<h1>Storage array</h1>
+<form id="controls">
+<label>Bin size<select name="bin">{% for id,b in bins.items() %}<option value="{{id}}">Systempak {{id}} · {{b.capacity_ml}} ml</option>{% endfor %}</select></label>
+<div id="size"></div>
+<label>Surround<select name="shape"><option value="square">Square · 4 equal boards</option><option value="rectangle">Rectangle · 2 matched pairs</option></select></label>
+<div id="limits">
+<div class="pair">
+<label>Face width (mm)<input name="width" type="number" min="1" max="3000" step="any" required></label>
+<label>Face height (mm)<input name="height" type="number" min="1" max="3000" step="any" required></label>
+</div>
+<button type="button" id="fill">Fill max</button>
+<small id="fit-status" role="status">Enter the exact laser-cut face size.</small>
+</div>
+<div class="pair" id="grid"><label>Columns<input name="columns" type="number" min="1" max="32" required></label><label>Rows<input name="rows" type="number" min="1" max="90" required></label></div>
+<div class="spacing">
+<strong>Automatic spacing</strong><span>mm</span>
+<dl id="distances">
+<dt>Face clearance per side</dt><dd id="clearance"></dd>
+<dt>Left &amp; right</dt><dd id="side"></dd>
+<dt>Top &amp; bottom</dt><dd id="end"></dd>
+<dt>Between columns</dt><dd id="column-gap"></dd>
+<dt>Between rows</dt><dd id="gap"></dd>
+<dt>Side hole inset</dt><dd id="inset"></dd>
+<dt>Top / bottom inset</dt><dd id="caps"></dd>
+</dl>
+<small>Margins measured from the inside of the plywood.</small>
+</div>
+<label>Array name<input name="name" maxlength="56" placeholder="e.g. Workshop fixings" required></label>
+<button id="save">Save &amp; build files <span>↗</span></button>
+</form>
+</aside>
+<section>
+<div class="strip"><div><h2 id="title">Front elevation</h2><span id="sub"></span></div><div class="switch tabs"><label><input type="radio" name="view" value="assembly" checked>Assembly</label><label><input type="radio" name="view" value="face">Laser face</label><label><input type="radio" name="view" value="wrap">Wrap</label></div></div>
+<div class="drawing">
+<svg id="drawing" role="img" aria-label="Dimensioned front view of the storage array"></svg>
+<div class="zoom"><button id="minus" aria-label="Zoom out">−</button><button id="fit">Fit</button><button id="plus" aria-label="Zoom in">+</button></div>
+</div>
+<div id="key" class="legend"><span><i></i>3 mm face</span><span><i></i>Snap</span><span><i></i>Screw beam</span><span><i></i>12 mm ply</span><span><i></i>Beam bracket</span><span><i></i>L corner</span><span><i></i>M6 hole</span></div>
+<div class="stats"><div>Total bins<b id="bins"></b></div><div>Face size · mm<b id="plate"></b></div><div>Board lengths · mm<b id="cut"></b></div></div>
+<div id="beam-guide" aria-live="polite" hidden>
+<div><strong id="beam-size"></strong><span id="beam-counts"></span></div>
+<a id="beam-download" download>Download beam STL</a>
+</div>
+<div id="note" role="status"></div><div id="files"></div>
+</section>
+</main>
+<script id="data" type="application/json">{{dict(defaults=defaults,designs=designs)|tojson}}</script>
+<script src="/static/planner.js"></script></body></html>

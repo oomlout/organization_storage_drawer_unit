@@ -1,0 +1,700 @@
+bip_39_2_word_array:
+- amateur
+- meat
+bip_39_2_word_no_space: amateurmeat
+bip_39_2_word_space: amateur meat
+bip_39_2_word_underscore: amateur_meat
+bip_39_3_word_array:
+- amateur
+- meat
+- task
+bip_39_3_word_no_space: amateurmeattask
+bip_39_3_word_space: amateur meat task
+bip_39_3_word_underscore: amateur_meat_task
+bip_39_4_word_array:
+- amateur
+- meat
+- task
+- toward
+bip_39_4_word_no_space: amateurmeattasktoward
+bip_39_4_word_space: amateur meat task toward
+bip_39_4_word_underscore: amateur_meat_task_toward
+bip_39_full_array:
+- amateur
+- meat
+- task
+- toward
+- kangaroo
+- pair
+- picnic
+- wing
+- hammer
+- text
+- possible
+- sugar
+bip_39_full_no_space: amateurmeattasktowardkangaroopairpicnicwinghammertextpossiblesugar
+bip_39_full_space: amateur meat task toward kangaroo pair picnic wing hammer text
+    possible sugar
+bip_39_full_underscore: amateur_meat_task_toward_kangaroo_pair_picnic_wing_hammer_text_possible_sugar
+column: 2
+container: packaging_takeaway_container_rectangle_300_ml_capacity_109_mm_width_86_mm_height_52_mm_depth_tamper_evident_systempak_213
+directory: parts/oobb_organization_storage_drawer_unit_laser_array_tall_bins_300_v9
+drawer_count: 16
+id: oobb_organization_storage_drawer_unit_laser_array_tall_bins_300_v9
+id_no_class: oobb_organization_storage_drawer_unit_laser_array_tall_bins_300_v9
+id_no_size: oobb_organization_storage_drawer_unit_laser_array_tall_bins_300_v9
+id_no_type: oobb_organization_storage_drawer_unit_laser_array_tall_bins_300_v9
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_organization_storage_drawer_unit_laser_array_tall_bins_300_v9
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_organization_storage_drawer_unit_laser_array_tall_bins_300_v9
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_organization_storage_drawer_unit_laser_array_tall_bins_300_v9
+md5: 07b143787307993e290fdd689bf6a26c
+md5_10: 07b1437873
+md5_10_upper: 07B1437873
+md5_5: 07b14
+md5_5_upper: 07B14
+md5_6: 07b143
+md5_6_alpha: asznsr
+md5_6_alpha_legacy: aszn
+md5_6_alpha_upper: ASZNSR
+md5_6_upper: 07B143
+name: Oobb Organization Storage Drawer Unit Laser Array Tall Bins 300 V9
+name_no_class: Oobb Organization Storage Drawer Unit Laser Array Tall Bins 300 V9
+name_no_size: Oobb Organization Storage Drawer Unit Laser Array Tall Bins 300 V9
+name_no_type: Oobb Organization Storage Drawer Unit Laser Array Tall Bins 300 V9
+oobb_details:
+    column: 2
+    container: packaging_takeaway_container_rectangle_300_ml_capacity_109_mm_width_86_mm_height_52_mm_depth_tamper_evident_systempak_213
+    drawer_count: 16
+    part_role: laser_array
+    plan:
+        H: 325.0
+        W: 325.0
+        arm: 32.1
+        bin_spec:
+            across: 86
+            capacity_ml: 300
+            container: packaging_takeaway_container_rectangle_300_ml_capacity_109_mm_width_86_mm_height_52_mm_depth_tamper_evident_systempak_213
+            depth: 109
+            height: 52
+        boards:
+        -   h: 12
+            length: 313.0
+            side: Top
+            w: 313.0
+            x: 0
+            y: 0
+        -   h: 313.0
+            length: 313.0
+            side: Right
+            w: 12
+            x: 313.0
+            y: 0
+        -   h: 12
+            length: 313.0
+            side: Bottom
+            w: 313.0
+            x: 12
+            y: 313.0
+        -   h: 313.0
+            length: 313.0
+            side: Left
+            w: 12
+            x: 0
+            y: 12
+        bracket:
+            channel_clearance: 0.2
+            grip: 15
+            hole_diameter: 6.6
+            id: oobb_part_organize_shelf_bracket_corner_l_12_mm_stock_m6_long_30_mm_offset_19_mm_depth
+            offset: 30
+            plate: 4
+            radius: 7.6
+            stock: 12
+        cap_insets:
+            bottom: 10.5
+            top: 13.6
+        column_gap: 105.0
+        corners:
+        -   turn: 0
+            x: 6.0
+            y: 6.0
+        -   turn: 90
+            x: 319.0
+            y: 6.0
+        -   turn: 180
+            x: 319.0
+            y: 319.0
+        -   turn: 270
+            x: 6.0
+            y: 319.0
+        count: 16
+        depth: 209
+        face:
+        - 300.0
+        - 300.0
+        first:
+        - 66.25
+        - 31.400000000000006
+        hole: 5.2
+        inset: 9.6
+        joint_pitch: 15.6
+        margins:
+            end: 19.4
+            side: 10.5
+        mounts:
+        -   screw: true
+            support: false
+            x: 21.6
+            y: 51.4
+        -   screw: false
+            support: false
+            x: 110.9
+            y: 51.4
+        -   screw: false
+            support: false
+            x: 214.1
+            y: 51.4
+        -   screw: true
+            support: false
+            x: 303.4
+            y: 51.4
+        -   screw: false
+            support: false
+            x: 21.6
+            y: 120.63333
+        -   screw: false
+            support: false
+            x: 110.9
+            y: 120.63333
+        -   screw: false
+            support: false
+            x: 214.1
+            y: 120.63333
+        -   screw: false
+            support: false
+            x: 303.4
+            y: 120.63333
+        -   screw: false
+            support: false
+            x: 21.6
+            y: 189.86667
+        -   screw: false
+            support: false
+            x: 110.9
+            y: 189.86667
+        -   screw: false
+            support: false
+            x: 214.1
+            y: 189.86667
+        -   screw: false
+            support: false
+            x: 303.4
+            y: 189.86667
+        -   screw: true
+            support: false
+            x: 21.6
+            y: 259.1
+        -   screw: false
+            support: false
+            x: 110.9
+            y: 259.1
+        -   screw: false
+            support: false
+            x: 214.1
+            y: 259.1
+        -   screw: true
+            support: false
+            x: 303.4
+            y: 259.1
+        -   screw: true
+            support: true
+            turn: 90
+            x: 152.9
+            y: 25.6
+        -   screw: true
+            support: true
+            turn: 90
+            x: 172.1
+            y: 25.6
+        -   screw: true
+            support: true
+            turn: -90
+            x: 152.9
+            y: 302.5
+        -   screw: true
+            support: true
+            turn: -90
+            x: 172.1
+            y: 302.5
+        opening:
+        - 87.5
+        - 54.5
+        outer:
+        - 328.2
+        - 328.2
+        panel: 3.0
+        pitch:
+        - 192.5
+        - 69.23333333333333
+        plates:
+        -   holes:
+            -   - 21.6
+                - 51.4
+            m6:
+            - 6.0
+            - 51.4
+            part: edge_joint_m6
+            side: left
+        -   holes:
+            -   - 21.6
+                - 259.1
+            m6:
+            - 6.0
+            - 259.1
+            part: edge_joint_m6
+            side: left
+        -   holes:
+            -   - 303.4
+                - 51.4
+            m6:
+            - 319.0
+            - 51.4
+            part: edge_joint_m6
+            side: right
+        -   holes:
+            -   - 303.4
+                - 259.1
+            m6:
+            - 319.0
+            - 259.1
+            part: edge_joint_m6
+            side: right
+        -   holes:
+            -   - 152.9
+                - 25.6
+            -   - 172.1
+                - 25.6
+            m6:
+            - 162.5
+            - 6.0
+            part: plywood_seam_top_m6
+            side: top
+        -   holes:
+            -   - 152.9
+                - 302.5
+            -   - 172.1
+                - 302.5
+            m6:
+            - 162.5
+            - 319.0
+            part: plywood_seam_bottom_m6
+            side: bottom
+        relief: 2.0999999999999996
+        row_gap: 14.73333
+        row_gaps:
+        - 14.73333
+        - 14.73333
+        - 14.73333
+        row_tops:
+        - 31.4
+        - 100.633333333
+        - 169.866666667
+        - 239.1
+        runner_extension: 0
+        screw_extension: 0
+        settings:
+            across: 1.5
+            bin: '213'
+            clearance: 0.5
+            columns: 2
+            corner: 0.5
+            height: 300.0
+            name: Tall bins 300
+            rows: 4
+            shape: square
+            vertical: 2.5
+            width: 300.0
+        stock: 12
+        upright_pitch: null
+    product_name: Tall bins 300
+    row: 4
+    style: ai_version_9
+    taxonomy_1: oobb
+    taxonomy_2: organization
+    taxonomy_3: storage
+    taxonomy_4: drawer_unit
+    taxonomy_5: laser_array
+    taxonomy_6: tall_bins_300
+    taxonomy_7: v9
+    variant: laser-tall_bins_300
+    version: 9
+oomp_key: oomp_oobb_organization_storage_drawer_unit_laser_array_tall_bins_300_v9
+part_role: laser_array
+plan:
+    H: 325.0
+    W: 325.0
+    arm: 32.1
+    bin_spec:
+        across: 86
+        capacity_ml: 300
+        container: packaging_takeaway_container_rectangle_300_ml_capacity_109_mm_width_86_mm_height_52_mm_depth_tamper_evident_systempak_213
+        depth: 109
+        height: 52
+    boards:
+    -   h: 12
+        length: 313.0
+        side: Top
+        w: 313.0
+        x: 0
+        y: 0
+    -   h: 313.0
+        length: 313.0
+        side: Right
+        w: 12
+        x: 313.0
+        y: 0
+    -   h: 12
+        length: 313.0
+        side: Bottom
+        w: 313.0
+        x: 12
+        y: 313.0
+    -   h: 313.0
+        length: 313.0
+        side: Left
+        w: 12
+        x: 0
+        y: 12
+    bracket:
+        channel_clearance: 0.2
+        grip: 15
+        hole_diameter: 6.6
+        id: oobb_part_organize_shelf_bracket_corner_l_12_mm_stock_m6_long_30_mm_offset_19_mm_depth
+        offset: 30
+        plate: 4
+        radius: 7.6
+        stock: 12
+    cap_insets:
+        bottom: 10.5
+        top: 13.6
+    column_gap: 105.0
+    corners:
+    -   turn: 0
+        x: 6.0
+        y: 6.0
+    -   turn: 90
+        x: 319.0
+        y: 6.0
+    -   turn: 180
+        x: 319.0
+        y: 319.0
+    -   turn: 270
+        x: 6.0
+        y: 319.0
+    count: 16
+    depth: 209
+    face:
+    - 300.0
+    - 300.0
+    first:
+    - 66.25
+    - 31.400000000000006
+    hole: 5.2
+    inset: 9.6
+    joint_pitch: 15.6
+    margins:
+        end: 19.4
+        side: 10.5
+    mounts:
+    -   screw: true
+        support: false
+        x: 21.6
+        y: 51.4
+    -   screw: false
+        support: false
+        x: 110.9
+        y: 51.4
+    -   screw: false
+        support: false
+        x: 214.1
+        y: 51.4
+    -   screw: true
+        support: false
+        x: 303.4
+        y: 51.4
+    -   screw: false
+        support: false
+        x: 21.6
+        y: 120.63333
+    -   screw: false
+        support: false
+        x: 110.9
+        y: 120.63333
+    -   screw: false
+        support: false
+        x: 214.1
+        y: 120.63333
+    -   screw: false
+        support: false
+        x: 303.4
+        y: 120.63333
+    -   screw: false
+        support: false
+        x: 21.6
+        y: 189.86667
+    -   screw: false
+        support: false
+        x: 110.9
+        y: 189.86667
+    -   screw: false
+        support: false
+        x: 214.1
+        y: 189.86667
+    -   screw: false
+        support: false
+        x: 303.4
+        y: 189.86667
+    -   screw: true
+        support: false
+        x: 21.6
+        y: 259.1
+    -   screw: false
+        support: false
+        x: 110.9
+        y: 259.1
+    -   screw: false
+        support: false
+        x: 214.1
+        y: 259.1
+    -   screw: true
+        support: false
+        x: 303.4
+        y: 259.1
+    -   screw: true
+        support: true
+        turn: 90
+        x: 152.9
+        y: 25.6
+    -   screw: true
+        support: true
+        turn: 90
+        x: 172.1
+        y: 25.6
+    -   screw: true
+        support: true
+        turn: -90
+        x: 152.9
+        y: 302.5
+    -   screw: true
+        support: true
+        turn: -90
+        x: 172.1
+        y: 302.5
+    opening:
+    - 87.5
+    - 54.5
+    outer:
+    - 328.2
+    - 328.2
+    panel: 3.0
+    pitch:
+    - 192.5
+    - 69.23333333333333
+    plates:
+    -   holes:
+        -   - 21.6
+            - 51.4
+        m6:
+        - 6.0
+        - 51.4
+        part: edge_joint_m6
+        side: left
+    -   holes:
+        -   - 21.6
+            - 259.1
+        m6:
+        - 6.0
+        - 259.1
+        part: edge_joint_m6
+        side: left
+    -   holes:
+        -   - 303.4
+            - 51.4
+        m6:
+        - 319.0
+        - 51.4
+        part: edge_joint_m6
+        side: right
+    -   holes:
+        -   - 303.4
+            - 259.1
+        m6:
+        - 319.0
+        - 259.1
+        part: edge_joint_m6
+        side: right
+    -   holes:
+        -   - 152.9
+            - 25.6
+        -   - 172.1
+            - 25.6
+        m6:
+        - 162.5
+        - 6.0
+        part: plywood_seam_top_m6
+        side: top
+    -   holes:
+        -   - 152.9
+            - 302.5
+        -   - 172.1
+            - 302.5
+        m6:
+        - 162.5
+        - 319.0
+        part: plywood_seam_bottom_m6
+        side: bottom
+    relief: 2.0999999999999996
+    row_gap: 14.73333
+    row_gaps:
+    - 14.73333
+    - 14.73333
+    - 14.73333
+    row_tops:
+    - 31.4
+    - 100.633333333
+    - 169.866666667
+    - 239.1
+    runner_extension: 0
+    screw_extension: 0
+    settings:
+        across: 1.5
+        bin: '213'
+        clearance: 0.5
+        columns: 2
+        corner: 0.5
+        height: 300.0
+        name: Tall bins 300
+        rows: 4
+        shape: square
+        vertical: 2.5
+        width: 300.0
+    stock: 12
+    upright_pitch: null
+product_name: Tall bins 300
+row: 4
+style: ai_version_9
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: organization
+taxonomy_2_capital: Organization
+taxonomy_2_first_letter: o
+taxonomy_2_first_letter_upper: O
+taxonomy_2_length_1: o
+taxonomy_2_length_2: or
+taxonomy_2_length_3: org
+taxonomy_2_length_4: orga
+taxonomy_2_length_5: organ
+taxonomy_2_upper: ORGANIZATION
+taxonomy_2_upper_length_1: O
+taxonomy_2_upper_length_2: OR
+taxonomy_2_upper_length_3: ORG
+taxonomy_2_upper_length_4: ORGA
+taxonomy_2_upper_length_5: ORGAN
+taxonomy_3: storage
+taxonomy_3_capital: Storage
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: st
+taxonomy_3_length_3: sto
+taxonomy_3_length_4: stor
+taxonomy_3_length_5: stora
+taxonomy_3_upper: STORAGE
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: ST
+taxonomy_3_upper_length_3: STO
+taxonomy_3_upper_length_4: STOR
+taxonomy_3_upper_length_5: STORA
+taxonomy_4: drawer_unit
+taxonomy_4_capital: Drawer Unit
+taxonomy_4_first_letter: d
+taxonomy_4_first_letter_upper: D
+taxonomy_4_length_1: d
+taxonomy_4_length_2: dr
+taxonomy_4_length_3: dra
+taxonomy_4_length_4: draw
+taxonomy_4_length_5: drawe
+taxonomy_4_upper: DRAWER_UNIT
+taxonomy_4_upper_length_1: D
+taxonomy_4_upper_length_2: DR
+taxonomy_4_upper_length_3: DRA
+taxonomy_4_upper_length_4: DRAW
+taxonomy_4_upper_length_5: DRAWE
+taxonomy_5: laser_array
+taxonomy_5_capital: Laser Array
+taxonomy_5_first_letter: l
+taxonomy_5_first_letter_upper: L
+taxonomy_5_length_1: l
+taxonomy_5_length_2: la
+taxonomy_5_length_3: las
+taxonomy_5_length_4: lase
+taxonomy_5_length_5: laser
+taxonomy_5_upper: LASER_ARRAY
+taxonomy_5_upper_length_1: L
+taxonomy_5_upper_length_2: LA
+taxonomy_5_upper_length_3: LAS
+taxonomy_5_upper_length_4: LASE
+taxonomy_5_upper_length_5: LASER
+taxonomy_6: tall_bins_300
+taxonomy_6_capital: Tall Bins 300
+taxonomy_6_first_letter: t
+taxonomy_6_first_letter_upper: T
+taxonomy_6_length_1: t
+taxonomy_6_length_2: ta
+taxonomy_6_length_3: tal
+taxonomy_6_length_4: tall
+taxonomy_6_length_5: tall_
+taxonomy_6_upper: TALL_BINS_300
+taxonomy_6_upper_length_1: T
+taxonomy_6_upper_length_2: TA
+taxonomy_6_upper_length_3: TAL
+taxonomy_6_upper_length_4: TALL
+taxonomy_6_upper_length_5: TALL_
+taxonomy_7: v9
+taxonomy_7_capital: V9
+taxonomy_7_first_letter: v
+taxonomy_7_first_letter_upper: V
+taxonomy_7_length_1: v
+taxonomy_7_length_2: v9
+taxonomy_7_length_3: v9
+taxonomy_7_length_4: v9
+taxonomy_7_length_5: v9
+taxonomy_7_upper: V9
+taxonomy_7_upper_length_1: V
+taxonomy_7_upper_length_2: V9
+taxonomy_7_upper_length_3: V9
+taxonomy_7_upper_length_4: V9
+taxonomy_7_upper_length_5: V9
+taxonomy_8: ''
+taxonomy_9: ''
+variant: laser-tall_bins_300
+version: 9

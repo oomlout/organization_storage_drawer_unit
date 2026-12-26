@@ -1,0 +1,9 @@
+{
+  "extension_mm": 10.2,
+  "gap_mm": 12,
+  "runner_mm": 18.2,
+  "bom": {
+    "3dpr": 1
+  },
+  "beam_span_mm": 203.0
+}

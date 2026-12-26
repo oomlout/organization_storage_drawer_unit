@@ -1,0 +1,17 @@
+Fit a two-beam seam plate at each junction along the top and bottom. Each handed corner plate catches one beam and covers the meeting edges of the side and cap. Its single wood screw enters the cap at the centre of the plywood corner. Select left or right while facing the cabinet. Use an upright two-beam plate at each tier seam on a side. The 3.5 × 16 mm countersunk wood screw is centred 6 mm from the outer plywood face.
+Remove the screw and adapter at each participating corner. Seat one pair of guide cheeks in each exposed beam receiver. Refit each M3 screw into its captive beam nut. Mark the plywood through the other hole, drill a Ø2.5 mm pilot 16 mm deep in the centre of the edge, then fit the wood screw. Test the pilot in an offcut.
+plywood_double_41p5.stl  1x1 flush, 2x2 flush
+plywood_seam_top_13p6.stl  1x1 top seam, 2x2 top seam
+plywood_corner_top_13p6_right.stl  1x1 top right corner, viewed from outside, 2x2 top right corner, viewed from outside
+plywood_corner_top_13p6_left.stl  1x1 top left corner, viewed from outside, 2x2 top left corner, viewed from outside
+plywood_seam_bottom_28p5.stl  1x1 bottom seam, 2x2 bottom seam
+plywood_corner_bottom_28p5_right.stl  1x1 bottom right corner, viewed from outside, 2x2 bottom right corner, viewed from outside
+plywood_corner_bottom_28p5_left.stl  1x1 bottom left corner, viewed from outside, 2x2 bottom left corner, viewed from outside
+plywood_double_32p5.stl  2x7 flush
+plywood_double_34p5.stl  2x7 with 2 mm tier gap
+plywood_seam_top_22p6.stl  2x7 top seam
+plywood_corner_top_22p6_right.stl  2x7 top right corner, viewed from outside
+plywood_corner_top_22p6_left.stl  2x7 top left corner, viewed from outside
+plywood_seam_bottom_10p5.stl  2x7 bottom seam
+plywood_corner_bottom_10p5_right.stl  2x7 bottom right corner, viewed from outside
+plywood_corner_bottom_10p5_left.stl  2x7 bottom left corner, viewed from outside

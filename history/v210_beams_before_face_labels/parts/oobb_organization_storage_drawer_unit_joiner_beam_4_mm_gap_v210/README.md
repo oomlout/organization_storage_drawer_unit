@@ -1,0 +1,7 @@
+# V210 shared snap beam for a 4 mm column gap
+
+[Source](3dpr.scad) · [STL](3dpr.stl) · [Print](working.3mf)
+
+Use one 4 mm gap beam at each shared column receiver. The runner is 10.2 mm wide. Print on its side as supplied. Keep the orientation shown in the assembly. Fit a printed-face cap at each end for printed tiles or a laser cap for cut sheet. Use the original outer screw beams at the plywood brackets.
+
+[Checks](validation.json)

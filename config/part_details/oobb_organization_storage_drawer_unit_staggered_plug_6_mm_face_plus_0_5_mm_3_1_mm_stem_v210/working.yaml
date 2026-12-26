@@ -1,0 +1,11 @@
+taxonomy_1: oobb
+taxonomy_2: organization
+taxonomy_3: storage
+taxonomy_4: drawer_unit
+taxonomy_5: staggered_plug
+taxonomy_6: 6_mm_face_plus_0_5_mm_3_1_mm_stem
+taxonomy_7: v210
+oobb_type: staggered
+recipe: v210-6mm-plug_plus_0_5_mm_3_1_mm_stem
+run_scad: true
+run_solidcraft: false

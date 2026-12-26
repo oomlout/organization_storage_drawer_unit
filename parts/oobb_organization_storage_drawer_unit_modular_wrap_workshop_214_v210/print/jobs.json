@@ -1,0 +1,281 @@
+[
+  {
+    "file": "corner_l_x4.3mf",
+    "part": "corner_l",
+    "per_plate": 4,
+    "runs": 1,
+    "quantity": 4,
+    "slot": "3",
+    "validation": {
+      "project_sha256": "e1332e0ec2829885e582c59ad3bd814a84c8ac2cf2d610d31c136c58a82bf4d7",
+      "sliced_plates": 1,
+      "sliced_objects": 4,
+      "checked_filament_slots": [
+        3
+      ],
+      "warnings": {}
+    },
+    "sha256": "e1332e0ec2829885e582c59ad3bd814a84c8ac2cf2d610d31c136c58a82bf4d7"
+  },
+  {
+    "file": "corner_l_mirror_x4.3mf",
+    "part": "corner_l_mirror",
+    "per_plate": 4,
+    "runs": 1,
+    "quantity": 4,
+    "slot": "3",
+    "validation": {
+      "project_sha256": "2b060574b5d0d606347d74886ab848596e9b39a949e4d967120e3c763985f43d",
+      "sliced_plates": 1,
+      "sliced_objects": 4,
+      "checked_filament_slots": [
+        3
+      ],
+      "warnings": {}
+    },
+    "sha256": "2b060574b5d0d606347d74886ab848596e9b39a949e4d967120e3c763985f43d"
+  },
+  {
+    "file": "edge_10_x4.3mf",
+    "part": "edge_10",
+    "per_plate": 4,
+    "runs": 1,
+    "quantity": 4,
+    "slot": "2 / 4",
+    "validation": {
+      "interval_mm": 3,
+      "start_filament": 2,
+      "bands": 4,
+      "changes_after_mm": [
+        3.0,
+        6.0,
+        9.0
+      ],
+      "warnings": ""
+    },
+    "sha256": "98a965b6fad17863c4a4706930473a8d360433010e684b64d4eabca5e0eac812"
+  },
+  {
+    "file": "edge_2_x4.3mf",
+    "part": "edge_2",
+    "per_plate": 4,
+    "runs": 1,
+    "quantity": 4,
+    "slot": "2 / 4",
+    "validation": {
+      "interval_mm": 3,
+      "start_filament": 2,
+      "bands": 4,
+      "changes_after_mm": [
+        3.0,
+        6.0,
+        9.0
+      ],
+      "warnings": ""
+    },
+    "sha256": "399c02db764f917776ed7e528216077ded4dbe9ef9a09402641f617fa0f16215"
+  },
+  {
+    "file": "edge_6_x4.3mf",
+    "part": "edge_6",
+    "per_plate": 4,
+    "runs": 1,
+    "quantity": 4,
+    "slot": "2 / 4",
+    "validation": {
+      "interval_mm": 3,
+      "start_filament": 2,
+      "bands": 4,
+      "changes_after_mm": [
+        3.0,
+        6.0,
+        9.0
+      ],
+      "warnings": ""
+    },
+    "sha256": "be53422c114eef4ad2488d6a6cda192d7ac938aea08c640e890f54422689fa0b"
+  },
+  {
+    "file": "mount_bottom_x10.3mf",
+    "part": "mount_bottom",
+    "per_plate": 10,
+    "runs": 1,
+    "quantity": 10,
+    "slot": "3",
+    "validation": {
+      "project_sha256": "7d808daff066b176f6fa4e505dca421d703651d33410166e0a16f096bc7f0a72",
+      "sliced_plates": 1,
+      "sliced_objects": 10,
+      "checked_filament_slots": [
+        3
+      ],
+      "warnings": {}
+    },
+    "sha256": "7d808daff066b176f6fa4e505dca421d703651d33410166e0a16f096bc7f0a72"
+  },
+  {
+    "file": "mount_side_x12.3mf",
+    "part": "mount_side",
+    "per_plate": 12,
+    "runs": 2,
+    "quantity": 24,
+    "slot": "3",
+    "validation": {
+      "project_sha256": "49b4f526fa768c253fbf2ac91e6bb828f150151746c5e7ec4990d095d88171b7",
+      "sliced_plates": 1,
+      "sliced_objects": 12,
+      "checked_filament_slots": [
+        3
+      ],
+      "warnings": {}
+    },
+    "sha256": "49b4f526fa768c253fbf2ac91e6bb828f150151746c5e7ec4990d095d88171b7"
+  },
+  {
+    "file": "mount_top_x5.3mf",
+    "part": "mount_top",
+    "per_plate": 5,
+    "runs": 1,
+    "quantity": 5,
+    "slot": "3",
+    "validation": {
+      "project_sha256": "095166cfd6db20d42ce70e192a1ca3290a7491b25e6a58df5f9a6496b753d5ae",
+      "sliced_plates": 1,
+      "sliced_objects": 5,
+      "checked_filament_slots": [
+        3
+      ],
+      "warnings": {}
+    },
+    "sha256": "095166cfd6db20d42ce70e192a1ca3290a7491b25e6a58df5f9a6496b753d5ae"
+  },
+  {
+    "file": "mount_top_rear_x5.3mf",
+    "part": "mount_top_rear",
+    "per_plate": 5,
+    "runs": 1,
+    "quantity": 5,
+    "slot": "3",
+    "validation": {
+      "project_sha256": "3677540771e09afb1dde1d1b57f1290699cdcd0aae6add2422ecc23bf751be7f",
+      "sliced_plates": 1,
+      "sliced_objects": 5,
+      "checked_filament_slots": [
+        3
+      ],
+      "warnings": {}
+    },
+    "sha256": "3677540771e09afb1dde1d1b57f1290699cdcd0aae6add2422ecc23bf751be7f"
+  },
+  {
+    "file": "panel_x5.3mf",
+    "part": "panel",
+    "per_plate": 5,
+    "runs": 14,
+    "quantity": 70,
+    "slot": "2 / 4",
+    "validation": {
+      "interval_mm": 3.0,
+      "start_filament": 2,
+      "bands": 5,
+      "changes_after_mm": [
+        3.0,
+        6.0,
+        9.0,
+        12.0
+      ],
+      "warnings": ""
+    },
+    "sha256": "c5d872b6275f605e3f132873aa6b3b0ee816dbe1e83b51bed2ef179826dd9d7b"
+  },
+  {
+    "file": "panel_x2.3mf",
+    "part": "panel",
+    "per_plate": 2,
+    "runs": 1,
+    "quantity": 2,
+    "slot": "2 / 4",
+    "validation": {
+      "interval_mm": 3,
+      "start_filament": 2,
+      "bands": 2,
+      "changes_after_mm": [
+        3.0
+      ],
+      "warnings": ""
+    },
+    "sha256": "6057affc95e46154de41641697f05f840611eeb666bf0c2da718a9fe2f20b52d"
+  },
+  {
+    "file": "plug_x52.3mf",
+    "part": "plug",
+    "per_plate": 52,
+    "runs": 4,
+    "quantity": 208,
+    "slot": "1",
+    "validation": {
+      "project_sha256": "72b32b95d3267e4e77f0b8386651916ae0273a4653949d28366ffd8e57d0cc83",
+      "sliced_plates": 1,
+      "sliced_objects": 52,
+      "checked_filament_slots": [
+        1
+      ],
+      "warnings": {}
+    },
+    "sha256": "72b32b95d3267e4e77f0b8386651916ae0273a4653949d28366ffd8e57d0cc83"
+  },
+  {
+    "file": "screw_beam_x9.3mf",
+    "part": "screw_beam",
+    "per_plate": 9,
+    "runs": 2,
+    "quantity": 18,
+    "slot": "1",
+    "validation": {
+      "project_sha256": "a050a10ec06c544365f8e593a36f59a2b3bc9c47a9a2a35bbae6ffaddaa35f79",
+      "sliced_plates": 1,
+      "sliced_objects": 9,
+      "checked_filament_slots": [
+        1
+      ],
+      "warnings": {}
+    },
+    "sha256": "a050a10ec06c544365f8e593a36f59a2b3bc9c47a9a2a35bbae6ffaddaa35f79"
+  },
+  {
+    "file": "screw_beam_x4.3mf",
+    "part": "screw_beam",
+    "per_plate": 4,
+    "runs": 1,
+    "quantity": 4,
+    "slot": "1",
+    "validation": {
+      "project_sha256": "2fbd4602dcc9131bcd28e18023fec560c7cc12048c724e9c051a8d4ba580f336",
+      "sliced_plates": 1,
+      "sliced_objects": 4,
+      "checked_filament_slots": [
+        1
+      ],
+      "warnings": {}
+    },
+    "sha256": "2fbd4602dcc9131bcd28e18023fec560c7cc12048c724e9c051a8d4ba580f336"
+  },
+  {
+    "file": "snap_beam_x8.3mf",
+    "part": "snap_beam",
+    "per_plate": 8,
+    "runs": 13,
+    "quantity": 104,
+    "slot": "1",
+    "validation": {
+      "project_sha256": "78bae3426705adf5fcef8a9aa0049aa9e3ace34fa2ff2f5091d80f3803f94567",
+      "sliced_plates": 1,
+      "sliced_objects": 8,
+      "checked_filament_slots": [
+        1
+      ],
+      "warnings": {}
+    },
+    "sha256": "78bae3426705adf5fcef8a9aa0049aa9e3ace34fa2ff2f5091d80f3803f94567"
+  }
+]

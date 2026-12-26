@@ -1,0 +1,1 @@
+[Part files and assembly guide](../../../../../../../../parts/oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_plus_0_4_mm_3_0_mm_stem_v10/README.md)

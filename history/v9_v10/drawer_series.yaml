@@ -1,0 +1,46 @@
+bins:
+  '209':
+    container: packaging_takeaway_container_rectangle_100_ml_capacity_109_mm_width_86_mm_height_29_mm_depth_tamper_evident_systempak_209
+    capacity_ml: 100
+    depth: 109
+    across: 86
+    height: 29
+  '210':
+    container: packaging_takeaway_container_rectangle_150_ml_capacity_109_mm_width_86_mm_height_29_mm_depth_tamper_evident_systempak_210
+    capacity_ml: 150
+    depth: 109
+    across: 86
+    height: 29
+  '211':
+    container: packaging_takeaway_container_rectangle_200_ml_capacity_109_mm_width_86_mm_height_35_mm_depth_tamper_evident_systempak_211
+    capacity_ml: 200
+    depth: 109
+    across: 86
+    height: 35
+  '212':
+    container: packaging_takeaway_container_rectangle_250_ml_capacity_109_mm_width_86_mm_height_40_mm_depth_tamper_evident_systempak_212
+    capacity_ml: 250
+    depth: 109
+    across: 86
+    height: 40
+  '213':
+    container: packaging_takeaway_container_rectangle_300_ml_capacity_109_mm_width_86_mm_height_52_mm_depth_tamper_evident_systempak_213
+    capacity_ml: 300
+    depth: 109
+    across: 86
+    height: 52
+  '214':
+    container: packaging_takeaway_container_rectangle_550_ml_capacity_108_mm_width_86_mm_height_95_mm_depth_tamper_evident_systempak_214
+    capacity_ml: 550
+    depth: 108
+    across: 86
+    height: 95
+bracket:
+  id: oobb_part_organize_shelf_bracket_corner_l_12_mm_stock_m6_long_30_mm_offset_19_mm_depth
+  stock: 12
+  offset: 30
+  radius: 7.6
+  plate: 4
+  grip: 15
+  hole_diameter: 6.6
+  channel_clearance: 0.2
