@@ -18,4 +18,4 @@ Print square_fit_gauge.3mf first with the same filament. It contains two 3 mm st
 
 Try one pair side by side and then stacked before latching. Two pairs make a 2 × 2 tile trial with eight drawer bays and four internal joins per face. Leave the outer half-seats open. This is an interior trial only.
 
-[197 mm beam](joiner_beam_3mm_gap_6mm_face.stl) · [6 mm beam cap](front_plug_6mm_beam.stl) · [Geometry checks](validation.json)
+[197 mm beam](../../../../parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/cad/snap_beam.stl) · [6 mm beam cap](front_plug_6mm_beam.stl) · [Geometry checks](validation.json)

@@ -18,4 +18,4 @@ Print square_fit_gauge.3mf first with the same filament. It contains two 1.5 mm 
 
 Try one pair side by side and then stacked before latching. Two pairs make a 2 × 2 tile trial with eight drawer bays and four internal joins per face. Leave the outer half-seats open. This is an interior trial only.
 
-[3 mm gap beam](../oobb_organization_storage_drawer_unit_joiner_beam_3_mm_gap_v9/3dpr.stl) · [Caps](../oobb_organization_storage_drawer_unit_systempak_209_100_ml_2_column_7_row_v9/README.md) · [Geometry checks](validation.json)
+[3 mm gap beam](../../../../parts/oobb_organization_storage_drawer_unit_joiner_beam_3_mm_face_3_mm_gap_v210_default/3dpr.stl) · [Caps](../oobb_organization_storage_drawer_unit_systempak_209_100_ml_2_column_7_row_v9/README.md) · [Geometry checks](validation.json)

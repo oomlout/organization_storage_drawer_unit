@@ -1,6 +1,6 @@
 # Systempak 213 staggered panel (6 mm face)
 
-[STL](3dpr.stl) · [Bambu Studio](working.3mf) · [OpenSCAD](3dpr.scad) · [Adjustable stack](3dpr_layered.scad) · [Rebuild stack](make_layered.bat) · [Stack STL](3dpr_layered.stl) · [Two-material project](3dpr_layered.3mf) · [197 mm default beam](../oobb_organization_storage_drawer_unit_joiner_beam_6_mm_face_3_mm_gap_v210_default/3dpr.stl)
+[STL](../../../../parts/oobb_organization_storage_drawer_unit_systempak_213_300_ml_staggered_6_mm_face_v210/3dpr.stl) · [Bambu Studio](../../../../parts/oobb_organization_storage_drawer_unit_systempak_213_300_ml_staggered_6_mm_face_v210/working.3mf) · [OpenSCAD](3dpr.scad) · [Adjustable stack](3dpr_layered.scad) · [Rebuild stack](make_layered.bat) · [Stack STL](../../../../parts/oobb_organization_storage_drawer_unit_systempak_213_300_ml_staggered_6_mm_face_v210/3dpr_layered.stl) · [Two-material project](../../../../parts/oobb_organization_storage_drawer_unit_systempak_213_300_ml_staggered_6_mm_face_v210/3dpr_layered.3mf) · [197 mm default beam](../../../../parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/cad/snap_beam.stl)
 
 Print flat as supplied. This piece is 3 mm thick. Two mating layers make a 6 mm face at the square. Use a 197 mm beam for the 3 mm column gap and a matching V210 plug.
 

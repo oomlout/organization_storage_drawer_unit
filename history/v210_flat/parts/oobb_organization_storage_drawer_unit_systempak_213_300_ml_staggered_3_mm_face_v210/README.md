@@ -1,6 +1,6 @@
 # Systempak 213 staggered panel (3 mm face)
 
-[STL](3dpr.stl) · [Bambu Studio](working.3mf) · [OpenSCAD](3dpr.scad) · [Adjustable stack](3dpr_layered.scad) · [Rebuild stack](make_layered.bat) · [Stack STL](3dpr_layered.stl) · [Two-material project](3dpr_layered.3mf) · [203 mm default beam](../oobb_organization_storage_drawer_unit_joiner_beam_3_mm_face_3_mm_gap_v210_default/3dpr.stl)
+[STL](3dpr.stl) · [Bambu Studio](working.3mf) · [OpenSCAD](3dpr.scad) · [Adjustable stack](3dpr_layered.scad) · [Rebuild stack](make_layered.bat) · [Stack STL](3dpr_layered.stl) · [Two-material project](3dpr_layered.3mf) · [203 mm default beam](../../../../parts/oobb_organization_storage_drawer_unit_joiner_beam_3_mm_face_3_mm_gap_v210_default/3dpr.stl)
 
 Print flat as supplied. This piece is 1.5 mm thick. Two mating layers make a 3 mm face at the square. Use a 203 mm beam for the 3 mm column gap and a matching V210 plug.
 

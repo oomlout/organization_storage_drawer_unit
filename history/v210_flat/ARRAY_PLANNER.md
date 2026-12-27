@@ -6,8 +6,8 @@ Choose a [V210 print set](README.md#v210-staggered-panels) by the combined sheet
 
 | Face | Sheets at the beam | Default beam |
 | --- | --- | --- |
-| 3 mm | Two 1.5 mm sheets | [203 mm span](parts/oobb_organization_storage_drawer_unit_joiner_beam_3_mm_face_3_mm_gap_v210_default/3dpr.stl) |
-| 6 mm | Two 3 mm sheets | [197 mm span](parts/oobb_organization_storage_drawer_unit_joiner_beam_6_mm_face_3_mm_gap_v210_default/3dpr.stl) |
+| 3 mm | Two 1.5 mm sheets | [203 mm span](../../parts/oobb_organization_storage_drawer_unit_joiner_beam_3_mm_face_3_mm_gap_v210_default/3dpr.stl) |
+| 6 mm | Two 3 mm sheets | [197 mm span](../../parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/cad/snap_beam.stl) |
 
 The 90.5 mm column pitch leaves 4.5 mm between centred pot lips. Each 2.8 mm side wall reaches across the seam and stops 0.2 mm short of the neighbouring opening. The walls overlap by 2.6 mm in separate depth planes. The opening stays 87.5 mm wide. Keep the earlier 92.5 mm panels in their own array.
 

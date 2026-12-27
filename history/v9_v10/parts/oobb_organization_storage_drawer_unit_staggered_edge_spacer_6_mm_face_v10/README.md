@@ -1,6 +1,6 @@
 # Edge spacer (6 mm face)
 
-[STL](3dpr.stl) · [Bambu Studio](working.3mf) · [OpenSCAD](3dpr.scad) · [Adjustable stack](3dpr_layered.scad) · [Rebuild stack](make_layered.bat) · [Stack STL](3dpr_layered.stl) · [Two-material project](3dpr_layered.3mf)
+[STL](../../../../parts/oobb_organization_storage_drawer_unit_staggered_edge_spacer_6_mm_face_v210/3dpr.stl) · [Bambu Studio](../../../../parts/oobb_organization_storage_drawer_unit_staggered_edge_spacer_6_mm_face_v210/working.3mf) · [OpenSCAD](3dpr.scad) · [Adjustable stack](3dpr_layered.scad) · [Rebuild stack](make_layered.bat) · [Stack STL](3dpr_layered.stl) · [Two-material project](3dpr_layered.3mf)
 
 Print flat as supplied. This piece is 3 mm thick. Two mating layers make a 6 mm face at the square. Use a 197 mm beam for the 5 mm column gap and a matching V10 plug.
 

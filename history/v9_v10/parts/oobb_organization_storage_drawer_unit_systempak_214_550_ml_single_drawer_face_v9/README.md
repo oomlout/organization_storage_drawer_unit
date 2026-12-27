@@ -2,7 +2,7 @@
 
 [Complete STL](3dpr.stl) · [Print plate](working.3mf) · [Gauge](square_fit_gauge.3mf) · [Source](3dpr.scad) · [Checks](validation.json)
 
-[3 mm gap beam](../oobb_organization_storage_drawer_unit_joiner_beam_3_mm_gap_v9/3dpr.stl) · [Caps](../oobb_organization_storage_drawer_unit_systempak_209_100_ml_2_column_7_row_v9/README.md) · [Assembly](example.scad)
+[3 mm gap beam](../../../../parts/oobb_organization_storage_drawer_unit_joiner_beam_3_mm_face_3_mm_gap_v210_default/3dpr.stl) · [Caps](../oobb_organization_storage_drawer_unit_systempak_209_100_ml_2_column_7_row_v9/README.md) · [Assembly](example.scad)
 
 ![Regular 214 array](example.png)
 

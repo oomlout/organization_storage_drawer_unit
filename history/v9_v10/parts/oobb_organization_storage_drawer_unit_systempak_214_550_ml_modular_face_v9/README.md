@@ -30,4 +30,4 @@ Use working_mixed.3mf for one face with six 209s, three 213s and two 214s. Repea
 
 Use the open tubs without lids. The estimated 93 mm open body has a 8.7 mm rim. Test a physical drawer before printing multiples. Check two stacked square_fit_gauge strips with the intended beam. The 5.6 mm CAD squares target 5.2 mm after printing. Leave slicer XY hole compensation at zero.
 
-[3 mm gap beam](../oobb_organization_storage_drawer_unit_joiner_beam_3_mm_gap_v9/3dpr.stl) · [Caps](../oobb_organization_storage_drawer_unit_systempak_209_100_ml_2_column_7_row_v9/README.md) · [Geometry checks](validation.json)
+[3 mm gap beam](../../../../parts/oobb_organization_storage_drawer_unit_joiner_beam_3_mm_face_3_mm_gap_v210_default/3dpr.stl) · [Caps](../oobb_organization_storage_drawer_unit_systempak_209_100_ml_2_column_7_row_v9/README.md) · [Geometry checks](validation.json)

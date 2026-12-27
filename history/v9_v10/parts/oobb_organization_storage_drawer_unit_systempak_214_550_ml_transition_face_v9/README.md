@@ -2,7 +2,7 @@
 
 [Complete STL](3dpr.stl) · [Print plate](working.3mf) · [Gauge](square_fit_gauge.3mf) · [Source](3dpr.scad) · [Checks](validation.json)
 
-[3 mm gap beam](../oobb_organization_storage_drawer_unit_joiner_beam_3_mm_gap_v9/3dpr.stl) · [Caps](../oobb_organization_storage_drawer_unit_systempak_209_100_ml_2_column_7_row_v9/README.md) · [Regular 214](../oobb_organization_storage_drawer_unit_systempak_214_550_ml_single_drawer_face_v9/README.md) · [Mixed assembly](example_mixed.scad) · [Stacked assembly](example_stacked.scad) · [Alternate tabs](3dpr_alt.stl) · [Mixed print](working_mixed.3mf) · [Supported alternate pieces](working_alt.3mf)
+[3 mm gap beam](../../../../parts/oobb_organization_storage_drawer_unit_joiner_beam_3_mm_face_3_mm_gap_v210_default/3dpr.stl) · [Caps](../oobb_organization_storage_drawer_unit_systempak_209_100_ml_2_column_7_row_v9/README.md) · [Regular 214](../oobb_organization_storage_drawer_unit_systempak_214_550_ml_single_drawer_face_v9/README.md) · [Mixed assembly](example_mixed.scad) · [Stacked assembly](example_stacked.scad) · [Alternate tabs](3dpr_alt.stl) · [Mixed print](working_mixed.3mf) · [Supported alternate pieces](working_alt.3mf)
 
 ![Mixed face](example_mixed.png)
 

@@ -1,6 +1,6 @@
 # Flat cover plug, 2.2 mm stem (6 mm face)
 
-[STL](3dpr.stl) · [Bambu Studio](working.3mf) · [OpenSCAD](3dpr.scad) · [Adjustable stack](3dpr_layered.scad) · [Rebuild stack](make_layered.bat) · [Stack STL](3dpr_layered.stl) · [Two-material project](3dpr_layered.3mf)
+[STL](../../../../parts/oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_4_mm_2_2_mm_stem_v210/3dpr.stl) · [Bambu Studio](../../../../parts/oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_4_mm_2_2_mm_stem_v210/working.3mf) · [OpenSCAD](3dpr.scad) · [Adjustable stack](3dpr_layered.scad) · [Rebuild stack](make_layered.bat) · [Stack STL](../../../../parts/oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_4_mm_2_2_mm_stem_v210/3dpr_layered.stl) · [Two-material project](../../../../parts/oobb_organization_storage_drawer_unit_staggered_plug_6_mm_face_minus_0_4_mm_2_2_mm_stem_v210/3dpr_layered.3mf)
 
 Print the 13.4 mm flat cover against the bed. Use the 6 mm face version with a 197 mm beam. Keep the wide rim away from the opening.
 

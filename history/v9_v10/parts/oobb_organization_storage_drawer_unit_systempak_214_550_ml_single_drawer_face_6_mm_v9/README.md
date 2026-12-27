@@ -2,7 +2,7 @@
 
 [Complete STL](3dpr.stl) · [Print plate](working.3mf) · [Gauge](square_fit_gauge.3mf) · [Source](3dpr.scad) · [Checks](validation.json)
 
-[197 mm beam](joiner_beam_3mm_gap_6mm_face.stl) · [6 mm beam cap](front_plug_6mm_beam.stl) · [Assembly](example.scad)
+[197 mm beam](../../../../parts/oobb_organization_storage_drawer_unit_modular_wrap_workshop_214_v210/cad/snap_beam.stl) · [6 mm beam cap](front_plug_6mm_beam.stl) · [Assembly](example.scad)
 
 ![Regular 214 array](example.png)
 
